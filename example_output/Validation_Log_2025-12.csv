@@ -1,0 +1,3 @@
+level,file,check,rows,detail,action
+WARNING,expenses.csv,Unusual amount,1,"Kampong Cham, Utilities: 57,477 USD. Usual amount is 286",Kept. Check the invoice before sending the report
+INFO,sales.csv,Column renamed,2640,sales_amount = net_sales_usd,Mapped to the standard name

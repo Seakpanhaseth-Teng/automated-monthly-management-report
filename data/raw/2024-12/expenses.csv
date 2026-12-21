@@ -1,0 +1,105 @@
+branch,amount,currency,expense_date,expense_type
+Kandal,3793700.0,KHR,2024-12-01,Transport
+Phnom Penh,6624400.0,KHR,2024-12-01,Transport
+Siem Reap,3508100.0,KHR,2024-12-02,Transport
+Kandal,917.91,USD,2024-12-02,Transport
+Battambang,576.07,USD,2024-12-02,Utilities
+Banteay Meanchey,656.08,USD,2024-12-02,Transport
+Phnom Penh,956.7,USD,2024-12-02,Marketing
+Takeo,3229600.0,KHR,2024-12-03,Transport
+Banteay Meanchey,488.62,USD,2024-12-03,Transport
+Kandal,818.29,USD,2024-12-03,Marketing
+Siem Reap,4689500.0,KHR,2024-12-03,Transport
+Kampong Cham,1878.15,USD,2024-12-04,Rent
+Battambang,2446.02,USD,2024-12-04,Rent
+Kandal,676.77,USD,2024-12-05,Utilities
+Phnom Penh,6042.4,USD,2024-12-05,Rent
+Battambang,339.49,USD,2024-12-05,Marketing
+Takeo,1433000.0,KHR,2024-12-05,Transport
+Banteay Meanchey,280.83,USD,2024-12-05,Marketing
+Kampong Cham,212.42,USD,2024-12-06,Transport
+Phnom Penh,4516000.0,KHR,2024-12-06,Utilities
+Battambang,1254400.0,KHR,2024-12-06,Transport
+Phnom Penh,8330100.0,KHR,2024-12-06,Transport
+Preah Sihanouk,346.02,USD,2024-12-06,Marketing
+Phnom Penh,1412.39,USD,2024-12-06,Marketing
+Kandal,708.37,USD,2024-12-07,Transport
+Preah Sihanouk,447.55,USD,2024-12-07,Transport
+Battambang,3148400.0,KHR,2024-12-08,Transport
+Battambang,1638300.0,KHR,2024-12-08,Utilities
+Banteay Meanchey,277.77,USD,2024-12-08,Marketing
+Preah Sihanouk,1645.97,USD,2024-12-09,Rent
+Banteay Meanchey,377.11,USD,2024-12-09,Transport
+Siem Reap,894.41,USD,2024-12-09,Marketing
+Kampong Cham,387.38,USD,2024-12-10,Utilities
+Preah Sihanouk,1641600.0,KHR,2024-12-10,Utilities
+Kampong Cham,4829900.0,KHR,2024-12-11,Transport
+Banteay Meanchey,406.57,USD,2024-12-11,Marketing
+Battambang,4717300.0,KHR,2024-12-12,Transport
+Kandal,1393.93,USD,2024-12-12,Transport
+Takeo,673.41,USD,2024-12-12,Transport
+Siem Reap,602.85,USD,2024-12-12,Marketing
+Takeo,354.66,USD,2024-12-13,Marketing
+Kampong Cham,389.01,USD,2024-12-13,Marketing
+Banteay Meanchey,335.31,USD,2024-12-13,Transport
+Preah Sihanouk,860.11,USD,2024-12-14,Transport
+Kandal,1995000.0,KHR,2024-12-14,Utilities
+Preah Sihanouk,513.82,USD,2024-12-14,Marketing
+Phnom Penh,2443.43,USD,2024-12-15,Marketing
+Kampong Cham,3242800.0,KHR,2024-12-15,Transport
+Battambang,4618400.0,KHR,2024-12-15,Transport
+Kandal,1538.01,USD,2024-12-16,Transport
+Kampong Cham,2262700.0,KHR,2024-12-16,Transport
+Siem Reap,2280000.0,KHR,2024-12-16,Utilities
+Kandal,831.13,USD,2024-12-16,Transport
+Preah Sihanouk,1198500.0,KHR,2024-12-17,Utilities
+Banteay Meanchey,1940400.0,KHR,2024-12-17,Transport
+Takeo,420.33,USD,2024-12-17,Marketing
+Takeo,503.8,USD,2024-12-17,Transport
+Preah Sihanouk,2036800.0,KHR,2024-12-17,Transport
+Battambang,878.05,USD,2024-12-17,Marketing
+Battambang,647.59,USD,2024-12-18,Marketing
+Battambang,3819900.0,KHR,2024-12-19,Transport
+Siem Reap,871.42,USD,2024-12-19,Marketing
+Takeo,643700.0,KHR,2024-12-19,Utilities
+Banteay Meanchey,1123600.0,KHR,2024-12-19,Utilities
+Siem Reap,9045400.0,KHR,2024-12-20,Transport
+Banteay Meanchey,1244.42,USD,2024-12-20,Rent
+Takeo,334.77,USD,2024-12-20,Utilities
+Kampong Cham,596.79,USD,2024-12-21,Marketing
+Kandal,947.86,USD,2024-12-21,Marketing
+Phnom Penh,1754.17,USD,2024-12-21,Transport
+Phnom Penh,1375.15,USD,2024-12-21,Utilities
+Siem Reap,3061.73,USD,2024-12-21,Rent
+Takeo,1270.98,USD,2024-12-22,Rent
+Takeo,143.48,USD,2024-12-22,Marketing
+Kandal,2892.8,USD,2024-12-22,Rent
+Takeo,956100.0,KHR,2024-12-22,Transport
+Banteay Meanchey,1319900.0,KHR,2024-12-22,Transport
+Preah Sihanouk,388.04,USD,2024-12-23,Marketing
+Battambang,5279200.0,KHR,2024-12-24,Transport
+Kampong Cham,402.15,USD,2024-12-24,Utilities
+Phnom Penh,10654000.0,KHR,2024-12-24,Transport
+Siem Reap,4979800.0,KHR,2024-12-24,Transport
+Preah Sihanouk,670.87,USD,2024-12-24,Transport
+Phnom Penh,10455200.0,KHR,2024-12-24,Transport
+Banteay Meanchey,3873.55,USD,2024-12-25,Salaries
+Phnom Penh,19295.18,USD,2024-12-25,Salaries
+Takeo,3873.17,USD,2024-12-25,Salaries
+Kandal,8753.39,USD,2024-12-25,Salaries
+Kandal,435.6,USD,2024-12-25,Marketing
+Siem Reap,9739.63,USD,2024-12-25,Salaries
+Siem Reap,536.83,USD,2024-12-25,Transport
+Kampong Cham,5571.26,USD,2024-12-25,Salaries
+Battambang,7422.67,USD,2024-12-25,Salaries
+Kampong Cham,2397500.0,KHR,2024-12-25,Transport
+Preah Sihanouk,4692.23,USD,2024-12-25,Salaries
+Kampong Cham,841.23,USD,2024-12-25,Transport
+Siem Reap,4365300.0,KHR,2024-12-26,Transport
+Kampong Cham,369.55,USD,2024-12-26,Marketing
+Phnom Penh,11010300.0,KHR,2024-12-26,Transport
+Takeo,1111800.0,KHR,2024-12-27,Transport
+Siem Reap,3045000.0,KHR,2024-12-27,Utilities
+Preah Sihanouk,2482300.0,KHR,2024-12-27,Transport
+Preah Sihanouk,765.79,USD,2024-12-27,Transport
+Banteay Meanchey,916000.0,KHR,2024-12-27,Utilities

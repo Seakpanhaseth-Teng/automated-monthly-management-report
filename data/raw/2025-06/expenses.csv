@@ -1,0 +1,105 @@
+amount,expense_type,currency,branch,expense_date
+7639600.0,Transport,KHR,Battambang,2025-06-01
+4959800.0,Utilities,KHR,Phnom Penh,2025-06-01
+1120.18,Marketing,USD,Phnom Penh,2025-06-02
+2611200.0,Transport,KHR,Siem Reap,2025-06-02
+379.74,Transport,USD,Takeo,2025-06-03
+2546000.0,Transport,KHR,Battambang,2025-06-03
+2151700.0,Utilities,KHR,Kampong Cham,2025-06-03
+6661.16,Rent,USD,Phnom Penh,2025-06-03
+1974.69,Marketing,USD,Phnom Penh,2025-06-03
+1104.52,Transport,USD,Siem Reap,2025-06-03
+509.39,Marketing,USD,Kampong Cham,2025-06-03
+501.39,Marketing,USD,Kampong Cham,2025-06-04
+1753.53,Marketing,USD,Phnom Penh,2025-06-04
+1549600.0,Transport,KHR,Preah Sihanouk,2025-06-05
+1700000.0,Transport,KHR,Takeo,2025-06-05
+5309100.0,Transport,KHR,Kandal,2025-06-05
+453.66,Marketing,USD,Takeo,2025-06-05
+531.75,Marketing,USD,Kandal,2025-06-05
+4927800.0,Transport,KHR,Siem Reap,2025-06-06
+1578300.0,Transport,KHR,Banteay Meanchey,2025-06-06
+637.7,Marketing,USD,Siem Reap,2025-06-06
+4262600.0,Transport,KHR,Banteay Meanchey,2025-06-06
+265.28,Utilities,USD,Takeo,2025-06-06
+708.14,Marketing,USD,Kandal,2025-06-06
+304.32,Marketing,USD,Preah Sihanouk,2025-06-07
+531.61,Marketing,USD,Battambang,2025-06-07
+666.19,Transport,USD,Kampong Cham,2025-06-07
+5108800.0,Utilities,KHR,Phnom Penh,2025-06-08
+1325.96,Transport,USD,Siem Reap,2025-06-08
+1994600.0,Transport,KHR,Preah Sihanouk,2025-06-08
+910.84,Marketing,USD,Battambang,2025-06-08
+445.4,Marketing,USD,Banteay Meanchey,2025-06-09
+739.99,Transport,USD,Kandal,2025-06-09
+659.58,Transport,USD,Kampong Cham,2025-06-10
+188.99,Marketing,USD,Banteay Meanchey,2025-06-10
+8659500.0,Transport,KHR,Battambang,2025-06-10
+2517.69,Rent,USD,Battambang,2025-06-10
+490.85,Marketing,USD,Kampong Cham,2025-06-10
+2805500.0,Transport,KHR,Preah Sihanouk,2025-06-11
+260.03,Marketing,USD,Takeo,2025-06-11
+1303400.0,Transport,KHR,Takeo,2025-06-11
+3184500.0,Utilities,KHR,Siem Reap,2025-06-12
+2864100.0,Transport,KHR,Kampong Cham,2025-06-13
+415.87,Marketing,USD,Preah Sihanouk,2025-06-14
+2699800.0,Transport,KHR,Kandal,2025-06-14
+883600.0,Utilities,KHR,Banteay Meanchey,2025-06-14
+441.6,Utilities,USD,Kandal,2025-06-15
+1281900.0,Transport,KHR,Banteay Meanchey,2025-06-16
+406.7,Marketing,USD,Battambang,2025-06-16
+861.34,Transport,USD,Kampong Cham,2025-06-17
+3213.16,Rent,USD,Siem Reap,2025-06-17
+343.47,Marketing,USD,Banteay Meanchey,2025-06-17
+3309000.0,Transport,KHR,Kampong Cham,2025-06-17
+1233.34,Marketing,USD,Siem Reap,2025-06-17
+285.15,Utilities,USD,Banteay Meanchey,2025-06-18
+1342900.0,Transport,KHR,Banteay Meanchey,2025-06-18
+3556000.0,Transport,KHR,Kandal,2025-06-18
+9028200.0,Transport,KHR,Phnom Penh,2025-06-18
+554.19,Marketing,USD,Preah Sihanouk,2025-06-19
+327.91,Utilities,USD,Preah Sihanouk,2025-06-19
+6898900.0,Transport,KHR,Battambang,2025-06-20
+280.16,Transport,USD,Banteay Meanchey,2025-06-20
+2827800.0,Transport,KHR,Preah Sihanouk,2025-06-20
+845.69,Utilities,USD,Kandal,2025-06-20
+330.36,Utilities,USD,Battambang,2025-06-21
+7579900.0,Transport,KHR,Phnom Penh,2025-06-21
+1308.0,Transport,USD,Kandal,2025-06-21
+7588500.0,Transport,KHR,Siem Reap,2025-06-22
+1796.5,Transport,USD,Phnom Penh,2025-06-22
+504.76,Transport,USD,Banteay Meanchey,2025-06-22
+663.89,Transport,USD,Kampong Cham,2025-06-22
+264.5,Marketing,USD,Takeo,2025-06-22
+1234.76,Rent,USD,Takeo,2025-06-22
+14978800.0,Transport,KHR,Phnom Penh,2025-06-23
+2991.98,Rent,USD,Kandal,2025-06-23
+2745400.0,Transport,KHR,Preah Sihanouk,2025-06-23
+4585300.0,Transport,KHR,Siem Reap,2025-06-23
+1678.99,Rent,USD,Preah Sihanouk,2025-06-23
+2827900.0,Transport,KHR,Battambang,2025-06-23
+258.03,Utilities,USD,Kampong Cham,2025-06-24
+8622900.0,Transport,KHR,Phnom Penh,2025-06-24
+1909.52,Transport,USD,Phnom Penh,2025-06-24
+2102000.0,Utilities,KHR,Siem Reap,2025-06-24
+241.5,Utilities,USD,Takeo,2025-06-25
+3732.21,Salaries,USD,Banteay Meanchey,2025-06-25
+19664.82,Salaries,USD,Phnom Penh,2025-06-25
+729.78,Transport,USD,Takeo,2025-06-25
+9407.87,Salaries,USD,Kandal,2025-06-25
+1820.61,Transport,USD,Kandal,2025-06-25
+1049.02,Marketing,USD,Kandal,2025-06-25
+9581.62,Salaries,USD,Siem Reap,2025-06-25
+574.23,Marketing,USD,Siem Reap,2025-06-25
+8067.66,Salaries,USD,Battambang,2025-06-25
+2199500.0,Transport,KHR,Takeo,2025-06-25
+2973300.0,Utilities,KHR,Battambang,2025-06-25
+5119.17,Salaries,USD,Preah Sihanouk,2025-06-25
+3968.31,Salaries,USD,Takeo,2025-06-25
+1843000.0,Transport,KHR,Takeo,2025-06-25
+6041.97,Salaries,USD,Kampong Cham,2025-06-25
+1965.43,Rent,USD,Kampong Cham,2025-06-26
+1317.88,Rent,USD,Banteay Meanchey,2025-06-26
+385.28,Utilities,USD,Preah Sihanouk,2025-06-26
+3811200.0,Transport,KHR,Battambang,2025-06-26
+897.94,Transport,USD,Preah Sihanouk,2025-06-27

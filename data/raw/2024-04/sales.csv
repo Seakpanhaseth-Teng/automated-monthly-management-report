@@ -1,0 +1,2434 @@
+quantity,net_sales_usd,cost_usd,customer_type,invoice_no,invoice_date,branch,product_group
+84,410.77,351.03,Retail shop,INV-202404-00001,2024-04-01,Preah Sihanouk,Beverages
+57,519.96,452.22,Market stall,INV-202404-00002,2024-04-01,Kandal,Beverages
+37,461.62,336.96,Market stall,INV-202404-00003,2024-04-01,Preah Sihanouk,Personal care
+16,253.71,216.78,Market stall,INV-202404-00004,2024-04-01,Takeo,Beverages
+80,558.71,484.53,Retail shop,INV-202404-00005,2024-04-01,Phnom Penh,Beverages
+92,1283.35,936.83,Restaurant,INV-202404-00006,2024-04-01,Kampong Cham,Personal care
+121,950.52,661.8,Wholesaler,INV-202404-00007,2024-04-01,Takeo,Personal care
+56,321.62,219.19,Wholesaler,INV-202404-00008,2024-04-01,Siem Reap,Personal care
+59,243.67,182.63,Retail shop,INV-202404-00009,2024-04-01,Takeo,Baby products
+133,1270.57,976.32,Restaurant,INV-202404-00010,2024-04-01,Phnom Penh,Snacks and food
+18,200.4,177.92,Market stall,INV-202404-00011,2024-04-01,Siem Reap,Beverages
+92,1117.61,874.02,Restaurant,INV-202404-00012,2024-04-01,Kampong Cham,Snacks and food
+50,626.99,547.3,Restaurant,INV-202404-00013,2024-04-01,Kampong Cham,Beverages
+33,236.95,211.2,Retail shop,INV-202404-00014,2024-04-01,Kandal,Beverages
+75,421.97,329.18,Wholesaler,INV-202404-00015,2024-04-01,Preah Sihanouk,Snacks and food
+44,436.81,377.4,Wholesaler,INV-202404-00016,2024-04-01,Phnom Penh,Beverages
+477,1963.97,1518.76,Wholesaler,INV-202404-00017,2024-04-01,Preah Sihanouk,Snacks and food
+29,336.95,237.91,Restaurant,INV-202404-00018,2024-04-01,Siem Reap,Personal care
+24,353.26,276.66,Minimart,INV-202404-00019,2024-04-01,Battambang,Snacks and food
+52,364.39,257.45,Restaurant,INV-202404-00020,2024-04-01,Siem Reap,Personal care
+26,315.72,223.65,Market stall,INV-202404-00021,2024-04-01,Kandal,Personal care
+22,287.92,252.98,Wholesaler,INV-202404-00022,2024-04-01,Battambang,Beverages
+60,733.16,644.4,Retail shop,INV-202404-00023,2024-04-01,Siem Reap,Beverages
+51,725.26,619.79,Retail shop,INV-202404-00024,2024-04-01,Phnom Penh,Beverages
+43,214.07,167.09,Minimart,INV-202404-00025,2024-04-01,Battambang,Snacks and food
+53,584.39,497.32,Wholesaler,INV-202404-00026,2024-04-01,Preah Sihanouk,Beverages
+22,315.24,265.99,Market stall,INV-202404-00027,2024-04-01,Siem Reap,Beverages
+111,923.12,686.91,Market stall,INV-202404-00028,2024-04-01,Phnom Penh,Personal care
+110,728.59,549.21,Retail shop,INV-202404-00029,2024-04-01,Kandal,Household goods
+37,304.4,232.99,Wholesaler,INV-202404-00030,2024-04-01,Banteay Meanchey,Snacks and food
+26,251.08,183.92,Minimart,INV-202404-00031,2024-04-01,Takeo,Household goods
+96,918.65,740.11,Retail shop,INV-202404-00032,2024-04-01,Kampong Cham,Snacks and food
+32,300.78,267.19,Market stall,INV-202404-00033,2024-04-01,Kampong Cham,Beverages
+61,697.68,545.93,Market stall,INV-202404-00034,2024-04-01,Siem Reap,Baby products
+112,938.38,802.9,Retail shop,INV-202404-00035,2024-04-01,Siem Reap,Beverages
+78,1110.49,943.73,Retail shop,INV-202404-00036,2024-04-01,Kandal,Beverages
+14,165.55,111.98,Retail shop,INV-202404-00037,2024-04-01,Preah Sihanouk,Personal care
+93,617.11,446.76,Wholesaler,INV-202404-00038,2024-04-01,Takeo,Household goods
+60,254.1,205.45,Wholesaler,INV-202404-00039,2024-04-01,Phnom Penh,Snacks and food
+37,342.13,247.25,Market stall,INV-202404-00040,2024-04-01,Kandal,Personal care
+30,321.66,274.67,Restaurant,INV-202404-00041,2024-04-01,Phnom Penh,Beverages
+80,357.6,242.64,Minimart,INV-202404-00042,2024-04-01,Takeo,Personal care
+44,653.99,581.6,Retail shop,INV-202404-00043,2024-04-01,Phnom Penh,Beverages
+55,388.65,291.78,Retail shop,INV-202404-00044,2024-04-01,Takeo,Snacks and food
+32,344.34,304.92,Minimart,INV-202404-00045,2024-04-01,Battambang,Beverages
+69,286.57,248.41,Retail shop,INV-202404-00046,2024-04-01,Preah Sihanouk,Beverages
+29,318.5,220.67,Wholesaler,INV-202404-00047,2024-04-01,Phnom Penh,Household goods
+92,1013.44,865.53,Market stall,INV-202404-00048,2024-04-01,Battambang,Beverages
+70,896.71,669.89,Retail shop,INV-202404-00049,2024-04-01,Siem Reap,Snacks and food
+101,637.11,549.65,Retail shop,INV-202404-00050,2024-04-01,Siem Reap,Beverages
+67,522.82,421.95,Restaurant,INV-202404-00051,2024-04-01,Siem Reap,Snacks and food
+109,574.63,452.64,Restaurant,INV-202404-00052,2024-04-01,Phnom Penh,Snacks and food
+18,221.5,195.98,Retail shop,INV-202404-00053,2024-04-01,Takeo,Beverages
+52,237.25,202.05,Retail shop,INV-202404-00054,2024-04-01,Phnom Penh,Beverages
+52,512.71,440.79,Retail shop,INV-202404-00055,2024-04-01,Kandal,Beverages
+64,487.99,386.78,Retail shop,INV-202404-00056,2024-04-01,Siem Reap,Snacks and food
+19,99.25,75.26,Retail shop,INV-202404-00057,2024-04-01,Kampong Cham,Snacks and food
+101,1442.57,1293.02,Wholesaler,INV-202404-00058,2024-04-01,Battambang,Beverages
+18,130.86,96.72,Market stall,INV-202404-00059,2024-04-01,Kampong Cham,Household goods
+155,1292.34,1132.94,Retail shop,INV-202404-00060,2024-04-01,Battambang,Beverages
+78,930.56,817.69,Restaurant,INV-202404-00061,2024-04-01,Phnom Penh,Beverages
+26,238.98,187.1,Wholesaler,INV-202404-00062,2024-04-01,Siem Reap,Snacks and food
+42,438.67,339.24,Retail shop,INV-202404-00063,2024-04-01,Phnom Penh,Snacks and food
+47,376.95,277.85,Minimart,INV-202404-00064,2024-04-01,Kandal,Household goods
+28,320.42,235.54,Retail shop,INV-202404-00065,2024-04-01,Preah Sihanouk,Personal care
+29,420.63,327.48,Retail shop,INV-202404-00066,2024-04-01,Phnom Penh,Household goods
+63,777.12,633.54,Restaurant,INV-202404-00067,2024-04-01,Kampong Cham,Snacks and food
+27,232.25,177.05,Retail shop,INV-202404-00068,2024-04-01,Battambang,Household goods
+115,470.78,339.32,Minimart,INV-202404-00069,2024-04-01,Phnom Penh,Household goods
+68,765.63,554.06,Minimart,INV-202404-00070,2024-04-01,Phnom Penh,Personal care
+12,174.85,134.55,Retail shop,INV-202404-00071,2024-04-01,Phnom Penh,Snacks and food
+56,584.55,415.83,Market stall,INV-202404-00072,2024-04-01,Phnom Penh,Personal care
+15,146.17,122.1,Retail shop,INV-202404-00073,2024-04-01,Kandal,Beverages
+29,403.43,347.41,Restaurant,INV-202404-00074,2024-04-01,Kandal,Beverages
+24,360.42,284.36,Market stall,INV-202404-00075,2024-04-01,Kampong Cham,Snacks and food
+21,303.44,266.35,Retail shop,INV-202404-00076,2024-04-01,Preah Sihanouk,Beverages
+19,129.17,99.51,Wholesaler,INV-202404-00077,2024-04-01,Phnom Penh,Household goods
+30,447.96,355.14,Retail shop,INV-202404-00078,2024-04-01,Kampong Cham,Snacks and food
+39,533.91,399.61,Retail shop,INV-202404-00079,2024-04-01,Phnom Penh,Baby products
+56,322.13,247.09,Wholesaler,INV-202404-00080,2024-04-01,Phnom Penh,Snacks and food
+41,395.16,343.89,Retail shop,INV-202404-00081,2024-04-01,Siem Reap,Beverages
+34,400.06,285.0,Market stall,INV-202404-00082,2024-04-01,Siem Reap,Personal care
+55,666.66,515.06,Restaurant,INV-202404-00083,2024-04-01,Phnom Penh,Household goods
+21,255.21,212.96,Retail shop,INV-202404-00084,2024-04-01,Battambang,Beverages
+6,86.5,76.21,Market stall,INV-202404-00085,2024-04-01,Preah Sihanouk,Beverages
+22,206.19,177.78,Retail shop,INV-202404-00086,2024-04-01,Phnom Penh,Beverages
+32,385.42,325.35,Market stall,INV-202404-00087,2024-04-01,Battambang,Beverages
+77,310.82,238.9,Retail shop,INV-202404-00088,2024-04-01,Phnom Penh,Snacks and food
+100,1414.74,1141.45,Wholesaler,INV-202404-00089,2024-04-01,Phnom Penh,Snacks and food
+68,1025.56,717.69,Market stall,INV-202404-00090,2024-04-01,Battambang,Personal care
+96,679.43,460.94,Wholesaler,INV-202404-00091,2024-04-01,Phnom Penh,Personal care
+24,225.02,149.1,Market stall,INV-202404-00092,2024-04-01,Battambang,Personal care
+103,497.62,437.56,Retail shop,INV-202404-00093,2024-04-01,Preah Sihanouk,Beverages
+43,583.38,465.4,Market stall,INV-202404-00094,2024-04-01,Phnom Penh,Snacks and food
+77,889.15,673.36,Wholesaler,INV-202404-00095,2024-04-01,Kandal,Household goods
+50,791.71,637.23,Restaurant,INV-202404-00096,2024-04-01,Phnom Penh,Baby products
+37,351.33,248.14,Wholesaler,INV-202404-00097,2024-04-01,Kandal,Household goods
+14,182.11,159.25,Minimart,INV-202404-00098,2024-04-02,Kandal,Beverages
+79,895.33,701.32,Market stall,INV-202404-00099,2024-04-02,Siem Reap,Snacks and food
+18,264.01,211.59,Minimart,INV-202404-00100,2024-04-02,Banteay Meanchey,Snacks and food
+100,885.06,626.63,Wholesaler,INV-202404-00101,2024-04-02,Siem Reap,Personal care
+34,489.39,432.98,Market stall,INV-202404-00102,2024-04-02,Phnom Penh,Beverages
+27,259.54,190.97,Retail shop,INV-202404-00103,2024-04-02,Siem Reap,Personal care
+16,161.46,142.3,Wholesaler,INV-202404-00104,2024-04-02,Kandal,Beverages
+34,252.89,202.38,Minimart,INV-202404-00105,2024-04-02,Kampong Cham,Snacks and food
+17,263.01,207.59,Restaurant,INV-202404-00106,2024-04-02,Phnom Penh,Snacks and food
+59,409.02,312.02,Retail shop,INV-202404-00107,2024-04-02,Phnom Penh,Household goods
+18,224.64,174.64,Minimart,INV-202404-00108,2024-04-02,Kampong Cham,Snacks and food
+70,290.46,256.71,Minimart,INV-202404-00109,2024-04-02,Kandal,Beverages
+117,469.01,376.49,Retail shop,INV-202404-00110,2024-04-02,Battambang,Baby products
+38,481.08,415.51,Market stall,INV-202404-00111,2024-04-02,Preah Sihanouk,Beverages
+53,715.85,616.91,Minimart,INV-202404-00112,2024-04-02,Kandal,Beverages
+20,297.61,218.21,Retail shop,INV-202404-00113,2024-04-02,Phnom Penh,Household goods
+36,161.08,120.4,Wholesaler,INV-202404-00114,2024-04-02,Phnom Penh,Household goods
+117,926.49,799.51,Retail shop,INV-202404-00115,2024-04-02,Phnom Penh,Beverages
+40,632.88,553.03,Market stall,INV-202404-00116,2024-04-02,Phnom Penh,Beverages
+151,838.37,665.44,Market stall,INV-202404-00117,2024-04-02,Banteay Meanchey,Snacks and food
+72,718.69,555.64,Minimart,INV-202404-00118,2024-04-02,Phnom Penh,Snacks and food
+27,199.26,156.93,Restaurant,INV-202404-00119,2024-04-02,Banteay Meanchey,Snacks and food
+30,463.08,320.56,Market stall,INV-202404-00120,2024-04-02,Siem Reap,Personal care
+42,529.81,378.9,Wholesaler,INV-202404-00121,2024-04-02,Battambang,Personal care
+51,258.24,226.78,Market stall,INV-202404-00122,2024-04-02,Phnom Penh,Beverages
+64,649.95,553.55,Wholesaler,INV-202404-00123,2024-04-02,Siem Reap,Beverages
+25,197.18,170.38,Retail shop,INV-202404-00124,2024-04-02,Siem Reap,Beverages
+26,180.9,141.52,Wholesaler,INV-202404-00125,2024-04-02,Phnom Penh,Snacks and food
+65,420.87,387.11,Minimart,INV-202404-00126,2024-04-02,Banteay Meanchey,Beverages
+36,534.91,402.82,Minimart,INV-202404-00127,2024-04-02,Siem Reap,Household goods
+210,1123.04,921.13,Retail shop,INV-202404-00128,2024-04-02,Phnom Penh,Beverages
+66,389.87,345.84,Minimart,INV-202404-00129,2024-04-02,Kandal,Beverages
+49,232.1,186.95,Retail shop,INV-202404-00130,2024-04-02,Phnom Penh,Snacks and food
+17,261.42,221.7,Retail shop,INV-202404-00131,2024-04-02,Preah Sihanouk,Beverages
+42,355.18,277.81,Minimart,INV-202404-00132,2024-04-02,Takeo,Snacks and food
+115,727.98,571.75,Retail shop,INV-202404-00133,2024-04-02,Preah Sihanouk,Snacks and food
+28,302.4,236.91,Retail shop,INV-202404-00134,2024-04-02,Kandal,Snacks and food
+10,141.95,106.82,Market stall,INV-202404-00135,2024-04-02,Takeo,Baby products
+96,511.45,434.94,Restaurant,INV-202404-00136,2024-04-02,Kampong Cham,Beverages
+103,474.17,345.11,Retail shop,INV-202404-00137,2024-04-02,Kandal,Household goods
+56,690.08,477.28,Wholesaler,INV-202404-00138,2024-04-02,Banteay Meanchey,Personal care
+77,929.78,691.41,Retail shop,INV-202404-00139,2024-04-02,Siem Reap,Household goods
+36,548.42,479.77,Minimart,INV-202404-00140,2024-04-02,Kandal,Beverages
+16,192.88,164.01,Restaurant,INV-202404-00141,2024-04-02,Banteay Meanchey,Beverages
+56,463.29,366.52,Minimart,INV-202404-00142,2024-04-02,Takeo,Snacks and food
+59,363.33,318.82,Wholesaler,INV-202404-00143,2024-04-02,Kandal,Beverages
+118,483.72,420.32,Restaurant,INV-202404-00144,2024-04-02,Battambang,Beverages
+33,481.24,372.83,Wholesaler,INV-202404-00145,2024-04-02,Banteay Meanchey,Snacks and food
+66,637.98,514.12,Market stall,INV-202404-00146,2024-04-02,Kandal,Snacks and food
+30,306.76,238.05,Restaurant,INV-202404-00147,2024-04-02,Phnom Penh,Baby products
+11,142.94,116.94,Retail shop,INV-202404-00148,2024-04-02,Siem Reap,Snacks and food
+57,790.84,569.5,Market stall,INV-202404-00149,2024-04-02,Phnom Penh,Personal care
+77,558.58,426.37,Minimart,INV-202404-00150,2024-04-02,Preah Sihanouk,Snacks and food
+82,884.63,786.96,Wholesaler,INV-202404-00151,2024-04-02,Battambang,Beverages
+47,308.28,243.74,Minimart,INV-202404-00152,2024-04-02,Phnom Penh,Snacks and food
+30,464.41,333.51,Restaurant,INV-202404-00153,2024-04-02,Kampong Cham,Household goods
+48,488.98,365.09,Minimart,INV-202404-00154,2024-04-02,Siem Reap,Baby products
+109,955.01,820.41,Retail shop,INV-202404-00155,2024-04-02,Kandal,Beverages
+16,251.36,212.23,Market stall,INV-202404-00156,2024-04-02,Kandal,Beverages
+11,134.86,119.58,Retail shop,INV-202404-00157,2024-04-02,Banteay Meanchey,Beverages
+66,412.99,282.3,Restaurant,INV-202404-00158,2024-04-02,Kampong Cham,Personal care
+47,473.72,371.22,Minimart,INV-202404-00159,2024-04-02,Siem Reap,Snacks and food
+58,264.2,214.18,Minimart,INV-202404-00160,2024-04-02,Kandal,Snacks and food
+47,298.83,250.28,Market stall,INV-202404-00161,2024-04-02,Banteay Meanchey,Beverages
+92,703.9,496.81,Minimart,INV-202404-00162,2024-04-02,Phnom Penh,Household goods
+57,555.94,433.97,Market stall,INV-202404-00163,2024-04-02,Phnom Penh,Snacks and food
+48,600.95,445.76,Market stall,INV-202404-00164,2024-04-02,Kampong Cham,Personal care
+23,359.28,272.5,Minimart,INV-202404-00165,2024-04-02,Kampong Cham,Household goods
+59,462.07,357.24,Retail shop,INV-202404-00166,2024-04-02,Kandal,Snacks and food
+18,161.1,127.0,Wholesaler,INV-202404-00167,2024-04-02,Kampong Cham,Snacks and food
+32,458.91,407.7,Wholesaler,INV-202404-00168,2024-04-02,Kampong Cham,Beverages
+90,535.26,388.67,Restaurant,INV-202404-00169,2024-04-02,Kandal,Personal care
+17,229.99,175.71,Market stall,INV-202404-00170,2024-04-02,Phnom Penh,Snacks and food
+31,434.66,366.75,Retail shop,INV-202404-00171,2024-04-02,Kandal,Beverages
+41,329.66,232.27,Market stall,INV-202404-00172,2024-04-02,Phnom Penh,Personal care
+192,797.3,608.42,Minimart,INV-202404-00173,2024-04-02,Phnom Penh,Snacks and food
+25,383.53,330.2,Retail shop,INV-202404-00174,2024-04-02,Siem Reap,Beverages
+99,399.28,333.95,Minimart,INV-202404-00175,2024-04-02,Kampong Cham,Beverages
+293,1962.36,1709.12,Restaurant,INV-202404-00176,2024-04-02,Phnom Penh,Beverages
+33,145.15,128.57,Minimart,INV-202404-00177,2024-04-02,Siem Reap,Beverages
+36,522.68,425.76,Restaurant,INV-202404-00178,2024-04-02,Phnom Penh,Snacks and food
+45,711.49,621.6,Minimart,INV-202404-00179,2024-04-02,Kandal,Beverages
+10,159.02,136.45,Retail shop,INV-202404-00180,2024-04-02,Phnom Penh,Beverages
+147,1007.1,764.8,Retail shop,INV-202404-00181,2024-04-02,Phnom Penh,Baby products
+26,412.76,301.98,Retail shop,INV-202404-00182,2024-04-02,Siem Reap,Household goods
+52,248.66,178.64,Retail shop,INV-202404-00183,2024-04-02,Kampong Cham,Personal care
+65,1021.67,759.73,Retail shop,INV-202404-00184,2024-04-02,Kandal,Baby products
+9,115.58,100.95,Market stall,INV-202404-00185,2024-04-02,Phnom Penh,Beverages
+102,936.89,819.27,Wholesaler,INV-202404-00186,2024-04-03,Phnom Penh,Beverages
+65,357.38,284.53,Restaurant,INV-202404-00187,2024-04-03,Phnom Penh,Snacks and food
+11,161.09,136.66,Minimart,INV-202404-00188,2024-04-03,Phnom Penh,Beverages
+258,1474.8,1278.77,Minimart,INV-202404-00189,2024-04-03,Kandal,Beverages
+11,63.07,52.17,Retail shop,INV-202404-00190,2024-04-03,Preah Sihanouk,Beverages
+40,524.38,418.38,Restaurant,INV-202404-00191,2024-04-03,Battambang,Snacks and food
+129,657.97,462.54,Minimart,INV-202404-00192,2024-04-03,Kampong Cham,Personal care
+106,817.37,588.18,Market stall,INV-202404-00193,2024-04-03,Kampong Cham,Personal care
+50,795.76,635.13,Minimart,INV-202404-00194,2024-04-03,Preah Sihanouk,Baby products
+41,375.13,317.64,Restaurant,INV-202404-00195,2024-04-03,Banteay Meanchey,Beverages
+16,193.67,136.01,Market stall,INV-202404-00196,2024-04-03,Kandal,Household goods
+38,581.22,427.62,Retail shop,INV-202404-00197,2024-04-03,Banteay Meanchey,Household goods
+38,274.59,192.51,Market stall,INV-202404-00198,2024-04-03,Phnom Penh,Personal care
+67,361.53,317.53,Minimart,INV-202404-00199,2024-04-03,Kandal,Beverages
+42,422.72,305.81,Minimart,INV-202404-00200,2024-04-03,Takeo,Household goods
+217,1002.19,750.37,Retail shop,INV-202404-00201,2024-04-03,Siem Reap,Household goods
+48,649.0,499.75,Retail shop,INV-202404-00202,2024-04-03,Preah Sihanouk,Baby products
+24,377.15,273.63,Market stall,INV-202404-00203,2024-04-03,Banteay Meanchey,Baby products
+9,130.18,92.76,Retail shop,INV-202404-00204,2024-04-03,Battambang,Personal care
+62,655.07,508.56,Retail shop,INV-202404-00205,2024-04-03,Kampong Cham,Baby products
+57,557.56,444.97,Wholesaler,INV-202404-00206,2024-04-03,Phnom Penh,Snacks and food
+74,525.51,414.51,Restaurant,INV-202404-00207,2024-04-03,Siem Reap,Snacks and food
+80,538.62,481.05,Minimart,INV-202404-00208,2024-04-03,Phnom Penh,Beverages
+71,557.82,474.18,Market stall,INV-202404-00209,2024-04-03,Kandal,Beverages
+68,347.53,298.46,Minimart,INV-202404-00210,2024-04-03,Kampong Cham,Beverages
+205,1639.54,1230.04,Market stall,INV-202404-00211,2024-04-03,Banteay Meanchey,Household goods
+29,162.68,145.17,Retail shop,INV-202404-00212,2024-04-03,Phnom Penh,Beverages
+48,425.52,330.82,Retail shop,INV-202404-00213,2024-04-03,Kampong Cham,Snacks and food
+23,320.37,239.45,Retail shop,INV-202404-00214,2024-04-03,Phnom Penh,Personal care
+30,268.86,215.19,Minimart,INV-202404-00215,2024-04-03,Kandal,Snacks and food
+41,591.61,467.31,Minimart,INV-202404-00216,2024-04-03,Kandal,Snacks and food
+63,833.77,624.37,Wholesaler,INV-202404-00217,2024-04-03,Phnom Penh,Household goods
+76,334.96,241.59,Minimart,INV-202404-00218,2024-04-03,Kandal,Personal care
+30,483.14,437.36,Minimart,INV-202404-00219,2024-04-03,Siem Reap,Beverages
+20,287.87,253.15,Retail shop,INV-202404-00220,2024-04-03,Phnom Penh,Beverages
+46,628.75,514.62,Minimart,INV-202404-00221,2024-04-03,Battambang,Snacks and food
+200,810.02,698.98,Restaurant,INV-202404-00222,2024-04-03,Phnom Penh,Beverages
+70,602.66,479.73,Wholesaler,INV-202404-00223,2024-04-03,Preah Sihanouk,Snacks and food
+64,940.56,733.48,Retail shop,INV-202404-00224,2024-04-03,Kandal,Snacks and food
+37,536.48,468.28,Retail shop,INV-202404-00225,2024-04-03,Kandal,Beverages
+116,669.65,521.81,Restaurant,INV-202404-00226,2024-04-03,Phnom Penh,Snacks and food
+35,336.82,301.4,Wholesaler,INV-202404-00227,2024-04-03,Battambang,Beverages
+23,184.59,129.32,Minimart,INV-202404-00228,2024-04-03,Phnom Penh,Personal care
+47,221.03,153.05,Retail shop,INV-202404-00229,2024-04-03,Siem Reap,Personal care
+61,426.61,330.63,Restaurant,INV-202404-00230,2024-04-03,Phnom Penh,Snacks and food
+36,551.27,406.37,Wholesaler,INV-202404-00231,2024-04-03,Battambang,Household goods
+18,261.17,196.03,Retail shop,INV-202404-00232,2024-04-03,Phnom Penh,Baby products
+5,68.22,51.19,Retail shop,INV-202404-00233,2024-04-03,Phnom Penh,Household goods
+50,453.52,365.3,Restaurant,INV-202404-00234,2024-04-03,Phnom Penh,Snacks and food
+65,571.23,451.34,Market stall,INV-202404-00235,2024-04-03,Takeo,Snacks and food
+21,306.52,257.74,Market stall,INV-202404-00236,2024-04-03,Kandal,Beverages
+36,573.64,501.91,Minimart,INV-202404-00237,2024-04-03,Kandal,Beverages
+100,957.8,726.13,Market stall,INV-202404-00238,2024-04-03,Phnom Penh,Baby products
+53,693.88,506.58,Restaurant,INV-202404-00239,2024-04-03,Kandal,Household goods
+50,414.89,355.28,Retail shop,INV-202404-00240,2024-04-03,Phnom Penh,Beverages
+27,217.08,192.87,Market stall,INV-202404-00241,2024-04-03,Preah Sihanouk,Beverages
+31,228.1,206.5,Wholesaler,INV-202404-00242,2024-04-03,Battambang,Beverages
+45,674.58,483.18,Market stall,INV-202404-00243,2024-04-03,Phnom Penh,Personal care
+37,370.56,304.36,Wholesaler,INV-202404-00244,2024-04-03,Takeo,Snacks and food
+61,486.73,332.32,Market stall,INV-202404-00245,2024-04-03,Phnom Penh,Household goods
+58,377.44,305.19,Retail shop,INV-202404-00246,2024-04-03,Banteay Meanchey,Snacks and food
+139,1144.06,896.03,Wholesaler,INV-202404-00247,2024-04-03,Battambang,Baby products
+42,434.93,369.71,Minimart,INV-202404-00248,2024-04-03,Phnom Penh,Beverages
+13,147.96,130.47,Restaurant,INV-202404-00249,2024-04-03,Kampong Cham,Beverages
+23,274.77,210.24,Market stall,INV-202404-00250,2024-04-03,Kandal,Snacks and food
+39,420.48,357.52,Retail shop,INV-202404-00251,2024-04-03,Phnom Penh,Beverages
+16,151.67,109.8,Restaurant,INV-202404-00252,2024-04-03,Phnom Penh,Household goods
+25,284.53,215.4,Retail shop,INV-202404-00253,2024-04-03,Phnom Penh,Snacks and food
+29,214.93,142.53,Retail shop,INV-202404-00254,2024-04-03,Phnom Penh,Personal care
+153,675.63,502.55,Retail shop,INV-202404-00255,2024-04-03,Siem Reap,Household goods
+28,176.25,128.81,Retail shop,INV-202404-00256,2024-04-03,Phnom Penh,Baby products
+81,1011.53,866.02,Retail shop,INV-202404-00257,2024-04-03,Phnom Penh,Beverages
+31,328.02,228.01,Wholesaler,INV-202404-00258,2024-04-03,Battambang,Personal care
+32,464.2,332.06,Minimart,INV-202404-00259,2024-04-03,Phnom Penh,Personal care
+57,556.75,434.16,Market stall,INV-202404-00260,2024-04-03,Takeo,Snacks and food
+40,413.57,337.32,Market stall,INV-202404-00261,2024-04-03,Battambang,Snacks and food
+37,333.66,303.21,Minimart,INV-202404-00262,2024-04-03,Phnom Penh,Beverages
+20,214.06,185.52,Retail shop,INV-202404-00263,2024-04-03,Battambang,Beverages
+38,308.17,230.79,Wholesaler,INV-202404-00264,2024-04-03,Phnom Penh,Snacks and food
+77,1159.62,858.65,Restaurant,INV-202404-00265,2024-04-03,Phnom Penh,Household goods
+56,377.08,310.27,Minimart,INV-202404-00266,2024-04-03,Siem Reap,Snacks and food
+47,208.01,174.64,Wholesaler,INV-202404-00267,2024-04-03,Phnom Penh,Beverages
+182,1604.51,1389.58,Wholesaler,INV-202404-00268,2024-04-03,Siem Reap,Beverages
+34,356.86,281.42,Minimart,INV-202404-00269,2024-04-04,Phnom Penh,Snacks and food
+32,485.62,364.17,Market stall,INV-202404-00270,2024-04-04,Kandal,Baby products
+32,293.31,238.35,Retail shop,INV-202404-00271,2024-04-04,Banteay Meanchey,Snacks and food
+22,346.95,301.01,Market stall,INV-202404-00272,2024-04-04,Battambang,Beverages
+59,320.87,280.76,Retail shop,INV-202404-00273,2024-04-04,Kampong Cham,Beverages
+86,359.08,313.81,Restaurant,INV-202404-00274,2024-04-04,Battambang,Beverages
+17,164.86,130.16,Minimart,INV-202404-00275,2024-04-04,Kandal,Snacks and food
+40,398.41,351.45,Minimart,INV-202404-00276,2024-04-04,Takeo,Beverages
+36,305.2,239.04,Minimart,INV-202404-00277,2024-04-04,Phnom Penh,Snacks and food
+177,720.68,551.05,Retail shop,INV-202404-00278,2024-04-04,Battambang,Snacks and food
+21,274.46,196.39,Minimart,INV-202404-00279,2024-04-04,Takeo,Household goods
+37,376.84,270.89,Restaurant,INV-202404-00280,2024-04-04,Kandal,Household goods
+54,523.51,406.53,Retail shop,INV-202404-00281,2024-04-04,Phnom Penh,Snacks and food
+129,889.8,782.3,Market stall,INV-202404-00282,2024-04-04,Kandal,Beverages
+105,695.75,593.79,Retail shop,INV-202404-00283,2024-04-04,Siem Reap,Beverages
+46,236.71,162.47,Retail shop,INV-202404-00284,2024-04-04,Battambang,Personal care
+51,603.38,465.1,Retail shop,INV-202404-00285,2024-04-04,Phnom Penh,Snacks and food
+54,351.26,283.52,Minimart,INV-202404-00286,2024-04-04,Phnom Penh,Snacks and food
+106,1002.6,738.02,Retail shop,INV-202404-00287,2024-04-04,Phnom Penh,Household goods
+54,615.29,499.35,Wholesaler,INV-202404-00288,2024-04-04,Siem Reap,Snacks and food
+92,659.13,481.26,Retail shop,INV-202404-00289,2024-04-04,Kampong Cham,Household goods
+68,356.46,279.68,Minimart,INV-202404-00290,2024-04-04,Phnom Penh,Snacks and food
+15,223.39,196.7,Wholesaler,INV-202404-00291,2024-04-04,Siem Reap,Beverages
+74,354.32,257.39,Wholesaler,INV-202404-00292,2024-04-04,Banteay Meanchey,Household goods
+43,403.88,292.91,Restaurant,INV-202404-00293,2024-04-04,Banteay Meanchey,Household goods
+186,1784.68,1537.12,Restaurant,INV-202404-00294,2024-04-04,Siem Reap,Beverages
+105,1062.16,984.14,Restaurant,INV-202404-00295,2024-04-04,Phnom Penh,Beverages
+63,337.22,244.31,Minimart,INV-202404-00296,2024-04-04,Kandal,Personal care
+137,1138.77,848.57,Restaurant,INV-202404-00297,2024-04-04,Kampong Cham,Snacks and food
+15,230.5,179.31,Wholesaler,INV-202404-00298,2024-04-04,Siem Reap,Snacks and food
+42,427.85,320.58,Market stall,INV-202404-00299,2024-04-04,Kandal,Snacks and food
+31,337.17,235.48,Minimart,INV-202404-00300,2024-04-04,Phnom Penh,Personal care
+121,687.56,551.74,Retail shop,INV-202404-00301,2024-04-04,Battambang,Snacks and food
+51,642.19,571.64,Market stall,INV-202404-00302,2024-04-04,Preah Sihanouk,Beverages
+82,630.57,471.18,Market stall,INV-202404-00303,2024-04-04,Siem Reap,Baby products
+27,158.42,121.88,Restaurant,INV-202404-00304,2024-04-04,Kandal,Baby products
+105,809.48,702.26,Wholesaler,INV-202404-00305,2024-04-04,Phnom Penh,Beverages
+33,488.65,383.42,Wholesaler,INV-202404-00306,2024-04-04,Kandal,Baby products
+45,537.83,481.38,Restaurant,INV-202404-00307,2024-04-04,Kandal,Beverages
+99,1496.81,1368.52,Retail shop,INV-202404-00308,2024-04-04,Siem Reap,Beverages
+61,868.66,756.72,Wholesaler,INV-202404-00309,2024-04-04,Phnom Penh,Beverages
+59,522.36,430.04,Retail shop,INV-202404-00310,2024-04-04,Phnom Penh,Snacks and food
+22,338.08,220.48,Minimart,INV-202404-00311,2024-04-04,Phnom Penh,Personal care
+87,750.59,518.18,Retail shop,INV-202404-00312,2024-04-04,Phnom Penh,Personal care
+321,1568.13,1339.29,Retail shop,INV-202404-00313,2024-04-04,Kampong Cham,Beverages
+178,1248.66,1109.01,Restaurant,INV-202404-00314,2024-04-04,Preah Sihanouk,Beverages
+94,1081.18,852.54,Retail shop,INV-202404-00315,2024-04-04,Battambang,Snacks and food
+42,410.68,327.71,Market stall,INV-202404-00316,2024-04-04,Battambang,Snacks and food
+56,561.11,442.27,Wholesaler,INV-202404-00317,2024-04-04,Kampong Cham,Snacks and food
+36,434.22,313.0,Wholesaler,INV-202404-00318,2024-04-04,Phnom Penh,Personal care
+30,443.8,379.91,Market stall,INV-202404-00319,2024-04-04,Kampong Cham,Beverages
+90,376.1,329.12,Market stall,INV-202404-00320,2024-04-04,Banteay Meanchey,Beverages
+171,1392.16,1212.89,Wholesaler,INV-202404-00321,2024-04-04,Phnom Penh,Beverages
+72,606.77,523.79,Wholesaler,INV-202404-00322,2024-04-04,Battambang,Beverages
+167,1273.44,944.95,Restaurant,INV-202404-00323,2024-04-04,Phnom Penh,Baby products
+34,363.57,313.64,Retail shop,INV-202404-00324,2024-04-04,Banteay Meanchey,Beverages
+54,411.93,322.18,Market stall,INV-202404-00325,2024-04-04,Kampong Cham,Snacks and food
+41,413.37,305.12,Wholesaler,INV-202404-00326,2024-04-04,Kampong Cham,Household goods
+131,930.61,723.2,Retail shop,INV-202404-00327,2024-04-04,Banteay Meanchey,Snacks and food
+23,305.31,209.95,Retail shop,INV-202404-00328,2024-04-04,Battambang,Personal care
+51,731.94,572.37,Market stall,INV-202404-00329,2024-04-04,Battambang,Snacks and food
+44,610.36,424.15,Retail shop,INV-202404-00330,2024-04-04,Phnom Penh,Personal care
+78,592.33,483.42,Restaurant,INV-202404-00331,2024-04-04,Phnom Penh,Snacks and food
+16,195.13,145.05,Retail shop,INV-202404-00332,2024-04-04,Phnom Penh,Household goods
+150,841.96,676.49,Restaurant,INV-202404-00333,2024-04-04,Kandal,Snacks and food
+52,579.43,409.12,Retail shop,INV-202404-00334,2024-04-04,Battambang,Personal care
+25,137.24,109.05,Retail shop,INV-202404-00335,2024-04-04,Siem Reap,Snacks and food
+151,963.24,768.51,Market stall,INV-202404-00336,2024-04-04,Kandal,Snacks and food
+15,169.52,134.11,Wholesaler,INV-202404-00337,2024-04-04,Phnom Penh,Snacks and food
+54,849.58,698.99,Restaurant,INV-202404-00338,2024-04-04,Siem Reap,Snacks and food
+32,134.97,113.62,Retail shop,INV-202404-00339,2024-04-04,Siem Reap,Beverages
+183,1702.65,1300.33,Market stall,INV-202404-00340,2024-04-04,Kandal,Snacks and food
+12,177.75,136.36,Retail shop,INV-202404-00341,2024-04-04,Phnom Penh,Snacks and food
+35,251.67,176.17,Market stall,INV-202404-00342,2024-04-04,Phnom Penh,Personal care
+51,243.84,211.71,Retail shop,INV-202404-00343,2024-04-04,Phnom Penh,Beverages
+36,203.48,172.58,Wholesaler,INV-202404-00344,2024-04-04,Preah Sihanouk,Beverages
+23,370.71,259.58,Market stall,INV-202404-00345,2024-04-04,Kandal,Personal care
+136,899.39,807.8,Minimart,INV-202404-00346,2024-04-04,Banteay Meanchey,Beverages
+57,632.95,565.79,Restaurant,INV-202404-00347,2024-04-04,Kandal,Beverages
+27,346.53,293.34,Minimart,INV-202404-00348,2024-04-04,Battambang,Beverages
+77,525.07,416.04,Retail shop,INV-202404-00349,2024-04-04,Battambang,Snacks and food
+232,2033.31,1533.67,Market stall,INV-202404-00350,2024-04-04,Kampong Cham,Personal care
+40,453.28,357.82,Restaurant,INV-202404-00351,2024-04-04,Phnom Penh,Snacks and food
+156,1122.07,812.86,Minimart,INV-202404-00352,2024-04-04,Takeo,Household goods
+33,431.8,391.56,Restaurant,INV-202404-00353,2024-04-04,Siem Reap,Beverages
+85,427.45,311.58,Minimart,INV-202404-00354,2024-04-04,Phnom Penh,Household goods
+177,756.94,678.81,Minimart,INV-202404-00355,2024-04-04,Phnom Penh,Beverages
+25,369.29,319.15,Restaurant,INV-202404-00356,2024-04-04,Siem Reap,Beverages
+21,261.24,229.43,Retail shop,INV-202404-00357,2024-04-04,Battambang,Beverages
+63,910.13,633.35,Minimart,INV-202404-00358,2024-04-04,Siem Reap,Personal care
+17,226.43,165.97,Minimart,INV-202404-00359,2024-04-04,Phnom Penh,Personal care
+32,277.3,218.58,Restaurant,INV-202404-00360,2024-04-04,Phnom Penh,Snacks and food
+18,169.62,129.04,Retail shop,INV-202404-00361,2024-04-04,Siem Reap,Baby products
+12,188.5,134.39,Market stall,INV-202404-00362,2024-04-04,Kampong Cham,Personal care
+42,474.45,415.71,Minimart,INV-202404-00363,2024-04-04,Kandal,Beverages
+52,286.53,230.95,Wholesaler,INV-202404-00364,2024-04-04,Phnom Penh,Snacks and food
+84,383.84,336.76,Minimart,INV-202404-00365,2024-04-04,Takeo,Beverages
+48,559.67,429.36,Minimart,INV-202404-00366,2024-04-04,Kandal,Household goods
+22,147.56,107.71,Retail shop,INV-202404-00367,2024-04-04,Siem Reap,Personal care
+70,503.77,444.08,Retail shop,INV-202404-00368,2024-04-05,Kandal,Beverages
+421,1695.53,1356.21,Restaurant,INV-202404-00369,2024-04-05,Preah Sihanouk,Snacks and food
+65,357.73,252.28,Market stall,INV-202404-00370,2024-04-05,Banteay Meanchey,Personal care
+79,802.69,581.13,Restaurant,INV-202404-00371,2024-04-05,Phnom Penh,Personal care
+89,1273.65,1113.81,Retail shop,INV-202404-00372,2024-04-05,Phnom Penh,Beverages
+58,300.26,270.03,Restaurant,INV-202404-00373,2024-04-05,Siem Reap,Beverages
+49,390.55,314.43,Retail shop,INV-202404-00374,2024-04-05,Siem Reap,Snacks and food
+160,824.35,606.37,Wholesaler,INV-202404-00375,2024-04-05,Kampong Cham,Household goods
+94,409.32,312.26,Retail shop,INV-202404-00376,2024-04-05,Siem Reap,Baby products
+115,792.33,549.61,Retail shop,INV-202404-00377,2024-04-05,Siem Reap,Personal care
+81,931.12,705.78,Wholesaler,INV-202404-00378,2024-04-05,Phnom Penh,Personal care
+19,289.31,248.09,Retail shop,INV-202404-00379,2024-04-05,Siem Reap,Beverages
+17,220.93,164.78,Minimart,INV-202404-00380,2024-04-05,Siem Reap,Baby products
+39,515.74,397.62,Minimart,INV-202404-00381,2024-04-05,Phnom Penh,Baby products
+65,943.06,813.22,Minimart,INV-202404-00382,2024-04-05,Battambang,Beverages
+55,855.43,751.2,Minimart,INV-202404-00383,2024-04-05,Preah Sihanouk,Beverages
+77,947.89,731.58,Restaurant,INV-202404-00384,2024-04-05,Phnom Penh,Snacks and food
+74,430.65,326.57,Retail shop,INV-202404-00385,2024-04-05,Phnom Penh,Household goods
+80,1262.8,1005.89,Retail shop,INV-202404-00386,2024-04-05,Kandal,Household goods
+63,694.67,487.1,Wholesaler,INV-202404-00387,2024-04-05,Banteay Meanchey,Baby products
+25,374.04,256.99,Retail shop,INV-202404-00388,2024-04-05,Siem Reap,Personal care
+45,598.02,521.36,Retail shop,INV-202404-00389,2024-04-05,Takeo,Beverages
+86,652.75,556.99,Minimart,INV-202404-00390,2024-04-05,Phnom Penh,Beverages
+159,901.87,625.11,Minimart,INV-202404-00391,2024-04-05,Kandal,Personal care
+40,387.28,294.97,Wholesaler,INV-202404-00392,2024-04-05,Phnom Penh,Baby products
+17,261.62,235.41,Retail shop,INV-202404-00393,2024-04-05,Preah Sihanouk,Beverages
+168,850.82,612.65,Market stall,INV-202404-00394,2024-04-05,Kandal,Personal care
+17,204.87,162.67,Market stall,INV-202404-00395,2024-04-05,Phnom Penh,Snacks and food
+17,240.36,189.05,Restaurant,INV-202404-00396,2024-04-05,Preah Sihanouk,Snacks and food
+23,241.71,175.28,Wholesaler,INV-202404-00397,2024-04-05,Battambang,Baby products
+16,250.1,196.74,Minimart,INV-202404-00398,2024-04-05,Kandal,Snacks and food
+109,513.6,375.47,Wholesaler,INV-202404-00399,2024-04-05,Phnom Penh,Baby products
+81,522.95,372.75,Retail shop,INV-202404-00400,2024-04-05,Preah Sihanouk,Personal care
+110,1206.27,1058.88,Minimart,INV-202404-00401,2024-04-05,Siem Reap,Beverages
+72,455.35,353.53,Wholesaler,INV-202404-00402,2024-04-05,Phnom Penh,Snacks and food
+146,773.53,661.21,Minimart,INV-202404-00403,2024-04-05,Battambang,Beverages
+117,1437.83,1261.51,Restaurant,INV-202404-00404,2024-04-05,Banteay Meanchey,Beverages
+28,312.52,221.72,Market stall,INV-202404-00405,2024-04-05,Kandal,Personal care
+118,1130.8,850.4,Wholesaler,INV-202404-00406,2024-04-05,Kandal,Personal care
+37,298.48,258.62,Market stall,INV-202404-00407,2024-04-05,Battambang,Beverages
+40,326.51,286.11,Retail shop,INV-202404-00408,2024-04-05,Siem Reap,Beverages
+45,628.48,545.3,Minimart,INV-202404-00409,2024-04-05,Phnom Penh,Beverages
+18,242.32,215.87,Restaurant,INV-202404-00410,2024-04-05,Battambang,Beverages
+37,308.22,229.77,Restaurant,INV-202404-00411,2024-04-05,Phnom Penh,Household goods
+66,941.82,733.48,Minimart,INV-202404-00412,2024-04-05,Kampong Cham,Snacks and food
+73,747.93,633.43,Retail shop,INV-202404-00413,2024-04-05,Phnom Penh,Beverages
+59,318.58,279.97,Restaurant,INV-202404-00414,2024-04-05,Siem Reap,Beverages
+48,557.28,495.92,Minimart,INV-202404-00415,2024-04-05,Phnom Penh,Beverages
+61,323.61,277.29,Minimart,INV-202404-00416,2024-04-05,Siem Reap,Beverages
+48,292.78,216.95,Minimart,INV-202404-00417,2024-04-05,Preah Sihanouk,Household goods
+62,452.23,304.74,Restaurant,INV-202404-00418,2024-04-05,Phnom Penh,Personal care
+50,633.82,473.98,Minimart,INV-202404-00419,2024-04-05,Kandal,Snacks and food
+32,284.59,248.0,Retail shop,INV-202404-00420,2024-04-05,Takeo,Beverages
+33,389.36,316.33,Market stall,INV-202404-00421,2024-04-05,Kandal,Snacks and food
+42,284.35,223.23,Wholesaler,INV-202404-00422,2024-04-05,Takeo,Baby products
+36,271.27,186.49,Wholesaler,INV-202404-00423,2024-04-05,Phnom Penh,Personal care
+63,311.62,216.46,Retail shop,INV-202404-00424,2024-04-05,Siem Reap,Personal care
+35,485.55,357.85,Market stall,INV-202404-00425,2024-04-05,Phnom Penh,Baby products
+13,123.25,108.24,Restaurant,INV-202404-00426,2024-04-05,Phnom Penh,Beverages
+41,319.87,231.07,Retail shop,INV-202404-00427,2024-04-05,Battambang,Household goods
+35,191.34,144.51,Retail shop,INV-202404-00428,2024-04-05,Phnom Penh,Baby products
+21,262.54,212.34,Wholesaler,INV-202404-00429,2024-04-05,Phnom Penh,Snacks and food
+80,791.43,589.28,Minimart,INV-202404-00430,2024-04-05,Banteay Meanchey,Personal care
+102,1129.48,1012.78,Market stall,INV-202404-00431,2024-04-05,Kandal,Beverages
+25,324.65,251.53,Retail shop,INV-202404-00432,2024-04-05,Phnom Penh,Snacks and food
+70,699.39,510.86,Restaurant,INV-202404-00433,2024-04-05,Takeo,Household goods
+126,509.74,381.68,Market stall,INV-202404-00434,2024-04-06,Banteay Meanchey,Baby products
+56,319.0,274.68,Retail shop,INV-202404-00435,2024-04-06,Kandal,Beverages
+59,820.59,603.77,Minimart,INV-202404-00436,2024-04-06,Takeo,Personal care
+150,1387.26,1178.98,Minimart,INV-202404-00437,2024-04-06,Phnom Penh,Beverages
+57,325.96,281.51,Minimart,INV-202404-00438,2024-04-06,Siem Reap,Beverages
+32,410.81,355.67,Minimart,INV-202404-00439,2024-04-06,Kandal,Beverages
+50,352.01,314.43,Retail shop,INV-202404-00440,2024-04-06,Phnom Penh,Beverages
+20,144.91,109.42,Retail shop,INV-202404-00441,2024-04-06,Battambang,Household goods
+33,339.46,291.82,Market stall,INV-202404-00442,2024-04-06,Phnom Penh,Beverages
+62,558.87,408.51,Market stall,INV-202404-00443,2024-04-06,Phnom Penh,Personal care
+35,449.26,341.34,Minimart,INV-202404-00444,2024-04-06,Takeo,Snacks and food
+22,313.23,242.88,Wholesaler,INV-202404-00445,2024-04-06,Phnom Penh,Baby products
+33,361.72,314.99,Minimart,INV-202404-00446,2024-04-06,Phnom Penh,Beverages
+88,1253.3,925.51,Market stall,INV-202404-00447,2024-04-06,Battambang,Household goods
+87,777.34,570.0,Minimart,INV-202404-00448,2024-04-06,Siem Reap,Household goods
+87,874.0,713.27,Wholesaler,INV-202404-00449,2024-04-06,Phnom Penh,Snacks and food
+30,423.34,322.78,Retail shop,INV-202404-00450,2024-04-06,Siem Reap,Household goods
+96,400.76,348.97,Retail shop,INV-202404-00451,2024-04-06,Siem Reap,Beverages
+34,451.1,336.62,Restaurant,INV-202404-00452,2024-04-06,Phnom Penh,Baby products
+34,289.73,252.37,Minimart,INV-202404-00453,2024-04-06,Kampong Cham,Beverages
+41,185.01,155.47,Restaurant,INV-202404-00454,2024-04-06,Battambang,Beverages
+48,673.15,480.92,Retail shop,INV-202404-00455,2024-04-06,Phnom Penh,Household goods
+135,1728.65,1341.23,Retail shop,INV-202404-00456,2024-04-06,Banteay Meanchey,Snacks and food
+27,273.0,196.54,Market stall,INV-202404-00457,2024-04-06,Kampong Cham,Baby products
+36,390.87,329.25,Restaurant,INV-202404-00458,2024-04-06,Kampong Cham,Beverages
+51,439.39,340.1,Retail shop,INV-202404-00459,2024-04-06,Phnom Penh,Baby products
+66,562.81,480.91,Minimart,INV-202404-00460,2024-04-06,Banteay Meanchey,Beverages
+27,349.41,302.35,Minimart,INV-202404-00461,2024-04-06,Battambang,Beverages
+75,522.17,436.56,Wholesaler,INV-202404-00462,2024-04-06,Phnom Penh,Beverages
+36,393.13,283.02,Retail shop,INV-202404-00463,2024-04-06,Battambang,Personal care
+50,387.39,310.47,Minimart,INV-202404-00464,2024-04-06,Phnom Penh,Snacks and food
+93,885.41,754.2,Minimart,INV-202404-00465,2024-04-06,Takeo,Beverages
+111,460.58,352.19,Restaurant,INV-202404-00466,2024-04-06,Banteay Meanchey,Snacks and food
+71,614.85,492.49,Retail shop,INV-202404-00467,2024-04-06,Banteay Meanchey,Snacks and food
+53,604.15,431.3,Market stall,INV-202404-00468,2024-04-06,Preah Sihanouk,Personal care
+82,889.61,702.05,Minimart,INV-202404-00469,2024-04-06,Preah Sihanouk,Snacks and food
+84,450.51,325.39,Minimart,INV-202404-00470,2024-04-06,Phnom Penh,Household goods
+42,358.84,284.07,Wholesaler,INV-202404-00471,2024-04-06,Battambang,Snacks and food
+141,668.66,479.53,Minimart,INV-202404-00472,2024-04-06,Phnom Penh,Personal care
+14,196.3,168.28,Market stall,INV-202404-00473,2024-04-06,Siem Reap,Beverages
+8,111.49,99.0,Wholesaler,INV-202404-00474,2024-04-06,Phnom Penh,Beverages
+48,547.65,437.6,Market stall,INV-202404-00475,2024-04-06,Banteay Meanchey,Snacks and food
+41,529.46,426.25,Wholesaler,INV-202404-00476,2024-04-06,Phnom Penh,Snacks and food
+116,1025.66,774.32,Minimart,INV-202404-00477,2024-04-06,Takeo,Household goods
+34,487.8,351.48,Retail shop,INV-202404-00478,2024-04-06,Kandal,Household goods
+128,592.5,451.08,Minimart,INV-202404-00479,2024-04-06,Kampong Cham,Household goods
+62,640.21,558.88,Restaurant,INV-202404-00480,2024-04-06,Battambang,Beverages
+63,688.29,551.27,Wholesaler,INV-202404-00481,2024-04-06,Phnom Penh,Snacks and food
+45,693.82,536.14,Minimart,INV-202404-00482,2024-04-06,Kampong Cham,Household goods
+18,227.25,171.95,Market stall,INV-202404-00483,2024-04-06,Preah Sihanouk,Snacks and food
+87,493.58,385.93,Wholesaler,INV-202404-00484,2024-04-06,Phnom Penh,Snacks and food
+40,367.78,259.61,Minimart,INV-202404-00485,2024-04-06,Siem Reap,Personal care
+29,356.73,276.82,Minimart,INV-202404-00486,2024-04-06,Battambang,Snacks and food
+107,733.78,551.03,Wholesaler,INV-202404-00487,2024-04-06,Kandal,Snacks and food
+39,384.6,338.46,Restaurant,INV-202404-00488,2024-04-06,Takeo,Beverages
+35,368.29,287.92,Restaurant,INV-202404-00489,2024-04-06,Phnom Penh,Beverages
+140,776.72,559.72,Retail shop,INV-202404-00490,2024-04-06,Takeo,Household goods
+85,886.97,638.71,Retail shop,INV-202404-00491,2024-04-06,Kampong Cham,Household goods
+32,362.73,260.63,Minimart,INV-202404-00492,2024-04-06,Siem Reap,Personal care
+12,156.65,139.82,Restaurant,INV-202404-00493,2024-04-06,Battambang,Beverages
+35,198.12,180.31,Retail shop,INV-202404-00494,2024-04-06,Siem Reap,Beverages
+15,193.85,165.31,Retail shop,INV-202404-00495,2024-04-06,Phnom Penh,Beverages
+140,1200.9,897.51,Wholesaler,INV-202404-00496,2024-04-06,Takeo,Snacks and food
+29,220.05,155.24,Retail shop,INV-202404-00497,2024-04-06,Siem Reap,Personal care
+61,583.27,427.32,Market stall,INV-202404-00498,2024-04-06,Phnom Penh,Household goods
+140,1208.04,950.2,Restaurant,INV-202404-00499,2024-04-06,Battambang,Snacks and food
+83,1121.16,984.41,Retail shop,INV-202404-00500,2024-04-06,Phnom Penh,Beverages
+68,322.51,255.88,Market stall,INV-202404-00501,2024-04-06,Kandal,Snacks and food
+37,407.38,309.18,Wholesaler,INV-202404-00502,2024-04-06,Phnom Penh,Household goods
+59,491.86,424.65,Retail shop,INV-202404-00503,2024-04-06,Phnom Penh,Beverages
+85,1085.46,971.93,Retail shop,INV-202404-00504,2024-04-06,Phnom Penh,Beverages
+45,661.1,461.57,Retail shop,INV-202404-00505,2024-04-06,Takeo,Personal care
+47,296.24,213.02,Retail shop,INV-202404-00506,2024-04-06,Banteay Meanchey,Personal care
+34,419.47,357.78,Minimart,INV-202404-00507,2024-04-06,Phnom Penh,Beverages
+116,502.45,403.01,Market stall,INV-202404-00508,2024-04-06,Phnom Penh,Snacks and food
+73,1050.02,755.19,Market stall,INV-202404-00509,2024-04-06,Kampong Cham,Household goods
+32,301.28,209.45,Market stall,INV-202404-00510,2024-04-06,Takeo,Personal care
+26,381.91,304.21,Minimart,INV-202404-00511,2024-04-06,Siem Reap,Snacks and food
+57,657.03,519.82,Minimart,INV-202404-00512,2024-04-06,Kandal,Baby products
+97,636.84,505.15,Retail shop,INV-202404-00513,2024-04-06,Phnom Penh,Baby products
+42,262.36,199.33,Minimart,INV-202404-00514,2024-04-06,Phnom Penh,Baby products
+56,675.11,526.52,Minimart,INV-202404-00515,2024-04-06,Phnom Penh,Snacks and food
+47,199.84,153.55,Retail shop,INV-202404-00516,2024-04-06,Phnom Penh,Baby products
+63,267.42,224.88,Retail shop,INV-202404-00517,2024-04-06,Phnom Penh,Beverages
+63,345.93,250.13,Minimart,INV-202404-00518,2024-04-06,Phnom Penh,Personal care
+16,209.31,142.43,Retail shop,INV-202404-00519,2024-04-06,Kandal,Personal care
+44,249.74,201.89,Market stall,INV-202404-00520,2024-04-06,Phnom Penh,Snacks and food
+114,549.19,454.67,Wholesaler,INV-202404-00521,2024-04-06,Kandal,Beverages
+39,171.7,126.2,Minimart,INV-202404-00522,2024-04-06,Phnom Penh,Personal care
+31,209.32,150.17,Market stall,INV-202404-00523,2024-04-06,Kandal,Personal care
+12,127.37,90.09,Retail shop,INV-202404-00524,2024-04-06,Takeo,Personal care
+117,546.71,420.79,Market stall,INV-202404-00525,2024-04-08,Kampong Cham,Baby products
+75,427.89,328.59,Retail shop,INV-202404-00526,2024-04-08,Kandal,Snacks and food
+52,292.84,205.94,Market stall,INV-202404-00527,2024-04-08,Preah Sihanouk,Personal care
+40,553.21,401.66,Market stall,INV-202404-00528,2024-04-08,Battambang,Household goods
+47,259.39,206.42,Minimart,INV-202404-00529,2024-04-08,Kandal,Snacks and food
+52,807.79,688.4,Restaurant,INV-202404-00530,2024-04-08,Kandal,Beverages
+87,1374.37,1203.02,Minimart,INV-202404-00531,2024-04-08,Kandal,Beverages
+75,721.0,545.02,Retail shop,INV-202404-00532,2024-04-08,Kampong Cham,Baby products
+9,103.12,93.37,Restaurant,INV-202404-00533,2024-04-08,Battambang,Beverages
+41,598.24,511.43,Restaurant,INV-202404-00534,2024-04-08,Phnom Penh,Beverages
+71,948.46,833.81,Minimart,INV-202404-00535,2024-04-08,Phnom Penh,Beverages
+53,523.07,441.85,Retail shop,INV-202404-00536,2024-04-08,Siem Reap,Beverages
+40,392.7,302.14,Wholesaler,INV-202404-00537,2024-04-08,Kandal,Snacks and food
+211,2635.26,2319.84,Minimart,INV-202404-00538,2024-04-08,Siem Reap,Beverages
+39,371.13,273.44,Market stall,INV-202404-00539,2024-04-08,Phnom Penh,Household goods
+39,278.54,210.73,Minimart,INV-202404-00540,2024-04-08,Kampong Cham,Baby products
+329,1477.01,1148.37,Wholesaler,INV-202404-00541,2024-04-08,Kampong Cham,Snacks and food
+67,394.36,311.03,Wholesaler,INV-202404-00542,2024-04-08,Kandal,Snacks and food
+101,854.9,649.32,Wholesaler,INV-202404-00543,2024-04-08,Phnom Penh,Household goods
+82,971.93,791.45,Retail shop,INV-202404-00544,2024-04-08,Preah Sihanouk,Snacks and food
+59,620.18,541.72,Retail shop,INV-202404-00545,2024-04-08,Phnom Penh,Beverages
+61,429.2,315.62,Minimart,INV-202404-00546,2024-04-08,Phnom Penh,Baby products
+25,372.08,296.01,Minimart,INV-202404-00547,2024-04-08,Phnom Penh,Snacks and food
+20,243.55,217.51,Retail shop,INV-202404-00548,2024-04-08,Siem Reap,Beverages
+11,180.14,138.12,Minimart,INV-202404-00549,2024-04-08,Kandal,Snacks and food
+75,1184.47,1050.77,Retail shop,INV-202404-00550,2024-04-08,Phnom Penh,Beverages
+42,280.0,243.24,Retail shop,INV-202404-00551,2024-04-08,Phnom Penh,Beverages
+45,649.35,559.84,Minimart,INV-202404-00552,2024-04-08,Phnom Penh,Beverages
+141,1001.44,816.53,Minimart,INV-202404-00553,2024-04-08,Preah Sihanouk,Snacks and food
+45,269.11,199.88,Retail shop,INV-202404-00554,2024-04-08,Kandal,Household goods
+151,670.29,507.16,Retail shop,INV-202404-00555,2024-04-08,Phnom Penh,Baby products
+171,1503.86,1273.23,Restaurant,INV-202404-00556,2024-04-08,Kandal,Beverages
+111,731.43,571.38,Retail shop,INV-202404-00557,2024-04-08,Banteay Meanchey,Snacks and food
+112,857.77,609.58,Retail shop,INV-202404-00558,2024-04-08,Phnom Penh,Personal care
+54,484.8,347.21,Retail shop,INV-202404-00559,2024-04-08,Phnom Penh,Personal care
+77,634.07,455.61,Wholesaler,INV-202404-00560,2024-04-08,Phnom Penh,Personal care
+28,416.54,305.15,Minimart,INV-202404-00561,2024-04-08,Phnom Penh,Household goods
+29,301.84,244.72,Wholesaler,INV-202404-00562,2024-04-08,Kampong Cham,Snacks and food
+243,1012.84,852.96,Market stall,INV-202404-00563,2024-04-08,Battambang,Beverages
+92,562.24,442.31,Minimart,INV-202404-00564,2024-04-08,Kandal,Snacks and food
+126,948.76,805.48,Wholesaler,INV-202404-00565,2024-04-08,Phnom Penh,Beverages
+97,790.75,602.54,Wholesaler,INV-202404-00566,2024-04-08,Kandal,Household goods
+300,1341.19,1071.94,Retail shop,INV-202404-00567,2024-04-08,Takeo,Snacks and food
+96,621.55,513.29,Market stall,INV-202404-00568,2024-04-08,Phnom Penh,Baby products
+196,1646.25,1434.37,Retail shop,INV-202404-00569,2024-04-08,Takeo,Beverages
+35,447.58,304.69,Restaurant,INV-202404-00570,2024-04-08,Kandal,Personal care
+236,1491.25,1061.1,Retail shop,INV-202404-00571,2024-04-08,Battambang,Personal care
+231,1193.26,865.28,Retail shop,INV-202404-00572,2024-04-08,Phnom Penh,Personal care
+38,588.5,447.98,Restaurant,INV-202404-00573,2024-04-08,Battambang,Household goods
+89,494.46,337.45,Retail shop,INV-202404-00574,2024-04-08,Battambang,Personal care
+27,287.53,217.23,Retail shop,INV-202404-00575,2024-04-08,Kandal,Household goods
+133,593.02,468.22,Market stall,INV-202404-00576,2024-04-08,Phnom Penh,Snacks and food
+37,563.25,445.79,Restaurant,INV-202404-00577,2024-04-08,Siem Reap,Snacks and food
+106,462.38,333.83,Wholesaler,INV-202404-00578,2024-04-08,Siem Reap,Household goods
+44,270.36,206.83,Retail shop,INV-202404-00579,2024-04-08,Battambang,Snacks and food
+39,189.84,137.93,Market stall,INV-202404-00580,2024-04-08,Phnom Penh,Household goods
+64,265.35,235.29,Retail shop,INV-202404-00581,2024-04-08,Kandal,Beverages
+69,663.1,584.45,Retail shop,INV-202404-00582,2024-04-08,Phnom Penh,Beverages
+13,185.81,142.88,Restaurant,INV-202404-00583,2024-04-08,Phnom Penh,Snacks and food
+108,1405.74,1090.24,Retail shop,INV-202404-00584,2024-04-08,Phnom Penh,Household goods
+120,1345.41,896.11,Retail shop,INV-202404-00585,2024-04-08,Phnom Penh,Personal care
+65,262.19,181.26,Restaurant,INV-202404-00586,2024-04-08,Phnom Penh,Personal care
+54,574.21,512.7,Wholesaler,INV-202404-00587,2024-04-08,Banteay Meanchey,Beverages
+51,528.45,455.44,Minimart,INV-202404-00588,2024-04-08,Kampong Cham,Beverages
+68,888.71,781.3,Market stall,INV-202404-00589,2024-04-08,Kandal,Beverages
+46,448.48,337.12,Restaurant,INV-202404-00590,2024-04-08,Phnom Penh,Household goods
+13,87.12,63.44,Retail shop,INV-202404-00591,2024-04-08,Kampong Cham,Personal care
+26,269.93,238.65,Minimart,INV-202404-00592,2024-04-08,Preah Sihanouk,Beverages
+24,353.04,256.2,Minimart,INV-202404-00593,2024-04-08,Phnom Penh,Personal care
+12,182.97,136.74,Minimart,INV-202404-00594,2024-04-08,Preah Sihanouk,Snacks and food
+77,773.68,672.76,Wholesaler,INV-202404-00595,2024-04-08,Kampong Cham,Beverages
+89,762.42,677.14,Wholesaler,INV-202404-00596,2024-04-08,Battambang,Beverages
+79,935.75,839.46,Wholesaler,INV-202404-00597,2024-04-08,Battambang,Beverages
+42,598.44,429.04,Market stall,INV-202404-00598,2024-04-08,Kandal,Personal care
+43,234.58,175.68,Minimart,INV-202404-00599,2024-04-08,Takeo,Baby products
+199,2468.45,1742.93,Restaurant,INV-202404-00600,2024-04-08,Phnom Penh,Personal care
+141,574.35,502.72,Restaurant,INV-202404-00601,2024-04-08,Battambang,Beverages
+30,412.16,342.12,Market stall,INV-202404-00602,2024-04-08,Phnom Penh,Snacks and food
+10,115.52,90.79,Minimart,INV-202404-00603,2024-04-08,Phnom Penh,Snacks and food
+20,311.88,267.26,Retail shop,INV-202404-00604,2024-04-08,Takeo,Beverages
+49,494.5,401.81,Retail shop,INV-202404-00605,2024-04-08,Kandal,Snacks and food
+74,349.69,319.76,Minimart,INV-202404-00606,2024-04-08,Phnom Penh,Beverages
+43,627.57,495.37,Wholesaler,INV-202404-00607,2024-04-08,Phnom Penh,Snacks and food
+98,1276.11,1087.01,Market stall,INV-202404-00608,2024-04-08,Phnom Penh,Beverages
+30,411.81,304.87,Wholesaler,INV-202404-00609,2024-04-08,Siem Reap,Baby products
+86,399.4,346.2,Wholesaler,INV-202404-00610,2024-04-08,Siem Reap,Beverages
+64,535.59,469.33,Market stall,INV-202404-00611,2024-04-09,Phnom Penh,Beverages
+78,343.39,277.87,Market stall,INV-202404-00612,2024-04-09,Phnom Penh,Snacks and food
+66,758.14,585.77,Retail shop,INV-202404-00613,2024-04-09,Kampong Cham,Baby products
+40,248.34,210.77,Retail shop,INV-202404-00614,2024-04-09,Phnom Penh,Beverages
+114,588.62,507.7,Wholesaler,INV-202404-00615,2024-04-09,Siem Reap,Beverages
+65,467.44,318.13,Minimart,INV-202404-00616,2024-04-09,Banteay Meanchey,Personal care
+28,443.99,315.9,Market stall,INV-202404-00617,2024-04-09,Phnom Penh,Household goods
+25,239.61,207.1,Restaurant,INV-202404-00618,2024-04-09,Battambang,Beverages
+37,314.61,230.44,Retail shop,INV-202404-00619,2024-04-09,Phnom Penh,Personal care
+41,505.85,375.8,Minimart,INV-202404-00620,2024-04-09,Takeo,Household goods
+14,183.42,163.92,Restaurant,INV-202404-00621,2024-04-09,Kampong Cham,Beverages
+28,244.03,213.38,Retail shop,INV-202404-00622,2024-04-09,Preah Sihanouk,Beverages
+68,1046.7,766.13,Retail shop,INV-202404-00623,2024-04-09,Takeo,Baby products
+40,339.22,267.03,Wholesaler,INV-202404-00624,2024-04-09,Kandal,Baby products
+46,648.57,507.54,Market stall,INV-202404-00625,2024-04-09,Preah Sihanouk,Snacks and food
+24,284.09,238.6,Restaurant,INV-202404-00626,2024-04-09,Siem Reap,Beverages
+29,320.97,285.49,Minimart,INV-202404-00627,2024-04-09,Takeo,Beverages
+38,341.15,282.15,Market stall,INV-202404-00628,2024-04-09,Phnom Penh,Snacks and food
+70,318.43,237.01,Minimart,INV-202404-00629,2024-04-09,Battambang,Household goods
+24,161.16,127.7,Wholesaler,INV-202404-00630,2024-04-09,Takeo,Snacks and food
+295,1297.72,1135.85,Restaurant,INV-202404-00631,2024-04-09,Phnom Penh,Beverages
+7,110.36,89.54,Restaurant,INV-202404-00632,2024-04-09,Banteay Meanchey,Snacks and food
+61,801.15,543.86,Retail shop,INV-202404-00633,2024-04-09,Kandal,Personal care
+113,1438.47,1289.15,Wholesaler,INV-202404-00634,2024-04-09,Takeo,Beverages
+61,533.1,396.06,Wholesaler,INV-202404-00635,2024-04-09,Battambang,Household goods
+50,607.85,468.09,Retail shop,INV-202404-00636,2024-04-09,Battambang,Snacks and food
+24,356.25,249.98,Minimart,INV-202404-00637,2024-04-09,Kandal,Personal care
+40,311.26,232.92,Minimart,INV-202404-00638,2024-04-09,Preah Sihanouk,Household goods
+28,206.9,147.6,Retail shop,INV-202404-00639,2024-04-09,Phnom Penh,Personal care
+83,764.84,570.73,Wholesaler,INV-202404-00640,2024-04-09,Phnom Penh,Household goods
+81,1295.42,1119.46,Wholesaler,INV-202404-00641,2024-04-09,Siem Reap,Beverages
+51,479.82,331.76,Minimart,INV-202404-00642,2024-04-09,Battambang,Personal care
+31,448.79,318.74,Market stall,INV-202404-00643,2024-04-09,Battambang,Personal care
+31,271.61,194.29,Minimart,INV-202404-00644,2024-04-09,Siem Reap,Personal care
+28,220.68,169.18,Market stall,INV-202404-00645,2024-04-09,Phnom Penh,Baby products
+152,914.35,811.55,Retail shop,INV-202404-00646,2024-04-09,Siem Reap,Beverages
+71,655.15,509.85,Retail shop,INV-202404-00647,2024-04-09,Phnom Penh,Snacks and food
+40,417.0,360.09,Wholesaler,INV-202404-00648,2024-04-09,Siem Reap,Beverages
+31,259.13,181.06,Restaurant,INV-202404-00649,2024-04-09,Preah Sihanouk,Household goods
+246,1400.13,1071.92,Retail shop,INV-202404-00650,2024-04-09,Kandal,Snacks and food
+167,750.21,565.08,Retail shop,INV-202404-00651,2024-04-09,Phnom Penh,Household goods
+59,497.51,353.76,Minimart,INV-202404-00652,2024-04-09,Banteay Meanchey,Personal care
+79,382.5,268.84,Wholesaler,INV-202404-00653,2024-04-09,Phnom Penh,Personal care
+27,268.01,207.5,Retail shop,INV-202404-00654,2024-04-09,Kampong Cham,Household goods
+96,851.57,733.76,Minimart,INV-202404-00655,2024-04-09,Siem Reap,Beverages
+14,200.6,152.62,Minimart,INV-202404-00656,2024-04-09,Battambang,Household goods
+22,285.48,214.44,Market stall,INV-202404-00657,2024-04-09,Phnom Penh,Household goods
+75,440.5,324.23,Retail shop,INV-202404-00658,2024-04-09,Battambang,Household goods
+40,392.13,299.22,Retail shop,INV-202404-00659,2024-04-09,Phnom Penh,Snacks and food
+46,462.13,359.59,Retail shop,INV-202404-00660,2024-04-09,Phnom Penh,Snacks and food
+46,516.21,362.83,Retail shop,INV-202404-00661,2024-04-09,Phnom Penh,Personal care
+30,475.84,339.15,Wholesaler,INV-202404-00662,2024-04-09,Phnom Penh,Household goods
+40,524.8,368.27,Minimart,INV-202404-00663,2024-04-09,Phnom Penh,Personal care
+28,428.9,359.63,Minimart,INV-202404-00664,2024-04-09,Phnom Penh,Beverages
+99,1173.48,1012.94,Retail shop,INV-202404-00665,2024-04-09,Siem Reap,Beverages
+26,191.0,144.92,Minimart,INV-202404-00666,2024-04-09,Phnom Penh,Household goods
+33,342.38,297.99,Market stall,INV-202404-00667,2024-04-09,Banteay Meanchey,Beverages
+10,149.78,103.74,Restaurant,INV-202404-00668,2024-04-09,Battambang,Personal care
+20,291.98,252.95,Restaurant,INV-202404-00669,2024-04-09,Kandal,Beverages
+44,581.42,499.3,Market stall,INV-202404-00670,2024-04-09,Siem Reap,Beverages
+12,159.89,130.04,Restaurant,INV-202404-00671,2024-04-09,Siem Reap,Snacks and food
+36,568.72,415.15,Retail shop,INV-202404-00672,2024-04-09,Kampong Cham,Household goods
+76,706.62,599.49,Wholesaler,INV-202404-00673,2024-04-09,Siem Reap,Beverages
+38,452.42,315.49,Retail shop,INV-202404-00674,2024-04-09,Phnom Penh,Personal care
+66,563.7,432.69,Wholesaler,INV-202404-00675,2024-04-09,Phnom Penh,Baby products
+67,609.48,439.98,Wholesaler,INV-202404-00676,2024-04-09,Takeo,Personal care
+74,839.63,668.6,Minimart,INV-202404-00677,2024-04-09,Siem Reap,Snacks and food
+42,404.28,326.28,Retail shop,INV-202404-00678,2024-04-09,Phnom Penh,Snacks and food
+89,1263.13,995.39,Market stall,INV-202404-00679,2024-04-09,Kandal,Snacks and food
+61,720.05,618.81,Market stall,INV-202404-00680,2024-04-09,Takeo,Beverages
+33,511.07,434.26,Retail shop,INV-202404-00681,2024-04-09,Takeo,Beverages
+36,449.05,317.05,Wholesaler,INV-202404-00682,2024-04-09,Battambang,Personal care
+38,575.25,445.83,Wholesaler,INV-202404-00683,2024-04-09,Kandal,Snacks and food
+41,529.5,480.49,Retail shop,INV-202404-00684,2024-04-09,Banteay Meanchey,Beverages
+54,415.09,301.39,Retail shop,INV-202404-00685,2024-04-09,Takeo,Personal care
+63,318.82,248.23,Restaurant,INV-202404-00686,2024-04-09,Battambang,Snacks and food
+45,423.38,331.3,Retail shop,INV-202404-00687,2024-04-09,Phnom Penh,Snacks and food
+41,459.22,399.7,Market stall,INV-202404-00688,2024-04-09,Phnom Penh,Beverages
+15,194.55,168.58,Wholesaler,INV-202404-00689,2024-04-09,Phnom Penh,Beverages
+24,300.88,237.59,Wholesaler,INV-202404-00690,2024-04-09,Kampong Cham,Snacks and food
+118,1032.75,790.8,Wholesaler,INV-202404-00691,2024-04-09,Siem Reap,Baby products
+49,762.04,571.53,Retail shop,INV-202404-00692,2024-04-09,Phnom Penh,Baby products
+278,1862.55,1426.46,Retail shop,INV-202404-00693,2024-04-09,Kampong Cham,Household goods
+56,593.92,452.76,Market stall,INV-202404-00694,2024-04-09,Kandal,Baby products
+63,527.29,407.07,Wholesaler,INV-202404-00695,2024-04-09,Banteay Meanchey,Snacks and food
+122,652.36,500.6,Retail shop,INV-202404-00696,2024-04-09,Kandal,Baby products
+38,471.56,366.3,Minimart,INV-202404-00697,2024-04-09,Kandal,Baby products
+97,1010.85,834.77,Wholesaler,INV-202404-00698,2024-04-09,Phnom Penh,Snacks and food
+36,471.17,361.1,Wholesaler,INV-202404-00699,2024-04-09,Kandal,Snacks and food
+93,840.9,671.14,Retail shop,INV-202404-00700,2024-04-09,Kandal,Snacks and food
+34,410.3,333.58,Market stall,INV-202404-00701,2024-04-09,Siem Reap,Snacks and food
+118,1012.79,784.53,Restaurant,INV-202404-00702,2024-04-09,Phnom Penh,Snacks and food
+27,418.22,295.72,Retail shop,INV-202404-00703,2024-04-09,Phnom Penh,Personal care
+117,1003.59,875.82,Retail shop,INV-202404-00704,2024-04-09,Battambang,Beverages
+52,733.45,597.94,Market stall,INV-202404-00705,2024-04-09,Siem Reap,Beverages
+126,1259.82,1126.96,Restaurant,INV-202404-00706,2024-04-09,Phnom Penh,Beverages
+55,459.06,397.57,Market stall,INV-202404-00707,2024-04-09,Kampong Cham,Beverages
+54,611.69,474.2,Market stall,INV-202404-00708,2024-04-09,Phnom Penh,Snacks and food
+16,254.28,188.78,Retail shop,INV-202404-00709,2024-04-09,Phnom Penh,Household goods
+12,184.96,157.48,Market stall,INV-202404-00710,2024-04-09,Phnom Penh,Beverages
+35,556.2,444.98,Market stall,INV-202404-00711,2024-04-09,Banteay Meanchey,Snacks and food
+143,914.18,737.59,Minimart,INV-202404-00712,2024-04-10,Phnom Penh,Snacks and food
+42,416.39,310.11,Market stall,INV-202404-00713,2024-04-10,Kampong Cham,Household goods
+81,546.34,439.11,Retail shop,INV-202404-00714,2024-04-10,Battambang,Snacks and food
+87,432.59,325.03,Restaurant,INV-202404-00715,2024-04-10,Phnom Penh,Household goods
+33,158.96,135.43,Market stall,INV-202404-00716,2024-04-10,Kampong Cham,Beverages
+22,224.32,192.76,Retail shop,INV-202404-00717,2024-04-10,Phnom Penh,Beverages
+123,734.71,531.6,Retail shop,INV-202404-00718,2024-04-10,Kandal,Personal care
+13,182.05,156.03,Minimart,INV-202404-00719,2024-04-10,Takeo,Beverages
+39,500.12,378.88,Market stall,INV-202404-00720,2024-04-10,Phnom Penh,Snacks and food
+40,446.38,378.76,Market stall,INV-202404-00721,2024-04-10,Banteay Meanchey,Beverages
+11,113.16,91.27,Retail shop,INV-202404-00722,2024-04-10,Battambang,Snacks and food
+101,605.74,545.66,Wholesaler,INV-202404-00723,2024-04-10,Siem Reap,Beverages
+55,439.79,348.89,Minimart,INV-202404-00724,2024-04-10,Phnom Penh,Snacks and food
+35,383.92,341.65,Minimart,INV-202404-00725,2024-04-10,Phnom Penh,Beverages
+25,189.37,151.53,Restaurant,INV-202404-00726,2024-04-10,Battambang,Snacks and food
+161,667.69,505.81,Restaurant,INV-202404-00727,2024-04-10,Siem Reap,Household goods
+13,172.82,140.71,Retail shop,INV-202404-00728,2024-04-10,Siem Reap,Snacks and food
+132,596.26,406.19,Wholesaler,INV-202404-00729,2024-04-10,Siem Reap,Personal care
+38,578.87,518.08,Market stall,INV-202404-00730,2024-04-10,Battambang,Beverages
+51,463.95,381.93,Restaurant,INV-202404-00731,2024-04-10,Preah Sihanouk,Snacks and food
+86,1375.33,1194.24,Wholesaler,INV-202404-00732,2024-04-10,Phnom Penh,Beverages
+35,470.84,343.64,Retail shop,INV-202404-00733,2024-04-10,Kampong Cham,Household goods
+29,394.71,281.13,Wholesaler,INV-202404-00734,2024-04-10,Kampong Cham,Household goods
+50,311.03,231.76,Restaurant,INV-202404-00735,2024-04-10,Kandal,Baby products
+66,572.89,460.95,Market stall,INV-202404-00736,2024-04-10,Battambang,Snacks and food
+24,320.71,241.28,Minimart,INV-202404-00737,2024-04-10,Siem Reap,Household goods
+52,621.24,519.5,Retail shop,INV-202404-00738,2024-04-10,Banteay Meanchey,Beverages
+50,373.75,267.31,Market stall,INV-202404-00739,2024-04-10,Phnom Penh,Household goods
+26,408.39,309.37,Wholesaler,INV-202404-00740,2024-04-10,Kampong Cham,Household goods
+57,465.44,338.74,Retail shop,INV-202404-00741,2024-04-10,Kampong Cham,Household goods
+91,549.98,450.71,Minimart,INV-202404-00742,2024-04-10,Phnom Penh,Beverages
+49,361.59,276.97,Minimart,INV-202404-00743,2024-04-10,Phnom Penh,Baby products
+184,1051.43,946.43,Restaurant,INV-202404-00744,2024-04-10,Kandal,Beverages
+75,378.2,266.16,Minimart,INV-202404-00745,2024-04-10,Battambang,Personal care
+38,412.89,363.78,Minimart,INV-202404-00746,2024-04-10,Kampong Cham,Beverages
+32,204.6,138.57,Restaurant,INV-202404-00747,2024-04-10,Phnom Penh,Personal care
+39,161.25,130.17,Minimart,INV-202404-00748,2024-04-10,Kampong Cham,Snacks and food
+49,511.32,448.44,Retail shop,INV-202404-00749,2024-04-10,Battambang,Beverages
+27,271.11,199.45,Minimart,INV-202404-00750,2024-04-10,Kandal,Household goods
+22,207.12,181.29,Market stall,INV-202404-00751,2024-04-10,Phnom Penh,Beverages
+44,449.81,388.75,Minimart,INV-202404-00752,2024-04-10,Battambang,Beverages
+72,425.45,348.1,Wholesaler,INV-202404-00753,2024-04-10,Takeo,Snacks and food
+59,582.69,438.56,Restaurant,INV-202404-00754,2024-04-10,Preah Sihanouk,Household goods
+59,855.31,733.28,Wholesaler,INV-202404-00755,2024-04-10,Kampong Cham,Beverages
+54,239.15,207.4,Market stall,INV-202404-00756,2024-04-10,Preah Sihanouk,Beverages
+67,317.25,281.4,Market stall,INV-202404-00757,2024-04-10,Phnom Penh,Beverages
+37,583.33,459.34,Retail shop,INV-202404-00758,2024-04-10,Phnom Penh,Snacks and food
+21,245.73,218.57,Wholesaler,INV-202404-00759,2024-04-10,Kampong Cham,Beverages
+86,898.97,650.53,Restaurant,INV-202404-00760,2024-04-10,Phnom Penh,Personal care
+22,247.52,191.79,Retail shop,INV-202404-00761,2024-04-10,Siem Reap,Baby products
+40,334.74,224.86,Retail shop,INV-202404-00762,2024-04-10,Phnom Penh,Personal care
+49,454.68,359.89,Minimart,INV-202404-00763,2024-04-10,Takeo,Snacks and food
+35,545.67,473.92,Market stall,INV-202404-00764,2024-04-10,Siem Reap,Beverages
+19,253.16,178.32,Retail shop,INV-202404-00765,2024-04-10,Kampong Cham,Personal care
+22,346.77,277.87,Minimart,INV-202404-00766,2024-04-10,Phnom Penh,Snacks and food
+40,330.73,256.85,Market stall,INV-202404-00767,2024-04-10,Siem Reap,Snacks and food
+32,348.94,262.65,Market stall,INV-202404-00768,2024-04-10,Kampong Cham,Household goods
+90,512.13,406.28,Minimart,INV-202404-00769,2024-04-10,Battambang,Snacks and food
+42,635.72,474.89,Minimart,INV-202404-00770,2024-04-10,Phnom Penh,Household goods
+219,971.37,731.64,Minimart,INV-202404-00771,2024-04-10,Preah Sihanouk,Household goods
+37,170.94,120.86,Restaurant,INV-202404-00772,2024-04-10,Kandal,Household goods
+59,373.43,273.57,Retail shop,INV-202404-00773,2024-04-10,Banteay Meanchey,Household goods
+123,639.66,567.47,Restaurant,INV-202404-00774,2024-04-10,Kampong Cham,Beverages
+16,208.0,159.31,Market stall,INV-202404-00775,2024-04-10,Kampong Cham,Snacks and food
+35,514.72,390.02,Wholesaler,INV-202404-00776,2024-04-10,Phnom Penh,Snacks and food
+27,303.52,207.01,Retail shop,INV-202404-00777,2024-04-10,Siem Reap,Personal care
+246,1643.03,1399.55,Market stall,INV-202404-00778,2024-04-10,Battambang,Beverages
+95,701.11,521.52,Market stall,INV-202404-00779,2024-04-10,Takeo,Personal care
+66,430.86,385.85,Retail shop,INV-202404-00780,2024-04-10,Phnom Penh,Beverages
+50,579.38,503.46,Retail shop,INV-202404-00781,2024-04-10,Kandal,Beverages
+82,640.98,509.71,Minimart,INV-202404-00782,2024-04-10,Battambang,Snacks and food
+55,494.94,391.62,Retail shop,INV-202404-00783,2024-04-10,Siem Reap,Snacks and food
+137,703.69,604.76,Wholesaler,INV-202404-00784,2024-04-10,Battambang,Beverages
+15,116.57,93.19,Retail shop,INV-202404-00785,2024-04-10,Banteay Meanchey,Snacks and food
+29,466.06,338.36,Retail shop,INV-202404-00786,2024-04-10,Phnom Penh,Household goods
+150,1160.88,949.15,Minimart,INV-202404-00787,2024-04-10,Banteay Meanchey,Snacks and food
+79,461.05,334.59,Retail shop,INV-202404-00788,2024-04-10,Siem Reap,Household goods
+31,422.96,337.44,Minimart,INV-202404-00789,2024-04-11,Phnom Penh,Snacks and food
+32,420.77,349.67,Minimart,INV-202404-00790,2024-04-11,Preah Sihanouk,Snacks and food
+131,924.81,796.61,Restaurant,INV-202404-00791,2024-04-11,Siem Reap,Beverages
+15,175.39,135.71,Market stall,INV-202404-00792,2024-04-11,Phnom Penh,Baby products
+15,129.08,90.16,Market stall,INV-202404-00793,2024-04-11,Phnom Penh,Personal care
+17,233.93,182.69,Retail shop,INV-202404-00794,2024-04-11,Battambang,Snacks and food
+53,781.77,550.03,Market stall,INV-202404-00795,2024-04-11,Siem Reap,Personal care
+15,229.95,189.14,Wholesaler,INV-202404-00796,2024-04-11,Phnom Penh,Snacks and food
+37,471.35,355.89,Minimart,INV-202404-00797,2024-04-11,Banteay Meanchey,Household goods
+72,503.17,396.44,Retail shop,INV-202404-00798,2024-04-11,Kandal,Snacks and food
+30,318.45,237.47,Restaurant,INV-202404-00799,2024-04-11,Battambang,Snacks and food
+37,324.77,246.34,Retail shop,INV-202404-00800,2024-04-11,Kandal,Household goods
+190,964.99,728.57,Restaurant,INV-202404-00801,2024-04-11,Kampong Cham,Household goods
+75,692.94,595.17,Market stall,INV-202404-00802,2024-04-11,Kampong Cham,Beverages
+53,407.55,288.47,Retail shop,INV-202404-00803,2024-04-11,Kandal,Personal care
+36,367.99,258.05,Market stall,INV-202404-00804,2024-04-11,Battambang,Personal care
+20,256.17,211.59,Minimart,INV-202404-00805,2024-04-11,Preah Sihanouk,Beverages
+22,344.33,317.41,Retail shop,INV-202404-00806,2024-04-11,Siem Reap,Beverages
+33,420.31,332.23,Restaurant,INV-202404-00807,2024-04-11,Kampong Cham,Snacks and food
+54,369.48,332.11,Restaurant,INV-202404-00808,2024-04-11,Phnom Penh,Beverages
+55,448.3,347.07,Retail shop,INV-202404-00809,2024-04-11,Battambang,Baby products
+74,613.69,476.81,Retail shop,INV-202404-00810,2024-04-11,Phnom Penh,Household goods
+34,534.2,467.92,Retail shop,INV-202404-00811,2024-04-11,Kampong Cham,Beverages
+46,413.6,334.42,Restaurant,INV-202404-00812,2024-04-11,Kampong Cham,Snacks and food
+90,686.23,550.42,Minimart,INV-202404-00813,2024-04-11,Banteay Meanchey,Snacks and food
+93,554.67,442.42,Minimart,INV-202404-00814,2024-04-11,Kandal,Snacks and food
+58,577.72,455.93,Restaurant,INV-202404-00815,2024-04-11,Battambang,Snacks and food
+82,999.28,791.31,Minimart,INV-202404-00816,2024-04-11,Phnom Penh,Snacks and food
+172,1416.07,1016.01,Market stall,INV-202404-00817,2024-04-11,Phnom Penh,Personal care
+72,492.81,354.48,Market stall,INV-202404-00818,2024-04-11,Kampong Cham,Personal care
+48,644.18,498.59,Retail shop,INV-202404-00819,2024-04-11,Siem Reap,Snacks and food
+125,974.71,825.64,Minimart,INV-202404-00820,2024-04-11,Battambang,Beverages
+124,1012.12,895.95,Market stall,INV-202404-00821,2024-04-11,Battambang,Beverages
+53,286.92,249.52,Retail shop,INV-202404-00822,2024-04-11,Banteay Meanchey,Beverages
+35,323.43,275.37,Minimart,INV-202404-00823,2024-04-11,Phnom Penh,Beverages
+37,219.08,190.88,Minimart,INV-202404-00824,2024-04-11,Siem Reap,Beverages
+18,244.76,201.85,Retail shop,INV-202404-00825,2024-04-11,Battambang,Beverages
+41,544.6,404.76,Retail shop,INV-202404-00826,2024-04-11,Siem Reap,Snacks and food
+58,446.56,381.18,Minimart,INV-202404-00827,2024-04-11,Phnom Penh,Beverages
+64,970.4,874.61,Minimart,INV-202404-00828,2024-04-11,Preah Sihanouk,Beverages
+90,484.54,376.08,Retail shop,INV-202404-00829,2024-04-11,Kampong Cham,Snacks and food
+56,262.73,195.07,Wholesaler,INV-202404-00830,2024-04-11,Siem Reap,Baby products
+61,811.76,593.54,Minimart,INV-202404-00831,2024-04-11,Battambang,Baby products
+11,174.58,149.46,Restaurant,INV-202404-00832,2024-04-11,Phnom Penh,Beverages
+51,383.6,338.4,Minimart,INV-202404-00833,2024-04-11,Phnom Penh,Beverages
+34,158.08,112.71,Market stall,INV-202404-00834,2024-04-11,Kandal,Household goods
+62,727.23,627.12,Minimart,INV-202404-00835,2024-04-11,Banteay Meanchey,Beverages
+54,260.01,203.64,Market stall,INV-202404-00836,2024-04-11,Phnom Penh,Snacks and food
+83,660.94,582.72,Minimart,INV-202404-00837,2024-04-11,Kandal,Beverages
+44,470.33,375.1,Retail shop,INV-202404-00838,2024-04-11,Phnom Penh,Snacks and food
+27,334.8,264.6,Wholesaler,INV-202404-00839,2024-04-11,Preah Sihanouk,Snacks and food
+143,803.07,553.44,Wholesaler,INV-202404-00840,2024-04-11,Siem Reap,Personal care
+114,836.78,572.59,Restaurant,INV-202404-00841,2024-04-11,Kampong Cham,Personal care
+30,475.51,375.3,Wholesaler,INV-202404-00842,2024-04-11,Phnom Penh,Snacks and food
+63,872.8,710.38,Retail shop,INV-202404-00843,2024-04-11,Phnom Penh,Snacks and food
+43,452.57,323.69,Retail shop,INV-202404-00844,2024-04-11,Phnom Penh,Personal care
+48,479.81,417.91,Retail shop,INV-202404-00845,2024-04-11,Kandal,Beverages
+24,276.73,203.91,Restaurant,INV-202404-00846,2024-04-11,Phnom Penh,Personal care
+43,363.34,311.04,Retail shop,INV-202404-00847,2024-04-11,Battambang,Beverages
+103,929.57,810.36,Retail shop,INV-202404-00848,2024-04-11,Siem Reap,Beverages
+40,523.89,459.48,Retail shop,INV-202404-00849,2024-04-11,Banteay Meanchey,Beverages
+62,353.21,301.44,Retail shop,INV-202404-00850,2024-04-11,Kandal,Beverages
+66,297.35,243.48,Market stall,INV-202404-00851,2024-04-11,Phnom Penh,Snacks and food
+16,245.84,199.79,Market stall,INV-202404-00852,2024-04-11,Takeo,Snacks and food
+76,719.58,564.0,Market stall,INV-202404-00853,2024-04-11,Phnom Penh,Snacks and food
+108,774.9,630.71,Minimart,INV-202404-00854,2024-04-11,Siem Reap,Snacks and food
+15,159.1,113.09,Minimart,INV-202404-00855,2024-04-11,Phnom Penh,Personal care
+93,465.73,330.19,Minimart,INV-202404-00856,2024-04-11,Kampong Cham,Personal care
+85,1083.15,948.78,Retail shop,INV-202404-00857,2024-04-11,Kandal,Beverages
+17,217.09,157.87,Market stall,INV-202404-00858,2024-04-11,Preah Sihanouk,Household goods
+32,239.26,203.86,Minimart,INV-202404-00859,2024-04-11,Phnom Penh,Beverages
+12,173.23,130.57,Retail shop,INV-202404-00860,2024-04-11,Phnom Penh,Household goods
+15,161.26,139.33,Market stall,INV-202404-00861,2024-04-11,Kampong Cham,Beverages
+23,175.17,130.0,Market stall,INV-202404-00862,2024-04-11,Phnom Penh,Baby products
+14,217.02,185.59,Minimart,INV-202404-00863,2024-04-11,Siem Reap,Beverages
+62,343.16,260.09,Retail shop,INV-202404-00864,2024-04-11,Phnom Penh,Baby products
+69,458.17,338.18,Retail shop,INV-202404-00865,2024-04-11,Kandal,Personal care
+52,499.93,356.4,Minimart,INV-202404-00866,2024-04-11,Phnom Penh,Personal care
+36,226.84,161.41,Retail shop,INV-202404-00867,2024-04-11,Kampong Cham,Household goods
+76,361.47,285.1,Minimart,INV-202404-00868,2024-04-11,Kandal,Snacks and food
+28,232.81,181.96,Retail shop,INV-202404-00869,2024-04-11,Phnom Penh,Baby products
+25,301.48,233.47,Minimart,INV-202404-00870,2024-04-11,Banteay Meanchey,Snacks and food
+56,799.94,634.07,Minimart,INV-202404-00871,2024-04-11,Takeo,Snacks and food
+336,2192.95,1763.94,Retail shop,INV-202404-00872,2024-04-11,Kampong Cham,Snacks and food
+33,466.44,346.35,Market stall,INV-202404-00873,2024-04-11,Phnom Penh,Household goods
+32,329.91,250.71,Restaurant,INV-202404-00874,2024-04-11,Takeo,Snacks and food
+72,1029.16,878.22,Minimart,INV-202404-00875,2024-04-11,Phnom Penh,Beverages
+38,447.92,397.73,Retail shop,INV-202404-00876,2024-04-11,Battambang,Beverages
+11,177.14,132.28,Restaurant,INV-202404-00877,2024-04-11,Kandal,Household goods
+80,1067.76,874.4,Minimart,INV-202404-00878,2024-04-11,Battambang,Snacks and food
+64,567.67,434.52,Retail shop,INV-202404-00879,2024-04-12,Phnom Penh,Snacks and food
+211,1458.72,1124.01,Minimart,INV-202404-00880,2024-04-12,Preah Sihanouk,Household goods
+69,862.2,694.71,Wholesaler,INV-202404-00881,2024-04-12,Battambang,Snacks and food
+29,305.32,222.14,Retail shop,INV-202404-00882,2024-04-12,Banteay Meanchey,Personal care
+53,747.32,538.49,Retail shop,INV-202404-00883,2024-04-12,Siem Reap,Household goods
+41,644.65,557.53,Market stall,INV-202404-00884,2024-04-12,Kandal,Beverages
+14,208.27,154.06,Restaurant,INV-202404-00885,2024-04-12,Phnom Penh,Personal care
+21,297.39,271.79,Retail shop,INV-202404-00886,2024-04-12,Banteay Meanchey,Beverages
+217,1505.25,1311.28,Minimart,INV-202404-00887,2024-04-12,Kandal,Beverages
+81,518.68,379.82,Retail shop,INV-202404-00888,2024-04-12,Kandal,Personal care
+135,1342.3,1186.3,Restaurant,INV-202404-00889,2024-04-12,Kampong Cham,Beverages
+95,892.23,808.92,Wholesaler,INV-202404-00890,2024-04-12,Siem Reap,Beverages
+13,189.21,141.63,Minimart,INV-202404-00891,2024-04-12,Battambang,Baby products
+42,435.61,389.93,Minimart,INV-202404-00892,2024-04-12,Siem Reap,Beverages
+49,367.31,320.87,Retail shop,INV-202404-00893,2024-04-12,Takeo,Beverages
+60,932.72,744.82,Market stall,INV-202404-00894,2024-04-12,Kampong Cham,Snacks and food
+143,1163.17,1012.43,Market stall,INV-202404-00895,2024-04-12,Phnom Penh,Beverages
+232,1070.17,734.86,Restaurant,INV-202404-00896,2024-04-12,Phnom Penh,Personal care
+34,272.69,215.01,Market stall,INV-202404-00897,2024-04-12,Phnom Penh,Snacks and food
+41,229.85,187.47,Minimart,INV-202404-00898,2024-04-12,Kandal,Baby products
+46,251.62,209.79,Wholesaler,INV-202404-00899,2024-04-12,Kandal,Snacks and food
+36,559.68,497.37,Retail shop,INV-202404-00900,2024-04-12,Preah Sihanouk,Beverages
+36,522.1,439.83,Market stall,INV-202404-00901,2024-04-12,Kandal,Beverages
+36,405.36,280.21,Minimart,INV-202404-00902,2024-04-12,Phnom Penh,Personal care
+191,1709.0,1208.01,Market stall,INV-202404-00903,2024-04-12,Phnom Penh,Personal care
+23,329.13,283.5,Minimart,INV-202404-00904,2024-04-12,Siem Reap,Beverages
+130,733.12,558.81,Minimart,INV-202404-00905,2024-04-12,Siem Reap,Household goods
+32,354.35,281.17,Restaurant,INV-202404-00906,2024-04-12,Takeo,Snacks and food
+38,596.5,472.29,Retail shop,INV-202404-00907,2024-04-12,Phnom Penh,Baby products
+93,1080.5,912.64,Wholesaler,INV-202404-00908,2024-04-12,Takeo,Beverages
+30,458.71,394.16,Retail shop,INV-202404-00909,2024-04-12,Phnom Penh,Beverages
+29,333.02,249.43,Restaurant,INV-202404-00910,2024-04-12,Kandal,Snacks and food
+125,680.9,593.73,Wholesaler,INV-202404-00911,2024-04-12,Kandal,Beverages
+64,326.22,235.99,Market stall,INV-202404-00912,2024-04-12,Phnom Penh,Personal care
+14,128.18,110.48,Retail shop,INV-202404-00913,2024-04-12,Banteay Meanchey,Beverages
+76,600.59,480.09,Retail shop,INV-202404-00914,2024-04-12,Kandal,Snacks and food
+61,264.22,227.46,Market stall,INV-202404-00915,2024-04-12,Takeo,Beverages
+22,302.92,232.97,Retail shop,INV-202404-00916,2024-04-12,Siem Reap,Baby products
+115,583.18,515.14,Minimart,INV-202404-00917,2024-04-12,Banteay Meanchey,Beverages
+31,302.18,266.9,Minimart,INV-202404-00918,2024-04-12,Siem Reap,Beverages
+101,829.07,649.48,Market stall,INV-202404-00919,2024-04-12,Kandal,Baby products
+9,70.77,54.73,Market stall,INV-202404-00920,2024-04-12,Phnom Penh,Snacks and food
+30,358.19,280.76,Restaurant,INV-202404-00921,2024-04-12,Siem Reap,Snacks and food
+20,185.73,149.15,Minimart,INV-202404-00922,2024-04-12,Phnom Penh,Snacks and food
+107,475.92,387.98,Retail shop,INV-202404-00923,2024-04-12,Preah Sihanouk,Baby products
+73,378.85,328.62,Restaurant,INV-202404-00924,2024-04-12,Kandal,Beverages
+19,128.15,97.08,Minimart,INV-202404-00925,2024-04-12,Battambang,Household goods
+104,1437.79,1199.78,Minimart,INV-202404-00926,2024-04-12,Phnom Penh,Snacks and food
+9,124.86,91.57,Minimart,INV-202404-00927,2024-04-12,Battambang,Household goods
+153,834.65,646.84,Wholesaler,INV-202404-00928,2024-04-12,Siem Reap,Snacks and food
+20,188.84,172.52,Restaurant,INV-202404-00929,2024-04-12,Kandal,Beverages
+46,311.04,280.1,Minimart,INV-202404-00930,2024-04-12,Kampong Cham,Beverages
+97,665.91,601.77,Retail shop,INV-202404-00931,2024-04-12,Kandal,Beverages
+96,703.12,609.79,Retail shop,INV-202404-00932,2024-04-12,Kandal,Beverages
+16,134.71,117.88,Minimart,INV-202404-00933,2024-04-12,Takeo,Beverages
+15,131.04,98.3,Minimart,INV-202404-00934,2024-04-12,Phnom Penh,Snacks and food
+45,458.96,356.0,Restaurant,INV-202404-00935,2024-04-12,Phnom Penh,Baby products
+28,369.53,328.22,Retail shop,INV-202404-00936,2024-04-12,Preah Sihanouk,Beverages
+48,478.34,381.13,Market stall,INV-202404-00937,2024-04-12,Phnom Penh,Snacks and food
+48,546.58,468.39,Retail shop,INV-202404-00938,2024-04-12,Phnom Penh,Beverages
+79,886.7,659.56,Market stall,INV-202404-00939,2024-04-12,Phnom Penh,Household goods
+19,171.56,133.89,Retail shop,INV-202404-00940,2024-04-12,Phnom Penh,Baby products
+81,818.95,575.8,Minimart,INV-202404-00941,2024-04-12,Kampong Cham,Personal care
+40,602.59,519.34,Retail shop,INV-202404-00942,2024-04-12,Banteay Meanchey,Beverages
+59,445.51,361.17,Market stall,INV-202404-00943,2024-04-12,Phnom Penh,Snacks and food
+12,189.88,170.56,Retail shop,INV-202404-00944,2024-04-12,Phnom Penh,Beverages
+23,189.24,169.47,Market stall,INV-202404-00945,2024-04-12,Phnom Penh,Beverages
+35,487.14,415.14,Retail shop,INV-202404-00946,2024-04-12,Kampong Cham,Beverages
+52,551.76,468.16,Market stall,INV-202404-00947,2024-04-12,Battambang,Beverages
+63,687.81,512.31,Minimart,INV-202404-00948,2024-04-12,Banteay Meanchey,Personal care
+346,2264.17,1963.09,Retail shop,INV-202404-00949,2024-04-12,Kampong Cham,Beverages
+22,281.63,249.68,Market stall,INV-202404-00950,2024-04-12,Kandal,Beverages
+22,256.56,199.73,Retail shop,INV-202404-00951,2024-04-12,Phnom Penh,Baby products
+68,1044.97,905.09,Market stall,INV-202404-00952,2024-04-12,Preah Sihanouk,Beverages
+45,471.16,415.97,Retail shop,INV-202404-00953,2024-04-12,Siem Reap,Beverages
+257,1475.36,1064.64,Retail shop,INV-202404-00954,2024-04-12,Banteay Meanchey,Household goods
+28,311.8,272.9,Restaurant,INV-202404-00955,2024-04-12,Kampong Cham,Beverages
+125,1652.59,1146.94,Retail shop,INV-202404-00956,2024-04-12,Kandal,Personal care
+15,92.95,75.58,Minimart,INV-202404-00957,2024-04-12,Siem Reap,Snacks and food
+97,630.12,543.69,Minimart,INV-202404-00958,2024-04-12,Battambang,Beverages
+58,817.39,713.64,Minimart,INV-202404-00959,2024-04-12,Kandal,Beverages
+106,519.01,377.13,Retail shop,INV-202404-00960,2024-04-12,Battambang,Household goods
+202,1008.54,718.44,Retail shop,INV-202404-00961,2024-04-12,Siem Reap,Personal care
+34,523.29,476.72,Wholesaler,INV-202404-00962,2024-04-12,Kandal,Beverages
+53,499.01,359.54,Wholesaler,INV-202404-00963,2024-04-12,Siem Reap,Household goods
+38,579.41,426.08,Retail shop,INV-202404-00964,2024-04-12,Kampong Cham,Baby products
+172,1640.14,1199.2,Wholesaler,INV-202404-00965,2024-04-12,Preah Sihanouk,Baby products
+43,432.12,380.93,Wholesaler,INV-202404-00966,2024-04-12,Banteay Meanchey,Beverages
+66,801.77,601.12,Wholesaler,INV-202404-00967,2024-04-12,Phnom Penh,Baby products
+54,457.64,345.57,Wholesaler,INV-202404-00968,2024-04-12,Siem Reap,Household goods
+26,163.4,115.52,Retail shop,INV-202404-00969,2024-04-12,Banteay Meanchey,Personal care
+271,2800.14,2429.53,Retail shop,INV-202404-00970,2024-04-12,Kampong Cham,Beverages
+44,647.77,502.24,Restaurant,INV-202404-00971,2024-04-12,Kampong Cham,Household goods
+103,496.57,385.89,Restaurant,INV-202404-00972,2024-04-12,Phnom Penh,Snacks and food
+91,829.1,633.72,Wholesaler,INV-202404-00973,2024-04-12,Siem Reap,Snacks and food
+60,690.69,561.41,Retail shop,INV-202404-00974,2024-04-12,Siem Reap,Snacks and food
+24,232.17,170.67,Wholesaler,INV-202404-00975,2024-04-12,Battambang,Personal care
+41,505.83,444.38,Minimart,INV-202404-00976,2024-04-12,Phnom Penh,Beverages
+116,672.59,539.55,Restaurant,INV-202404-00977,2024-04-12,Kandal,Snacks and food
+24,210.29,183.91,Minimart,INV-202404-00978,2024-04-12,Kampong Cham,Beverages
+128,553.51,492.57,Market stall,INV-202404-00979,2024-04-12,Phnom Penh,Beverages
+51,492.15,381.75,Minimart,INV-202404-00980,2024-04-12,Kandal,Snacks and food
+37,489.34,348.39,Minimart,INV-202404-00981,2024-04-12,Banteay Meanchey,Personal care
+129,1787.99,1504.18,Retail shop,INV-202404-00982,2024-04-12,Preah Sihanouk,Beverages
+33,390.21,340.42,Minimart,INV-202404-00983,2024-04-12,Preah Sihanouk,Beverages
+68,390.5,302.58,Retail shop,INV-202404-00984,2024-04-12,Kandal,Snacks and food
+23,359.13,270.24,Minimart,INV-202404-00985,2024-04-12,Siem Reap,Snacks and food
+125,585.05,428.96,Retail shop,INV-202404-00986,2024-04-12,Phnom Penh,Household goods
+36,248.97,195.08,Minimart,INV-202404-00987,2024-04-12,Preah Sihanouk,Snacks and food
+30,431.9,307.76,Restaurant,INV-202404-00988,2024-04-12,Kampong Cham,Personal care
+31,384.92,277.5,Market stall,INV-202404-00989,2024-04-13,Phnom Penh,Household goods
+50,345.54,264.22,Market stall,INV-202404-00990,2024-04-13,Phnom Penh,Baby products
+35,382.37,290.45,Retail shop,INV-202404-00991,2024-04-13,Preah Sihanouk,Snacks and food
+49,448.08,382.86,Minimart,INV-202404-00992,2024-04-13,Phnom Penh,Beverages
+36,179.06,152.85,Wholesaler,INV-202404-00993,2024-04-13,Battambang,Beverages
+43,404.8,332.36,Minimart,INV-202404-00994,2024-04-13,Kandal,Beverages
+41,471.28,394.07,Restaurant,INV-202404-00995,2024-04-13,Phnom Penh,Beverages
+25,365.62,252.3,Restaurant,INV-202404-00996,2024-04-13,Phnom Penh,Personal care
+51,708.68,639.61,Retail shop,INV-202404-00997,2024-04-13,Preah Sihanouk,Beverages
+91,586.08,522.88,Market stall,INV-202404-00998,2024-04-13,Phnom Penh,Beverages
+167,793.92,582.69,Retail shop,INV-202404-00999,2024-04-13,Phnom Penh,Household goods
+36,516.38,410.42,Minimart,INV-202404-01000,2024-04-13,Phnom Penh,Snacks and food
+34,523.44,367.93,Wholesaler,INV-202404-01001,2024-04-13,Banteay Meanchey,Personal care
+28,203.73,161.01,Wholesaler,INV-202404-01002,2024-04-13,Siem Reap,Snacks and food
+33,436.28,335.29,Minimart,INV-202404-01003,2024-04-13,Takeo,Snacks and food
+21,324.58,289.47,Wholesaler,INV-202404-01004,2024-04-13,Siem Reap,Beverages
+22,324.2,244.31,Retail shop,INV-202404-01005,2024-04-13,Takeo,Household goods
+55,533.73,440.88,Wholesaler,INV-202404-01006,2024-04-13,Kandal,Snacks and food
+25,250.34,221.71,Wholesaler,INV-202404-01007,2024-04-13,Battambang,Beverages
+38,551.29,493.12,Market stall,INV-202404-01008,2024-04-13,Kandal,Beverages
+87,425.51,310.67,Restaurant,INV-202404-01009,2024-04-13,Phnom Penh,Personal care
+24,351.8,270.6,Market stall,INV-202404-01010,2024-04-13,Phnom Penh,Snacks and food
+57,544.86,448.91,Minimart,INV-202404-01011,2024-04-13,Phnom Penh,Beverages
+76,1086.3,873.2,Market stall,INV-202404-01012,2024-04-13,Siem Reap,Snacks and food
+46,717.44,561.59,Retail shop,INV-202404-01013,2024-04-13,Phnom Penh,Snacks and food
+48,368.62,298.52,Market stall,INV-202404-01014,2024-04-13,Siem Reap,Snacks and food
+22,297.22,219.05,Retail shop,INV-202404-01015,2024-04-13,Phnom Penh,Household goods
+18,161.83,141.66,Wholesaler,INV-202404-01016,2024-04-13,Phnom Penh,Beverages
+50,321.58,233.06,Market stall,INV-202404-01017,2024-04-13,Siem Reap,Personal care
+39,367.1,287.96,Wholesaler,INV-202404-01018,2024-04-13,Kampong Cham,Snacks and food
+13,212.27,180.78,Wholesaler,INV-202404-01019,2024-04-13,Kampong Cham,Beverages
+60,797.87,612.91,Retail shop,INV-202404-01020,2024-04-13,Kandal,Snacks and food
+64,315.28,281.3,Minimart,INV-202404-01021,2024-04-13,Kandal,Beverages
+114,597.83,420.03,Market stall,INV-202404-01022,2024-04-13,Phnom Penh,Personal care
+28,303.74,258.99,Retail shop,INV-202404-01023,2024-04-13,Phnom Penh,Beverages
+39,564.96,419.09,Restaurant,INV-202404-01024,2024-04-13,Siem Reap,Household goods
+16,246.23,193.33,Retail shop,INV-202404-01025,2024-04-13,Kampong Cham,Snacks and food
+30,397.74,293.17,Retail shop,INV-202404-01026,2024-04-13,Siem Reap,Household goods
+65,486.75,370.77,Restaurant,INV-202404-01027,2024-04-13,Kandal,Baby products
+22,288.95,254.79,Retail shop,INV-202404-01028,2024-04-13,Phnom Penh,Beverages
+44,682.81,514.11,Minimart,INV-202404-01029,2024-04-13,Siem Reap,Snacks and food
+94,570.26,433.32,Retail shop,INV-202404-01030,2024-04-13,Phnom Penh,Household goods
+44,564.39,450.74,Retail shop,INV-202404-01031,2024-04-13,Banteay Meanchey,Baby products
+35,328.39,290.76,Minimart,INV-202404-01032,2024-04-13,Banteay Meanchey,Beverages
+43,531.86,425.33,Retail shop,INV-202404-01033,2024-04-13,Siem Reap,Snacks and food
+22,307.31,274.27,Retail shop,INV-202404-01034,2024-04-13,Siem Reap,Beverages
+100,1013.8,804.31,Market stall,INV-202404-01035,2024-04-13,Battambang,Snacks and food
+15,171.87,147.72,Retail shop,INV-202404-01036,2024-04-13,Kandal,Beverages
+15,84.54,60.04,Minimart,INV-202404-01037,2024-04-13,Kampong Cham,Personal care
+28,336.1,296.37,Minimart,INV-202404-01038,2024-04-13,Preah Sihanouk,Beverages
+101,749.1,579.91,Restaurant,INV-202404-01039,2024-04-13,Phnom Penh,Baby products
+32,300.68,240.95,Retail shop,INV-202404-01040,2024-04-13,Siem Reap,Snacks and food
+62,447.44,316.74,Wholesaler,INV-202404-01041,2024-04-13,Phnom Penh,Personal care
+55,434.93,366.71,Market stall,INV-202404-01042,2024-04-13,Phnom Penh,Beverages
+57,323.82,242.01,Market stall,INV-202404-01043,2024-04-13,Phnom Penh,Household goods
+18,274.06,194.32,Wholesaler,INV-202404-01044,2024-04-13,Phnom Penh,Personal care
+21,257.84,228.59,Wholesaler,INV-202404-01045,2024-04-13,Kampong Cham,Beverages
+289,1311.37,1116.57,Market stall,INV-202404-01046,2024-04-13,Kandal,Beverages
+77,787.13,588.88,Market stall,INV-202404-01047,2024-04-13,Phnom Penh,Baby products
+22,244.59,167.67,Retail shop,INV-202404-01048,2024-04-13,Phnom Penh,Personal care
+10,135.15,102.75,Minimart,INV-202404-01049,2024-04-13,Kandal,Baby products
+40,192.88,144.1,Minimart,INV-202404-01050,2024-04-13,Phnom Penh,Household goods
+110,1346.89,1055.14,Minimart,INV-202404-01051,2024-04-13,Preah Sihanouk,Snacks and food
+123,931.49,821.37,Minimart,INV-202404-01052,2024-04-13,Kandal,Beverages
+91,466.22,349.62,Retail shop,INV-202404-01053,2024-04-13,Kampong Cham,Baby products
+54,557.54,411.52,Minimart,INV-202404-01054,2024-04-13,Phnom Penh,Household goods
+64,273.6,212.6,Wholesaler,INV-202404-01055,2024-04-13,Phnom Penh,Snacks and food
+76,697.32,609.82,Retail shop,INV-202404-01056,2024-04-13,Battambang,Beverages
+40,512.1,445.88,Wholesaler,INV-202404-01057,2024-04-13,Battambang,Beverages
+31,173.32,126.34,Retail shop,INV-202404-01058,2024-04-13,Phnom Penh,Personal care
+19,118.18,98.85,Retail shop,INV-202404-01059,2024-04-13,Siem Reap,Snacks and food
+69,389.73,287.69,Retail shop,INV-202404-01060,2024-04-13,Siem Reap,Household goods
+25,333.94,253.59,Retail shop,INV-202404-01061,2024-04-13,Siem Reap,Snacks and food
+25,204.67,161.04,Retail shop,INV-202404-01062,2024-04-13,Banteay Meanchey,Snacks and food
+33,495.67,351.0,Retail shop,INV-202404-01063,2024-04-13,Siem Reap,Personal care
+77,480.92,358.44,Minimart,INV-202404-01064,2024-04-13,Siem Reap,Snacks and food
+27,398.83,317.21,Market stall,INV-202404-01065,2024-04-13,Kampong Cham,Snacks and food
+309,2730.82,2377.56,Retail shop,INV-202404-01066,2024-04-13,Siem Reap,Beverages
+46,281.71,212.66,Minimart,INV-202404-01067,2024-04-13,Kampong Cham,Baby products
+24,344.67,250.81,Retail shop,INV-202404-01068,2024-04-13,Siem Reap,Household goods
+173,802.78,694.51,Retail shop,INV-202404-01069,2024-04-13,Preah Sihanouk,Beverages
+33,505.39,406.53,Market stall,INV-202404-01070,2024-04-13,Battambang,Snacks and food
+53,781.99,593.41,Minimart,INV-202404-01071,2024-04-13,Siem Reap,Baby products
+25,227.3,174.24,Minimart,INV-202404-01072,2024-04-13,Battambang,Snacks and food
+47,508.06,338.48,Restaurant,INV-202404-01073,2024-04-13,Banteay Meanchey,Personal care
+46,602.26,425.27,Retail shop,INV-202404-01074,2024-04-13,Phnom Penh,Personal care
+34,343.26,249.35,Market stall,INV-202404-01075,2024-04-13,Battambang,Household goods
+49,597.45,455.09,Retail shop,INV-202404-01076,2024-04-13,Kandal,Baby products
+96,758.59,599.09,Retail shop,INV-202404-01077,2024-04-13,Preah Sihanouk,Snacks and food
+108,1116.45,950.36,Minimart,INV-202404-01078,2024-04-13,Phnom Penh,Beverages
+18,254.75,204.2,Retail shop,INV-202404-01079,2024-04-13,Battambang,Snacks and food
+31,475.32,414.23,Wholesaler,INV-202404-01080,2024-04-13,Siem Reap,Beverages
+89,357.6,307.88,Minimart,INV-202404-01081,2024-04-13,Battambang,Beverages
+57,858.48,645.64,Restaurant,INV-202404-01082,2024-04-13,Phnom Penh,Household goods
+132,563.32,476.97,Restaurant,INV-202404-01083,2024-04-13,Takeo,Beverages
+39,513.39,374.34,Retail shop,INV-202404-01084,2024-04-13,Phnom Penh,Household goods
+68,282.83,206.23,Market stall,INV-202404-01085,2024-04-13,Battambang,Household goods
+25,320.1,220.73,Restaurant,INV-202404-01086,2024-04-13,Phnom Penh,Personal care
+173,852.45,675.41,Restaurant,INV-202404-01087,2024-04-13,Battambang,Snacks and food
+43,509.75,455.23,Minimart,INV-202404-01088,2024-04-13,Phnom Penh,Beverages
+35,364.57,323.52,Minimart,INV-202404-01089,2024-04-13,Phnom Penh,Beverages
+67,854.84,602.71,Market stall,INV-202404-01090,2024-04-13,Preah Sihanouk,Personal care
+70,329.57,238.66,Retail shop,INV-202404-01091,2024-04-13,Kampong Cham,Household goods
+57,545.12,375.21,Wholesaler,INV-202404-01092,2024-04-13,Siem Reap,Personal care
+158,1960.71,1609.37,Retail shop,INV-202404-01093,2024-04-13,Preah Sihanouk,Snacks and food
+69,299.91,253.51,Retail shop,INV-202404-01094,2024-04-13,Phnom Penh,Snacks and food
+172,1896.83,1524.88,Wholesaler,INV-202404-01095,2024-04-13,Siem Reap,Snacks and food
+117,756.04,545.43,Retail shop,INV-202404-01096,2024-04-15,Phnom Penh,Household goods
+17,262.85,219.06,Retail shop,INV-202404-01097,2024-04-15,Takeo,Beverages
+13,173.25,123.66,Minimart,INV-202404-01098,2024-04-15,Kampong Cham,Personal care
+41,447.84,394.05,Restaurant,INV-202404-01099,2024-04-15,Preah Sihanouk,Beverages
+35,512.65,373.07,Retail shop,INV-202404-01100,2024-04-15,Siem Reap,Household goods
+54,369.4,293.04,Market stall,INV-202404-01101,2024-04-15,Kampong Cham,Snacks and food
+21,291.69,255.04,Minimart,INV-202404-01102,2024-04-15,Kandal,Beverages
+26,245.36,196.49,Minimart,INV-202404-01103,2024-04-15,Takeo,Snacks and food
+121,620.61,496.96,Restaurant,INV-202404-01104,2024-04-15,Phnom Penh,Snacks and food
+42,664.25,506.91,Wholesaler,INV-202404-01105,2024-04-15,Phnom Penh,Snacks and food
+80,411.68,323.17,Retail shop,INV-202404-01106,2024-04-15,Phnom Penh,Snacks and food
+44,465.15,322.47,Minimart,INV-202404-01107,2024-04-15,Phnom Penh,Personal care
+22,229.83,197.04,Restaurant,INV-202404-01108,2024-04-15,Battambang,Beverages
+53,687.42,537.86,Wholesaler,INV-202404-01109,2024-04-15,Kampong Cham,Snacks and food
+60,384.78,291.37,Wholesaler,INV-202404-01110,2024-04-15,Kandal,Household goods
+58,906.81,765.33,Wholesaler,INV-202404-01111,2024-04-15,Banteay Meanchey,Beverages
+46,284.78,220.1,Retail shop,INV-202404-01112,2024-04-15,Phnom Penh,Snacks and food
+84,672.03,585.28,Minimart,INV-202404-01113,2024-04-15,Takeo,Beverages
+72,797.17,674.54,Minimart,INV-202404-01114,2024-04-15,Phnom Penh,Beverages
+54,578.53,470.12,Wholesaler,INV-202404-01115,2024-04-15,Siem Reap,Snacks and food
+95,1218.97,897.12,Retail shop,INV-202404-01116,2024-04-15,Siem Reap,Personal care
+26,116.27,98.72,Restaurant,INV-202404-01117,2024-04-15,Phnom Penh,Beverages
+68,712.19,618.34,Retail shop,INV-202404-01118,2024-04-15,Kampong Cham,Beverages
+145,1623.59,1127.82,Retail shop,INV-202404-01119,2024-04-15,Kampong Cham,Personal care
+79,427.68,336.08,Market stall,INV-202404-01120,2024-04-15,Preah Sihanouk,Baby products
+194,1405.05,1123.83,Wholesaler,INV-202404-01121,2024-04-15,Battambang,Snacks and food
+27,224.01,159.85,Retail shop,INV-202404-01122,2024-04-15,Phnom Penh,Personal care
+11,167.2,130.88,Wholesaler,INV-202404-01123,2024-04-15,Siem Reap,Snacks and food
+18,268.5,233.54,Market stall,INV-202404-01124,2024-04-15,Kampong Cham,Beverages
+136,1674.91,1220.94,Retail shop,INV-202404-01125,2024-04-15,Kampong Cham,Household goods
+28,317.99,235.73,Market stall,INV-202404-01126,2024-04-15,Phnom Penh,Personal care
+48,222.32,192.81,Minimart,INV-202404-01127,2024-04-15,Kandal,Beverages
+40,238.31,184.49,Retail shop,INV-202404-01128,2024-04-15,Siem Reap,Snacks and food
+49,662.68,589.48,Restaurant,INV-202404-01129,2024-04-15,Kampong Cham,Beverages
+48,402.04,335.57,Minimart,INV-202404-01130,2024-04-15,Siem Reap,Beverages
+42,352.04,274.05,Market stall,INV-202404-01131,2024-04-15,Takeo,Snacks and food
+33,436.31,316.78,Wholesaler,INV-202404-01132,2024-04-15,Phnom Penh,Household goods
+101,629.75,497.79,Restaurant,INV-202404-01133,2024-04-15,Kandal,Snacks and food
+39,602.17,494.03,Minimart,INV-202404-01134,2024-04-15,Phnom Penh,Snacks and food
+80,722.24,555.48,Retail shop,INV-202404-01135,2024-04-15,Kampong Cham,Baby products
+9,112.95,87.53,Market stall,INV-202404-01136,2024-04-15,Phnom Penh,Household goods
+28,269.45,228.84,Retail shop,INV-202404-01137,2024-04-15,Takeo,Beverages
+32,196.99,149.14,Minimart,INV-202404-01138,2024-04-15,Battambang,Household goods
+12,137.78,103.29,Restaurant,INV-202404-01139,2024-04-15,Banteay Meanchey,Household goods
+84,1196.05,1014.78,Restaurant,INV-202404-01140,2024-04-15,Banteay Meanchey,Beverages
+27,278.83,236.41,Retail shop,INV-202404-01141,2024-04-15,Battambang,Beverages
+37,511.58,452.32,Wholesaler,INV-202404-01142,2024-04-15,Preah Sihanouk,Beverages
+48,616.82,474.3,Minimart,INV-202404-01143,2024-04-15,Kandal,Snacks and food
+69,499.94,376.71,Market stall,INV-202404-01144,2024-04-15,Kampong Cham,Baby products
+93,838.47,574.08,Retail shop,INV-202404-01145,2024-04-15,Siem Reap,Personal care
+9,136.81,110.75,Wholesaler,INV-202404-01146,2024-04-15,Battambang,Snacks and food
+42,584.63,511.19,Retail shop,INV-202404-01147,2024-04-15,Siem Reap,Beverages
+51,381.81,334.05,Restaurant,INV-202404-01148,2024-04-15,Phnom Penh,Beverages
+13,163.86,116.63,Restaurant,INV-202404-01149,2024-04-15,Kampong Cham,Personal care
+25,270.05,191.53,Retail shop,INV-202404-01150,2024-04-15,Kandal,Household goods
+31,492.06,354.0,Minimart,INV-202404-01151,2024-04-15,Battambang,Personal care
+61,443.98,388.51,Retail shop,INV-202404-01152,2024-04-15,Phnom Penh,Beverages
+35,306.0,265.97,Wholesaler,INV-202404-01153,2024-04-15,Takeo,Beverages
+16,210.89,168.33,Wholesaler,INV-202404-01154,2024-04-15,Phnom Penh,Snacks and food
+44,666.92,465.9,Restaurant,INV-202404-01155,2024-04-15,Preah Sihanouk,Personal care
+132,1229.12,963.39,Retail shop,INV-202404-01156,2024-04-15,Phnom Penh,Household goods
+143,876.01,694.7,Market stall,INV-202404-01157,2024-04-15,Takeo,Snacks and food
+51,239.02,213.07,Wholesaler,INV-202404-01158,2024-04-15,Phnom Penh,Beverages
+15,213.21,159.76,Wholesaler,INV-202404-01159,2024-04-15,Kandal,Snacks and food
+57,279.23,208.65,Market stall,INV-202404-01160,2024-04-15,Takeo,Household goods
+71,484.14,352.83,Minimart,INV-202404-01161,2024-04-15,Siem Reap,Personal care
+50,599.09,466.79,Market stall,INV-202404-01162,2024-04-15,Phnom Penh,Snacks and food
+61,714.01,541.57,Wholesaler,INV-202404-01163,2024-04-15,Kandal,Snacks and food
+120,608.3,433.38,Restaurant,INV-202404-01164,2024-04-15,Kandal,Personal care
+25,170.77,123.2,Market stall,INV-202404-01165,2024-04-15,Phnom Penh,Personal care
+56,540.75,407.61,Market stall,INV-202404-01166,2024-04-15,Siem Reap,Household goods
+29,395.26,339.75,Retail shop,INV-202404-01167,2024-04-15,Siem Reap,Beverages
+53,487.6,386.53,Market stall,INV-202404-01168,2024-04-15,Siem Reap,Snacks and food
+376,1598.53,1386.68,Retail shop,INV-202404-01169,2024-04-15,Kampong Cham,Beverages
+25,182.6,139.92,Retail shop,INV-202404-01170,2024-04-15,Kandal,Household goods
+42,502.96,412.91,Retail shop,INV-202404-01171,2024-04-15,Phnom Penh,Snacks and food
+23,346.51,245.48,Retail shop,INV-202404-01172,2024-04-15,Phnom Penh,Personal care
+84,463.06,344.73,Restaurant,INV-202404-01173,2024-04-15,Phnom Penh,Household goods
+70,461.46,321.07,Market stall,INV-202404-01174,2024-04-15,Phnom Penh,Personal care
+88,607.99,527.35,Retail shop,INV-202404-01175,2024-04-15,Phnom Penh,Beverages
+54,290.08,222.82,Wholesaler,INV-202404-01176,2024-04-15,Phnom Penh,Household goods
+101,842.17,600.56,Wholesaler,INV-202404-01177,2024-04-15,Siem Reap,Personal care
+42,363.04,266.07,Restaurant,INV-202404-01178,2024-04-15,Banteay Meanchey,Household goods
+35,298.3,208.11,Restaurant,INV-202404-01179,2024-04-15,Siem Reap,Personal care
+41,496.29,376.99,Market stall,INV-202404-01180,2024-04-15,Kandal,Household goods
+30,304.82,234.04,Wholesaler,INV-202404-01181,2024-04-15,Phnom Penh,Snacks and food
+42,350.38,259.45,Retail shop,INV-202404-01182,2024-04-15,Battambang,Household goods
+25,134.78,106.88,Restaurant,INV-202404-01183,2024-04-15,Siem Reap,Snacks and food
+73,1009.45,869.92,Restaurant,INV-202404-01184,2024-04-15,Preah Sihanouk,Beverages
+59,634.43,468.34,Retail shop,INV-202404-01185,2024-04-15,Siem Reap,Household goods
+128,568.35,411.75,Retail shop,INV-202404-01186,2024-04-15,Battambang,Personal care
+19,238.59,179.62,Minimart,INV-202404-01187,2024-04-15,Phnom Penh,Household goods
+87,1312.76,942.36,Market stall,INV-202404-01188,2024-04-15,Banteay Meanchey,Household goods
+25,311.28,266.3,Retail shop,INV-202404-01189,2024-04-16,Kampong Cham,Beverages
+30,195.03,170.06,Minimart,INV-202404-01190,2024-04-16,Preah Sihanouk,Beverages
+58,658.92,451.93,Wholesaler,INV-202404-01191,2024-04-16,Phnom Penh,Personal care
+32,272.15,217.61,Retail shop,INV-202404-01192,2024-04-16,Banteay Meanchey,Snacks and food
+24,294.69,219.69,Restaurant,INV-202404-01193,2024-04-16,Siem Reap,Household goods
+15,111.22,82.96,Minimart,INV-202404-01194,2024-04-16,Phnom Penh,Household goods
+19,244.02,182.63,Restaurant,INV-202404-01195,2024-04-16,Banteay Meanchey,Household goods
+37,572.88,406.69,Market stall,INV-202404-01196,2024-04-16,Kandal,Household goods
+232,944.17,730.64,Minimart,INV-202404-01197,2024-04-16,Phnom Penh,Snacks and food
+138,1034.87,733.87,Market stall,INV-202404-01198,2024-04-16,Battambang,Personal care
+53,255.94,228.93,Minimart,INV-202404-01199,2024-04-16,Phnom Penh,Beverages
+19,286.24,198.09,Minimart,INV-202404-01200,2024-04-16,Banteay Meanchey,Personal care
+57,516.93,352.64,Restaurant,INV-202404-01201,2024-04-16,Kampong Cham,Personal care
+36,380.25,296.33,Retail shop,INV-202404-01202,2024-04-16,Preah Sihanouk,Snacks and food
+114,1268.71,962.05,Restaurant,INV-202404-01203,2024-04-16,Preah Sihanouk,Baby products
+18,254.49,211.29,Retail shop,INV-202404-01204,2024-04-16,Battambang,Beverages
+133,1320.71,918.36,Wholesaler,INV-202404-01205,2024-04-16,Battambang,Personal care
+46,389.28,285.64,Wholesaler,INV-202404-01206,2024-04-16,Kandal,Baby products
+78,395.14,317.94,Minimart,INV-202404-01207,2024-04-16,Preah Sihanouk,Snacks and food
+22,320.21,280.93,Restaurant,INV-202404-01208,2024-04-16,Battambang,Beverages
+45,597.46,480.86,Restaurant,INV-202404-01209,2024-04-16,Siem Reap,Snacks and food
+31,485.06,365.27,Retail shop,INV-202404-01210,2024-04-16,Phnom Penh,Household goods
+112,1202.35,898.63,Restaurant,INV-202404-01211,2024-04-16,Kandal,Personal care
+37,514.78,448.21,Retail shop,INV-202404-01212,2024-04-16,Siem Reap,Beverages
+53,433.75,332.45,Wholesaler,INV-202404-01213,2024-04-16,Phnom Penh,Household goods
+11,86.99,66.93,Retail shop,INV-202404-01214,2024-04-16,Takeo,Snacks and food
+37,504.88,412.13,Minimart,INV-202404-01215,2024-04-16,Siem Reap,Beverages
+25,325.74,279.72,Retail shop,INV-202404-01216,2024-04-16,Phnom Penh,Beverages
+17,237.31,166.34,Market stall,INV-202404-01217,2024-04-16,Kandal,Personal care
+56,281.26,190.8,Retail shop,INV-202404-01218,2024-04-16,Phnom Penh,Personal care
+10,151.63,107.24,Minimart,INV-202404-01219,2024-04-16,Phnom Penh,Personal care
+77,777.6,600.45,Restaurant,INV-202404-01220,2024-04-16,Phnom Penh,Baby products
+27,237.01,169.17,Wholesaler,INV-202404-01221,2024-04-16,Preah Sihanouk,Household goods
+68,710.69,523.11,Minimart,INV-202404-01222,2024-04-16,Phnom Penh,Household goods
+49,514.14,395.09,Retail shop,INV-202404-01223,2024-04-16,Siem Reap,Baby products
+154,947.51,732.87,Retail shop,INV-202404-01224,2024-04-16,Phnom Penh,Snacks and food
+39,564.71,426.53,Market stall,INV-202404-01225,2024-04-16,Kandal,Baby products
+15,218.64,155.05,Wholesaler,INV-202404-01226,2024-04-16,Phnom Penh,Personal care
+155,977.47,776.61,Restaurant,INV-202404-01227,2024-04-16,Kampong Cham,Snacks and food
+105,877.98,764.66,Minimart,INV-202404-01228,2024-04-16,Phnom Penh,Beverages
+10,125.56,112.19,Wholesaler,INV-202404-01229,2024-04-16,Kandal,Beverages
+53,496.14,368.12,Minimart,INV-202404-01230,2024-04-16,Kampong Cham,Personal care
+24,286.2,220.11,Wholesaler,INV-202404-01231,2024-04-16,Battambang,Baby products
+25,334.27,248.6,Market stall,INV-202404-01232,2024-04-16,Kampong Cham,Household goods
+86,567.01,454.0,Restaurant,INV-202404-01233,2024-04-16,Phnom Penh,Snacks and food
+48,303.3,261.29,Retail shop,INV-202404-01234,2024-04-16,Kandal,Beverages
+31,324.87,288.58,Minimart,INV-202404-01235,2024-04-16,Battambang,Beverages
+37,194.56,141.61,Restaurant,INV-202404-01236,2024-04-16,Siem Reap,Personal care
+107,560.9,420.1,Restaurant,INV-202404-01237,2024-04-16,Kandal,Household goods
+72,367.53,254.02,Retail shop,INV-202404-01238,2024-04-16,Preah Sihanouk,Personal care
+18,148.07,105.11,Retail shop,INV-202404-01239,2024-04-16,Siem Reap,Personal care
+36,429.83,370.97,Minimart,INV-202404-01240,2024-04-16,Phnom Penh,Beverages
+31,450.34,395.61,Retail shop,INV-202404-01241,2024-04-16,Siem Reap,Beverages
+28,386.33,346.61,Market stall,INV-202404-01242,2024-04-16,Preah Sihanouk,Beverages
+135,1091.18,984.98,Market stall,INV-202404-01243,2024-04-16,Battambang,Beverages
+74,840.98,654.77,Retail shop,INV-202404-01244,2024-04-16,Banteay Meanchey,Baby products
+84,567.87,504.02,Retail shop,INV-202404-01245,2024-04-16,Kandal,Beverages
+18,224.96,199.14,Minimart,INV-202404-01246,2024-04-16,Takeo,Beverages
+26,278.49,200.38,Retail shop,INV-202404-01247,2024-04-16,Phnom Penh,Household goods
+47,187.38,136.12,Restaurant,INV-202404-01248,2024-04-16,Phnom Penh,Personal care
+44,341.74,254.41,Minimart,INV-202404-01249,2024-04-16,Siem Reap,Household goods
+86,1331.11,1022.45,Minimart,INV-202404-01250,2024-04-16,Preah Sihanouk,Snacks and food
+36,550.06,384.66,Retail shop,INV-202404-01251,2024-04-16,Battambang,Personal care
+142,2031.45,1723.11,Retail shop,INV-202404-01252,2024-04-16,Preah Sihanouk,Beverages
+41,260.73,234.58,Market stall,INV-202404-01253,2024-04-16,Preah Sihanouk,Beverages
+36,416.94,297.42,Minimart,INV-202404-01254,2024-04-16,Phnom Penh,Personal care
+303,2027.88,1767.09,Restaurant,INV-202404-01255,2024-04-16,Phnom Penh,Beverages
+30,263.56,215.29,Wholesaler,INV-202404-01256,2024-04-16,Kandal,Snacks and food
+39,404.54,293.89,Minimart,INV-202404-01257,2024-04-16,Kampong Cham,Baby products
+38,482.6,366.54,Minimart,INV-202404-01258,2024-04-16,Preah Sihanouk,Snacks and food
+133,548.56,399.33,Retail shop,INV-202404-01259,2024-04-16,Kandal,Personal care
+48,434.93,346.42,Retail shop,INV-202404-01260,2024-04-16,Takeo,Snacks and food
+83,348.65,310.73,Minimart,INV-202404-01261,2024-04-16,Banteay Meanchey,Beverages
+120,832.32,570.78,Minimart,INV-202404-01262,2024-04-16,Preah Sihanouk,Personal care
+299,1835.9,1598.16,Retail shop,INV-202404-01263,2024-04-16,Kandal,Beverages
+70,809.07,617.16,Minimart,INV-202404-01264,2024-04-16,Kandal,Baby products
+74,797.0,658.97,Minimart,INV-202404-01265,2024-04-16,Kampong Cham,Beverages
+36,372.61,272.72,Restaurant,INV-202404-01266,2024-04-16,Phnom Penh,Personal care
+39,600.47,485.82,Retail shop,INV-202404-01267,2024-04-16,Kandal,Snacks and food
+72,544.27,430.94,Retail shop,INV-202404-01268,2024-04-16,Phnom Penh,Snacks and food
+64,303.57,227.86,Retail shop,INV-202404-01269,2024-04-16,Kandal,Household goods
+61,357.96,307.7,Restaurant,INV-202404-01270,2024-04-16,Takeo,Beverages
+22,274.34,212.7,Retail shop,INV-202404-01271,2024-04-16,Takeo,Snacks and food
+19,270.43,211.82,Minimart,INV-202404-01272,2024-04-16,Phnom Penh,Baby products
+32,354.26,271.45,Market stall,INV-202404-01273,2024-04-16,Phnom Penh,Snacks and food
+51,630.11,541.16,Retail shop,INV-202404-01274,2024-04-16,Battambang,Beverages
+34,190.29,148.42,Retail shop,INV-202404-01275,2024-04-16,Siem Reap,Snacks and food
+49,719.81,571.27,Retail shop,INV-202404-01276,2024-04-16,Takeo,Snacks and food
+29,117.37,103.49,Retail shop,INV-202404-01277,2024-04-16,Phnom Penh,Beverages
+42,555.2,379.71,Minimart,INV-202404-01278,2024-04-16,Kandal,Household goods
+44,457.02,338.82,Retail shop,INV-202404-01279,2024-04-16,Phnom Penh,Household goods
+87,493.83,369.1,Wholesaler,INV-202404-01280,2024-04-16,Siem Reap,Household goods
+38,543.81,402.94,Market stall,INV-202404-01281,2024-04-16,Phnom Penh,Baby products
+37,561.03,490.68,Minimart,INV-202404-01282,2024-04-16,Kampong Cham,Beverages
+70,978.84,755.33,Market stall,INV-202404-01283,2024-04-16,Kandal,Snacks and food
+43,198.62,170.44,Minimart,INV-202404-01284,2024-04-16,Kandal,Beverages
+89,993.75,670.22,Wholesaler,INV-202404-01285,2024-04-17,Kandal,Personal care
+15,146.65,113.17,Market stall,INV-202404-01286,2024-04-17,Phnom Penh,Household goods
+52,620.14,518.73,Restaurant,INV-202404-01287,2024-04-17,Siem Reap,Snacks and food
+99,494.37,443.36,Wholesaler,INV-202404-01288,2024-04-17,Siem Reap,Beverages
+26,254.02,180.66,Retail shop,INV-202404-01289,2024-04-17,Takeo,Personal care
+19,271.16,209.7,Market stall,INV-202404-01290,2024-04-17,Phnom Penh,Baby products
+84,472.92,402.79,Market stall,INV-202404-01291,2024-04-17,Phnom Penh,Beverages
+95,1292.96,1025.07,Market stall,INV-202404-01292,2024-04-17,Siem Reap,Snacks and food
+88,547.32,419.6,Market stall,INV-202404-01293,2024-04-17,Phnom Penh,Snacks and food
+14,194.25,135.79,Restaurant,INV-202404-01294,2024-04-17,Phnom Penh,Personal care
+47,662.94,495.1,Minimart,INV-202404-01295,2024-04-17,Phnom Penh,Household goods
+149,979.28,703.03,Restaurant,INV-202404-01296,2024-04-17,Takeo,Personal care
+104,1371.32,1083.93,Market stall,INV-202404-01297,2024-04-17,Phnom Penh,Snacks and food
+79,1245.5,893.6,Market stall,INV-202404-01298,2024-04-17,Phnom Penh,Household goods
+39,186.04,144.7,Minimart,INV-202404-01299,2024-04-17,Battambang,Baby products
+13,208.39,177.73,Minimart,INV-202404-01300,2024-04-17,Kandal,Beverages
+39,577.68,507.2,Minimart,INV-202404-01301,2024-04-17,Takeo,Beverages
+33,466.18,376.42,Wholesaler,INV-202404-01302,2024-04-17,Preah Sihanouk,Snacks and food
+33,304.05,211.04,Retail shop,INV-202404-01303,2024-04-17,Phnom Penh,Household goods
+58,634.97,479.97,Minimart,INV-202404-01304,2024-04-17,Battambang,Baby products
+72,495.27,433.18,Retail shop,INV-202404-01305,2024-04-17,Battambang,Beverages
+102,1071.37,798.6,Market stall,INV-202404-01306,2024-04-17,Siem Reap,Baby products
+87,426.73,324.28,Retail shop,INV-202404-01307,2024-04-17,Banteay Meanchey,Household goods
+81,991.99,720.43,Retail shop,INV-202404-01308,2024-04-17,Battambang,Personal care
+68,915.86,656.21,Retail shop,INV-202404-01309,2024-04-17,Battambang,Personal care
+33,506.01,431.37,Retail shop,INV-202404-01310,2024-04-17,Phnom Penh,Beverages
+120,776.42,594.01,Wholesaler,INV-202404-01311,2024-04-17,Phnom Penh,Baby products
+35,443.16,314.39,Retail shop,INV-202404-01312,2024-04-17,Phnom Penh,Personal care
+46,377.96,270.14,Minimart,INV-202404-01313,2024-04-17,Siem Reap,Personal care
+46,639.86,507.77,Minimart,INV-202404-01314,2024-04-17,Phnom Penh,Snacks and food
+50,282.63,201.67,Retail shop,INV-202404-01315,2024-04-17,Phnom Penh,Personal care
+45,626.3,459.13,Market stall,INV-202404-01316,2024-04-17,Banteay Meanchey,Baby products
+34,476.26,424.74,Minimart,INV-202404-01317,2024-04-17,Siem Reap,Beverages
+63,515.45,424.23,Retail shop,INV-202404-01318,2024-04-17,Kandal,Snacks and food
+64,283.42,202.83,Restaurant,INV-202404-01319,2024-04-17,Battambang,Personal care
+28,215.33,156.01,Retail shop,INV-202404-01320,2024-04-17,Kandal,Personal care
+70,602.46,419.04,Retail shop,INV-202404-01321,2024-04-17,Phnom Penh,Personal care
+87,762.0,659.38,Minimart,INV-202404-01322,2024-04-17,Siem Reap,Beverages
+28,351.83,278.23,Retail shop,INV-202404-01323,2024-04-17,Kampong Cham,Snacks and food
+123,736.2,588.14,Minimart,INV-202404-01324,2024-04-17,Battambang,Snacks and food
+40,427.31,335.37,Market stall,INV-202404-01325,2024-04-17,Phnom Penh,Snacks and food
+58,614.76,473.24,Retail shop,INV-202404-01326,2024-04-17,Kampong Cham,Snacks and food
+25,348.57,302.31,Retail shop,INV-202404-01327,2024-04-17,Phnom Penh,Beverages
+19,282.41,242.89,Retail shop,INV-202404-01328,2024-04-17,Phnom Penh,Beverages
+38,571.89,483.07,Minimart,INV-202404-01329,2024-04-17,Phnom Penh,Beverages
+24,136.5,101.34,Market stall,INV-202404-01330,2024-04-17,Kandal,Snacks and food
+122,891.18,754.58,Retail shop,INV-202404-01331,2024-04-17,Kandal,Beverages
+111,1006.45,746.54,Retail shop,INV-202404-01332,2024-04-17,Phnom Penh,Household goods
+47,506.74,438.3,Restaurant,INV-202404-01333,2024-04-17,Kampong Cham,Beverages
+45,466.79,411.06,Market stall,INV-202404-01334,2024-04-17,Phnom Penh,Beverages
+44,294.12,209.53,Retail shop,INV-202404-01335,2024-04-17,Siem Reap,Personal care
+154,922.6,710.03,Retail shop,INV-202404-01336,2024-04-17,Phnom Penh,Snacks and food
+10,111.77,97.65,Market stall,INV-202404-01337,2024-04-17,Kampong Cham,Beverages
+176,1302.83,1074.95,Market stall,INV-202404-01338,2024-04-17,Battambang,Snacks and food
+37,313.33,274.72,Minimart,INV-202404-01339,2024-04-17,Battambang,Beverages
+110,961.36,762.12,Minimart,INV-202404-01340,2024-04-17,Siem Reap,Snacks and food
+65,535.22,409.69,Retail shop,INV-202404-01341,2024-04-17,Banteay Meanchey,Baby products
+109,477.74,415.46,Minimart,INV-202404-01342,2024-04-17,Takeo,Beverages
+36,344.65,261.96,Restaurant,INV-202404-01343,2024-04-17,Siem Reap,Snacks and food
+107,1080.44,928.93,Restaurant,INV-202404-01344,2024-04-17,Phnom Penh,Beverages
+44,262.61,227.05,Retail shop,INV-202404-01345,2024-04-17,Battambang,Beverages
+53,489.63,358.53,Retail shop,INV-202404-01346,2024-04-17,Battambang,Baby products
+59,303.24,218.77,Retail shop,INV-202404-01347,2024-04-17,Siem Reap,Baby products
+204,1807.48,1315.99,Restaurant,INV-202404-01348,2024-04-17,Takeo,Household goods
+57,485.32,390.97,Minimart,INV-202404-01349,2024-04-17,Kampong Cham,Snacks and food
+87,1295.88,1097.09,Minimart,INV-202404-01350,2024-04-17,Kampong Cham,Beverages
+51,381.34,337.29,Minimart,INV-202404-01351,2024-04-17,Phnom Penh,Beverages
+49,527.01,438.54,Market stall,INV-202404-01352,2024-04-17,Battambang,Beverages
+19,135.33,109.99,Minimart,INV-202404-01353,2024-04-17,Siem Reap,Snacks and food
+72,479.78,370.12,Minimart,INV-202404-01354,2024-04-17,Phnom Penh,Snacks and food
+22,300.6,246.24,Retail shop,INV-202404-01355,2024-04-17,Kandal,Snacks and food
+20,288.66,207.07,Restaurant,INV-202404-01356,2024-04-17,Kandal,Personal care
+54,379.0,291.35,Restaurant,INV-202404-01357,2024-04-17,Kandal,Snacks and food
+39,535.43,415.42,Wholesaler,INV-202404-01358,2024-04-17,Kandal,Baby products
+27,361.62,315.69,Market stall,INV-202404-01359,2024-04-17,Battambang,Beverages
+79,493.06,377.28,Market stall,INV-202404-01360,2024-04-17,Siem Reap,Snacks and food
+111,853.03,607.53,Retail shop,INV-202404-01361,2024-04-17,Phnom Penh,Personal care
+17,241.29,175.0,Retail shop,INV-202404-01362,2024-04-17,Kampong Cham,Personal care
+95,955.29,820.65,Retail shop,INV-202404-01363,2024-04-17,Phnom Penh,Beverages
+71,616.43,474.32,Market stall,INV-202404-01364,2024-04-17,Siem Reap,Household goods
+65,310.22,249.29,Wholesaler,INV-202404-01365,2024-04-17,Kandal,Snacks and food
+21,288.2,207.16,Retail shop,INV-202404-01366,2024-04-17,Battambang,Household goods
+54,443.33,345.62,Market stall,INV-202404-01367,2024-04-17,Banteay Meanchey,Snacks and food
+62,514.68,405.03,Wholesaler,INV-202404-01368,2024-04-17,Preah Sihanouk,Snacks and food
+40,625.09,540.74,Minimart,INV-202404-01369,2024-04-17,Battambang,Beverages
+19,255.19,231.82,Market stall,INV-202404-01370,2024-04-17,Battambang,Beverages
+26,147.86,119.8,Retail shop,INV-202404-01371,2024-04-17,Battambang,Snacks and food
+75,610.06,559.68,Retail shop,INV-202404-01372,2024-04-17,Phnom Penh,Beverages
+35,370.48,315.71,Retail shop,INV-202404-01373,2024-04-17,Battambang,Beverages
+59,626.62,493.21,Wholesaler,INV-202404-01374,2024-04-17,Battambang,Snacks and food
+69,537.65,374.23,Retail shop,INV-202404-01375,2024-04-17,Siem Reap,Personal care
+160,1165.62,955.24,Market stall,INV-202404-01376,2024-04-17,Kampong Cham,Snacks and food
+24,338.73,265.0,Market stall,INV-202404-01377,2024-04-17,Phnom Penh,Baby products
+12,137.5,121.26,Retail shop,INV-202404-01378,2024-04-17,Phnom Penh,Beverages
+31,134.7,101.31,Retail shop,INV-202404-01379,2024-04-17,Phnom Penh,Snacks and food
+59,748.5,641.7,Minimart,INV-202404-01380,2024-04-17,Siem Reap,Beverages
+47,309.24,229.58,Wholesaler,INV-202404-01381,2024-04-17,Phnom Penh,Personal care
+15,225.89,192.01,Market stall,INV-202404-01382,2024-04-17,Battambang,Beverages
+36,252.84,200.39,Restaurant,INV-202404-01383,2024-04-17,Siem Reap,Snacks and food
+26,378.28,299.27,Retail shop,INV-202404-01384,2024-04-17,Kampong Cham,Snacks and food
+22,341.13,252.37,Restaurant,INV-202404-01385,2024-04-17,Battambang,Household goods
+98,833.98,621.87,Retail shop,INV-202404-01386,2024-04-18,Kandal,Personal care
+60,453.71,390.65,Wholesaler,INV-202404-01387,2024-04-18,Siem Reap,Beverages
+31,165.76,125.89,Retail shop,INV-202404-01388,2024-04-18,Phnom Penh,Snacks and food
+367,1638.84,1207.69,Market stall,INV-202404-01389,2024-04-18,Battambang,Personal care
+31,251.76,224.04,Minimart,INV-202404-01390,2024-04-18,Phnom Penh,Beverages
+23,109.24,95.64,Minimart,INV-202404-01391,2024-04-18,Preah Sihanouk,Beverages
+60,564.66,422.92,Market stall,INV-202404-01392,2024-04-18,Phnom Penh,Household goods
+8,109.63,84.71,Retail shop,INV-202404-01393,2024-04-18,Phnom Penh,Snacks and food
+46,444.89,314.02,Wholesaler,INV-202404-01394,2024-04-18,Kandal,Household goods
+60,506.88,431.5,Retail shop,INV-202404-01395,2024-04-18,Phnom Penh,Beverages
+36,556.35,422.51,Wholesaler,INV-202404-01396,2024-04-18,Kampong Cham,Snacks and food
+78,880.35,754.96,Market stall,INV-202404-01397,2024-04-18,Battambang,Beverages
+188,1023.32,894.1,Retail shop,INV-202404-01398,2024-04-18,Kandal,Beverages
+49,417.72,328.34,Retail shop,INV-202404-01399,2024-04-18,Kandal,Snacks and food
+196,795.54,590.55,Wholesaler,INV-202404-01400,2024-04-18,Banteay Meanchey,Household goods
+31,371.81,265.82,Minimart,INV-202404-01401,2024-04-18,Banteay Meanchey,Household goods
+38,303.06,217.98,Market stall,INV-202404-01402,2024-04-18,Takeo,Personal care
+127,526.21,410.33,Retail shop,INV-202404-01403,2024-04-18,Preah Sihanouk,Snacks and food
+26,395.26,336.23,Retail shop,INV-202404-01404,2024-04-18,Siem Reap,Beverages
+37,335.38,271.97,Market stall,INV-202404-01405,2024-04-18,Kampong Cham,Snacks and food
+259,1389.39,1102.5,Minimart,INV-202404-01406,2024-04-18,Phnom Penh,Snacks and food
+23,261.54,206.49,Restaurant,INV-202404-01407,2024-04-18,Preah Sihanouk,Snacks and food
+117,1081.27,930.3,Market stall,INV-202404-01408,2024-04-18,Phnom Penh,Beverages
+69,467.82,328.69,Market stall,INV-202404-01409,2024-04-18,Siem Reap,Personal care
+43,229.03,182.7,Retail shop,INV-202404-01410,2024-04-18,Phnom Penh,Snacks and food
+53,395.98,331.8,Wholesaler,INV-202404-01411,2024-04-18,Kandal,Beverages
+54,362.33,288.61,Minimart,INV-202404-01412,2024-04-18,Banteay Meanchey,Snacks and food
+45,582.09,406.93,Retail shop,INV-202404-01413,2024-04-18,Kampong Cham,Household goods
+62,500.1,396.56,Market stall,INV-202404-01414,2024-04-18,Kandal,Snacks and food
+73,520.34,462.73,Retail shop,INV-202404-01415,2024-04-18,Battambang,Beverages
+17,237.49,206.91,Retail shop,INV-202404-01416,2024-04-18,Battambang,Beverages
+48,310.74,237.31,Wholesaler,INV-202404-01417,2024-04-18,Phnom Penh,Household goods
+36,283.11,204.27,Retail shop,INV-202404-01418,2024-04-18,Phnom Penh,Household goods
+132,702.19,565.19,Minimart,INV-202404-01419,2024-04-18,Kandal,Snacks and food
+45,550.14,407.17,Retail shop,INV-202404-01420,2024-04-18,Battambang,Household goods
+61,546.57,431.8,Wholesaler,INV-202404-01421,2024-04-18,Banteay Meanchey,Snacks and food
+147,648.8,440.61,Wholesaler,INV-202404-01422,2024-04-18,Kandal,Personal care
+40,320.72,246.75,Retail shop,INV-202404-01423,2024-04-18,Takeo,Baby products
+48,666.22,506.05,Minimart,INV-202404-01424,2024-04-18,Takeo,Household goods
+22,194.79,176.27,Retail shop,INV-202404-01425,2024-04-18,Phnom Penh,Beverages
+66,626.08,455.06,Market stall,INV-202404-01426,2024-04-18,Battambang,Household goods
+182,861.68,750.44,Minimart,INV-202404-01427,2024-04-18,Banteay Meanchey,Beverages
+74,471.23,342.43,Retail shop,INV-202404-01428,2024-04-18,Phnom Penh,Personal care
+46,395.78,316.84,Retail shop,INV-202404-01429,2024-04-18,Phnom Penh,Snacks and food
+79,333.24,292.17,Minimart,INV-202404-01430,2024-04-18,Takeo,Beverages
+45,322.29,243.68,Wholesaler,INV-202404-01431,2024-04-18,Preah Sihanouk,Baby products
+58,498.92,346.09,Minimart,INV-202404-01432,2024-04-18,Siem Reap,Personal care
+37,238.47,187.95,Wholesaler,INV-202404-01433,2024-04-18,Siem Reap,Snacks and food
+209,836.71,672.27,Retail shop,INV-202404-01434,2024-04-18,Battambang,Snacks and food
+113,454.27,355.77,Wholesaler,INV-202404-01435,2024-04-18,Kandal,Baby products
+74,575.71,429.68,Wholesaler,INV-202404-01436,2024-04-18,Takeo,Snacks and food
+43,218.77,160.13,Wholesaler,INV-202404-01437,2024-04-18,Phnom Penh,Household goods
+69,410.24,310.54,Minimart,INV-202404-01438,2024-04-18,Phnom Penh,Personal care
+14,153.29,139.62,Wholesaler,INV-202404-01439,2024-04-18,Phnom Penh,Beverages
+34,213.29,154.01,Market stall,INV-202404-01440,2024-04-18,Siem Reap,Baby products
+72,575.4,475.34,Retail shop,INV-202404-01441,2024-04-18,Siem Reap,Snacks and food
+28,325.77,246.85,Retail shop,INV-202404-01442,2024-04-18,Siem Reap,Household goods
+18,245.74,220.18,Retail shop,INV-202404-01443,2024-04-18,Kampong Cham,Beverages
+173,1129.96,971.14,Market stall,INV-202404-01444,2024-04-18,Kampong Cham,Beverages
+49,418.4,308.07,Retail shop,INV-202404-01445,2024-04-18,Kampong Cham,Personal care
+63,510.22,378.0,Wholesaler,INV-202404-01446,2024-04-18,Battambang,Household goods
+6,84.8,63.16,Retail shop,INV-202404-01447,2024-04-18,Siem Reap,Household goods
+114,522.72,460.57,Minimart,INV-202404-01448,2024-04-18,Battambang,Beverages
+47,221.15,190.34,Retail shop,INV-202404-01449,2024-04-18,Banteay Meanchey,Beverages
+22,316.34,241.7,Wholesaler,INV-202404-01450,2024-04-18,Phnom Penh,Snacks and food
+25,386.29,314.56,Wholesaler,INV-202404-01451,2024-04-18,Kampong Cham,Snacks and food
+65,786.73,539.24,Retail shop,INV-202404-01452,2024-04-18,Siem Reap,Personal care
+32,472.29,337.96,Minimart,INV-202404-01453,2024-04-18,Phnom Penh,Household goods
+63,874.67,675.26,Minimart,INV-202404-01454,2024-04-18,Kampong Cham,Snacks and food
+33,300.48,230.91,Minimart,INV-202404-01455,2024-04-18,Preah Sihanouk,Baby products
+76,932.71,721.86,Market stall,INV-202404-01456,2024-04-18,Siem Reap,Snacks and food
+51,450.93,391.36,Retail shop,INV-202404-01457,2024-04-18,Phnom Penh,Beverages
+29,298.9,263.05,Restaurant,INV-202404-01458,2024-04-18,Siem Reap,Beverages
+47,527.73,453.49,Wholesaler,INV-202404-01459,2024-04-18,Preah Sihanouk,Beverages
+54,466.5,399.24,Minimart,INV-202404-01460,2024-04-18,Kampong Cham,Snacks and food
+29,427.64,305.16,Minimart,INV-202404-01461,2024-04-18,Phnom Penh,Personal care
+32,215.08,149.73,Wholesaler,INV-202404-01462,2024-04-18,Siem Reap,Personal care
+56,849.31,728.63,Retail shop,INV-202404-01463,2024-04-18,Preah Sihanouk,Beverages
+34,216.49,153.6,Retail shop,INV-202404-01464,2024-04-18,Phnom Penh,Personal care
+16,206.63,174.28,Minimart,INV-202404-01465,2024-04-18,Phnom Penh,Beverages
+74,585.52,508.26,Retail shop,INV-202404-01466,2024-04-18,Battambang,Beverages
+81,379.11,338.18,Market stall,INV-202404-01467,2024-04-18,Phnom Penh,Beverages
+67,409.21,312.71,Market stall,INV-202404-01468,2024-04-18,Siem Reap,Household goods
+22,289.78,224.19,Market stall,INV-202404-01469,2024-04-18,Preah Sihanouk,Household goods
+45,674.26,511.73,Retail shop,INV-202404-01470,2024-04-18,Siem Reap,Household goods
+13,184.22,162.8,Market stall,INV-202404-01471,2024-04-18,Phnom Penh,Beverages
+18,236.07,186.33,Restaurant,INV-202404-01472,2024-04-19,Battambang,Snacks and food
+21,316.82,247.85,Minimart,INV-202404-01473,2024-04-19,Battambang,Snacks and food
+35,292.46,247.0,Restaurant,INV-202404-01474,2024-04-19,Phnom Penh,Beverages
+101,484.34,334.46,Minimart,INV-202404-01475,2024-04-19,Siem Reap,Personal care
+14,202.3,150.99,Retail shop,INV-202404-01476,2024-04-19,Battambang,Snacks and food
+80,645.75,499.04,Restaurant,INV-202404-01477,2024-04-19,Siem Reap,Snacks and food
+69,960.43,749.77,Wholesaler,INV-202404-01478,2024-04-19,Preah Sihanouk,Snacks and food
+66,327.95,284.98,Wholesaler,INV-202404-01479,2024-04-19,Phnom Penh,Beverages
+54,806.9,608.96,Market stall,INV-202404-01480,2024-04-19,Banteay Meanchey,Snacks and food
+41,355.77,310.49,Wholesaler,INV-202404-01481,2024-04-19,Phnom Penh,Beverages
+63,661.41,498.49,Market stall,INV-202404-01482,2024-04-19,Phnom Penh,Household goods
+191,809.43,595.04,Restaurant,INV-202404-01483,2024-04-19,Battambang,Household goods
+78,810.11,604.17,Minimart,INV-202404-01484,2024-04-19,Kampong Cham,Baby products
+26,306.61,215.09,Market stall,INV-202404-01485,2024-04-19,Battambang,Personal care
+110,494.44,439.08,Restaurant,INV-202404-01486,2024-04-19,Kampong Cham,Beverages
+17,203.14,153.37,Restaurant,INV-202404-01487,2024-04-19,Kampong Cham,Baby products
+33,232.12,160.23,Minimart,INV-202404-01488,2024-04-19,Kampong Cham,Personal care
+6,92.01,65.82,Minimart,INV-202404-01489,2024-04-19,Phnom Penh,Personal care
+191,780.01,557.3,Market stall,INV-202404-01490,2024-04-19,Kandal,Personal care
+24,244.53,208.77,Minimart,INV-202404-01491,2024-04-19,Preah Sihanouk,Beverages
+199,962.45,818.88,Market stall,INV-202404-01492,2024-04-19,Preah Sihanouk,Beverages
+30,207.19,165.87,Wholesaler,INV-202404-01493,2024-04-19,Siem Reap,Snacks and food
+16,189.35,132.33,Wholesaler,INV-202404-01494,2024-04-19,Kandal,Personal care
+19,283.17,227.54,Wholesaler,INV-202404-01495,2024-04-19,Kandal,Snacks and food
+100,510.03,445.73,Minimart,INV-202404-01496,2024-04-19,Siem Reap,Beverages
+8,106.14,83.76,Wholesaler,INV-202404-01497,2024-04-19,Siem Reap,Baby products
+10,94.05,82.99,Restaurant,INV-202404-01498,2024-04-19,Kandal,Beverages
+22,336.55,301.43,Minimart,INV-202404-01499,2024-04-19,Kandal,Beverages
+41,469.12,396.06,Wholesaler,INV-202404-01500,2024-04-19,Phnom Penh,Beverages
+195,826.53,708.66,Minimart,INV-202404-01501,2024-04-19,Battambang,Beverages
+29,355.73,265.86,Wholesaler,INV-202404-01502,2024-04-19,Battambang,Baby products
+22,275.19,195.53,Wholesaler,INV-202404-01503,2024-04-19,Phnom Penh,Personal care
+9,122.01,89.39,Minimart,INV-202404-01504,2024-04-19,Battambang,Baby products
+111,1082.93,858.4,Retail shop,INV-202404-01505,2024-04-19,Kampong Cham,Baby products
+46,503.65,439.07,Wholesaler,INV-202404-01506,2024-04-19,Kandal,Beverages
+93,1482.85,1273.65,Market stall,INV-202404-01507,2024-04-19,Battambang,Beverages
+63,583.41,508.71,Retail shop,INV-202404-01508,2024-04-19,Phnom Penh,Beverages
+106,1076.52,861.15,Minimart,INV-202404-01509,2024-04-19,Phnom Penh,Snacks and food
+137,1028.2,771.32,Minimart,INV-202404-01510,2024-04-19,Siem Reap,Household goods
+50,240.4,180.71,Minimart,INV-202404-01511,2024-04-19,Takeo,Household goods
+19,302.29,214.9,Wholesaler,INV-202404-01512,2024-04-19,Preah Sihanouk,Personal care
+29,251.73,229.23,Market stall,INV-202404-01513,2024-04-19,Kandal,Beverages
+14,208.58,179.86,Restaurant,INV-202404-01514,2024-04-19,Phnom Penh,Beverages
+56,724.64,512.42,Wholesaler,INV-202404-01515,2024-04-19,Kampong Cham,Household goods
+103,661.24,586.81,Market stall,INV-202404-01516,2024-04-19,Siem Reap,Beverages
+89,613.67,540.37,Minimart,INV-202404-01517,2024-04-19,Phnom Penh,Beverages
+28,356.93,262.1,Minimart,INV-202404-01518,2024-04-19,Kampong Cham,Household goods
+54,641.36,559.98,Retail shop,INV-202404-01519,2024-04-19,Phnom Penh,Beverages
+11,155.16,114.09,Minimart,INV-202404-01520,2024-04-19,Kandal,Household goods
+21,295.87,255.85,Retail shop,INV-202404-01521,2024-04-19,Kandal,Beverages
+288,2162.24,1439.4,Wholesaler,INV-202404-01522,2024-04-19,Takeo,Personal care
+35,254.18,192.81,Market stall,INV-202404-01523,2024-04-19,Phnom Penh,Baby products
+52,417.76,331.68,Minimart,INV-202404-01524,2024-04-19,Phnom Penh,Snacks and food
+47,463.35,343.56,Restaurant,INV-202404-01525,2024-04-19,Battambang,Household goods
+44,392.74,283.41,Retail shop,INV-202404-01526,2024-04-19,Phnom Penh,Personal care
+49,514.46,364.65,Retail shop,INV-202404-01527,2024-04-19,Phnom Penh,Personal care
+84,399.89,314.84,Wholesaler,INV-202404-01528,2024-04-19,Takeo,Snacks and food
+164,718.76,621.94,Wholesaler,INV-202404-01529,2024-04-19,Phnom Penh,Beverages
+28,398.61,335.03,Minimart,INV-202404-01530,2024-04-19,Phnom Penh,Beverages
+19,290.88,216.34,Wholesaler,INV-202404-01531,2024-04-19,Kampong Cham,Household goods
+79,1094.27,824.12,Retail shop,INV-202404-01532,2024-04-19,Phnom Penh,Baby products
+39,436.02,301.01,Retail shop,INV-202404-01533,2024-04-19,Siem Reap,Personal care
+31,378.88,288.4,Minimart,INV-202404-01534,2024-04-19,Phnom Penh,Baby products
+71,390.81,343.25,Retail shop,INV-202404-01535,2024-04-19,Phnom Penh,Beverages
+44,444.31,327.72,Retail shop,INV-202404-01536,2024-04-19,Siem Reap,Personal care
+88,423.52,315.43,Restaurant,INV-202404-01537,2024-04-19,Kandal,Baby products
+53,615.46,561.26,Retail shop,INV-202404-01538,2024-04-19,Phnom Penh,Beverages
+102,688.41,529.48,Minimart,INV-202404-01539,2024-04-19,Preah Sihanouk,Snacks and food
+330,1489.71,1318.35,Retail shop,INV-202404-01540,2024-04-19,Siem Reap,Beverages
+45,665.52,517.12,Restaurant,INV-202404-01541,2024-04-19,Preah Sihanouk,Snacks and food
+83,516.3,457.28,Retail shop,INV-202404-01542,2024-04-19,Preah Sihanouk,Beverages
+155,650.25,556.13,Retail shop,INV-202404-01543,2024-04-19,Kandal,Beverages
+68,701.49,534.58,Minimart,INV-202404-01544,2024-04-19,Siem Reap,Snacks and food
+44,221.06,181.85,Restaurant,INV-202404-01545,2024-04-19,Preah Sihanouk,Snacks and food
+149,632.22,552.85,Retail shop,INV-202404-01546,2024-04-19,Takeo,Beverages
+13,196.36,149.74,Wholesaler,INV-202404-01547,2024-04-19,Phnom Penh,Baby products
+18,236.82,179.92,Retail shop,INV-202404-01548,2024-04-19,Phnom Penh,Baby products
+74,558.16,499.95,Retail shop,INV-202404-01549,2024-04-19,Kandal,Beverages
+63,444.19,342.24,Retail shop,INV-202404-01550,2024-04-19,Phnom Penh,Baby products
+102,543.26,437.65,Retail shop,INV-202404-01551,2024-04-19,Banteay Meanchey,Snacks and food
+37,519.32,391.05,Retail shop,INV-202404-01552,2024-04-19,Siem Reap,Baby products
+21,164.84,118.82,Wholesaler,INV-202404-01553,2024-04-19,Phnom Penh,Household goods
+36,397.92,285.49,Minimart,INV-202404-01554,2024-04-19,Takeo,Baby products
+87,588.44,393.24,Retail shop,INV-202404-01555,2024-04-19,Takeo,Personal care
+146,917.97,624.5,Market stall,INV-202404-01556,2024-04-19,Preah Sihanouk,Personal care
+37,522.07,387.94,Market stall,INV-202404-01557,2024-04-19,Phnom Penh,Personal care
+130,1613.99,1400.53,Restaurant,INV-202404-01558,2024-04-19,Kandal,Beverages
+188,971.98,735.73,Minimart,INV-202404-01559,2024-04-19,Kandal,Household goods
+57,332.67,260.09,Retail shop,INV-202404-01560,2024-04-19,Banteay Meanchey,Snacks and food
+144,724.02,527.89,Retail shop,INV-202404-01561,2024-04-19,Kampong Cham,Household goods
+30,316.08,233.07,Wholesaler,INV-202404-01562,2024-04-19,Banteay Meanchey,Personal care
+50,526.47,400.73,Wholesaler,INV-202404-01563,2024-04-19,Siem Reap,Baby products
+101,1207.02,976.9,Retail shop,INV-202404-01564,2024-04-19,Phnom Penh,Snacks and food
+43,369.99,311.22,Wholesaler,INV-202404-01565,2024-04-19,Kandal,Beverages
+53,512.23,451.07,Market stall,INV-202404-01566,2024-04-19,Phnom Penh,Beverages
+34,153.43,116.93,Market stall,INV-202404-01567,2024-04-19,Phnom Penh,Household goods
+153,638.8,562.94,Restaurant,INV-202404-01568,2024-04-19,Preah Sihanouk,Beverages
+102,1448.14,1178.91,Restaurant,INV-202404-01569,2024-04-19,Siem Reap,Snacks and food
+190,1665.72,1203.31,Retail shop,INV-202404-01570,2024-04-19,Kandal,Household goods
+12,139.29,102.11,Retail shop,INV-202404-01571,2024-04-19,Kandal,Household goods
+45,678.12,595.46,Wholesaler,INV-202404-01572,2024-04-19,Takeo,Beverages
+65,681.47,527.28,Market stall,INV-202404-01573,2024-04-19,Takeo,Household goods
+39,501.72,424.47,Minimart,INV-202404-01574,2024-04-19,Kampong Cham,Beverages
+22,252.64,217.45,Wholesaler,INV-202404-01575,2024-04-19,Battambang,Beverages
+46,338.83,291.64,Market stall,INV-202404-01576,2024-04-19,Siem Reap,Beverages
+31,261.21,199.85,Wholesaler,INV-202404-01577,2024-04-20,Phnom Penh,Snacks and food
+23,129.95,102.21,Minimart,INV-202404-01578,2024-04-20,Banteay Meanchey,Snacks and food
+13,81.32,65.18,Retail shop,INV-202404-01579,2024-04-20,Phnom Penh,Snacks and food
+91,723.99,611.21,Restaurant,INV-202404-01580,2024-04-20,Siem Reap,Beverages
+52,493.28,437.66,Retail shop,INV-202404-01581,2024-04-20,Banteay Meanchey,Beverages
+24,377.54,282.35,Wholesaler,INV-202404-01582,2024-04-20,Preah Sihanouk,Baby products
+45,565.16,389.19,Retail shop,INV-202404-01583,2024-04-20,Phnom Penh,Personal care
+23,275.25,222.44,Market stall,INV-202404-01584,2024-04-20,Siem Reap,Snacks and food
+26,274.5,213.49,Wholesaler,INV-202404-01585,2024-04-20,Phnom Penh,Snacks and food
+34,224.08,177.96,Restaurant,INV-202404-01586,2024-04-20,Preah Sihanouk,Snacks and food
+28,272.38,211.09,Retail shop,INV-202404-01587,2024-04-20,Phnom Penh,Snacks and food
+23,214.82,159.61,Wholesaler,INV-202404-01588,2024-04-20,Phnom Penh,Household goods
+20,257.31,184.15,Restaurant,INV-202404-01589,2024-04-20,Phnom Penh,Personal care
+55,314.04,224.65,Market stall,INV-202404-01590,2024-04-20,Preah Sihanouk,Household goods
+123,1340.46,949.04,Retail shop,INV-202404-01591,2024-04-20,Banteay Meanchey,Personal care
+94,795.41,563.39,Retail shop,INV-202404-01592,2024-04-20,Siem Reap,Household goods
+65,717.94,638.49,Wholesaler,INV-202404-01593,2024-04-20,Phnom Penh,Beverages
+41,435.73,307.51,Retail shop,INV-202404-01594,2024-04-20,Takeo,Household goods
+34,506.15,438.63,Minimart,INV-202404-01595,2024-04-20,Kampong Cham,Beverages
+46,558.56,445.32,Market stall,INV-202404-01596,2024-04-20,Phnom Penh,Snacks and food
+16,229.92,210.11,Wholesaler,INV-202404-01597,2024-04-20,Kampong Cham,Beverages
+138,1173.29,1035.62,Retail shop,INV-202404-01598,2024-04-20,Siem Reap,Beverages
+105,644.11,574.45,Restaurant,INV-202404-01599,2024-04-20,Siem Reap,Beverages
+110,573.31,426.05,Wholesaler,INV-202404-01600,2024-04-20,Phnom Penh,Household goods
+110,501.39,388.64,Retail shop,INV-202404-01601,2024-04-20,Phnom Penh,Household goods
+33,242.43,174.72,Minimart,INV-202404-01602,2024-04-20,Siem Reap,Personal care
+34,294.08,254.03,Market stall,INV-202404-01603,2024-04-20,Phnom Penh,Beverages
+162,769.42,666.29,Market stall,INV-202404-01604,2024-04-20,Siem Reap,Beverages
+17,174.09,151.62,Wholesaler,INV-202404-01605,2024-04-20,Siem Reap,Beverages
+10,132.06,95.56,Retail shop,INV-202404-01606,2024-04-20,Battambang,Baby products
+64,579.8,467.46,Restaurant,INV-202404-01607,2024-04-20,Phnom Penh,Snacks and food
+12,146.13,128.85,Retail shop,INV-202404-01608,2024-04-20,Banteay Meanchey,Beverages
+28,357.13,277.19,Market stall,INV-202404-01609,2024-04-20,Takeo,Snacks and food
+32,411.56,299.65,Minimart,INV-202404-01610,2024-04-20,Phnom Penh,Household goods
+99,1280.24,1020.78,Retail shop,INV-202404-01611,2024-04-20,Kandal,Snacks and food
+104,966.67,788.13,Retail shop,INV-202404-01612,2024-04-20,Kandal,Snacks and food
+137,943.03,672.23,Market stall,INV-202404-01613,2024-04-20,Banteay Meanchey,Personal care
+21,282.12,235.3,Minimart,INV-202404-01614,2024-04-20,Takeo,Beverages
+8,126.89,109.7,Wholesaler,INV-202404-01615,2024-04-20,Battambang,Beverages
+96,691.05,558.08,Restaurant,INV-202404-01616,2024-04-20,Siem Reap,Snacks and food
+34,337.7,274.99,Retail shop,INV-202404-01617,2024-04-20,Battambang,Snacks and food
+25,335.45,294.26,Minimart,INV-202404-01618,2024-04-20,Phnom Penh,Beverages
+5,74.17,58.36,Market stall,INV-202404-01619,2024-04-20,Siem Reap,Snacks and food
+68,589.97,427.78,Restaurant,INV-202404-01620,2024-04-20,Banteay Meanchey,Personal care
+66,918.92,738.88,Wholesaler,INV-202404-01621,2024-04-20,Siem Reap,Snacks and food
+27,282.65,250.27,Retail shop,INV-202404-01622,2024-04-20,Banteay Meanchey,Beverages
+71,306.72,239.73,Retail shop,INV-202404-01623,2024-04-20,Siem Reap,Snacks and food
+16,170.19,123.76,Wholesaler,INV-202404-01624,2024-04-20,Kampong Cham,Baby products
+70,298.17,214.9,Restaurant,INV-202404-01625,2024-04-20,Siem Reap,Household goods
+117,1645.29,1399.29,Retail shop,INV-202404-01626,2024-04-20,Siem Reap,Beverages
+36,405.41,345.56,Wholesaler,INV-202404-01627,2024-04-20,Kampong Cham,Beverages
+52,322.46,283.3,Market stall,INV-202404-01628,2024-04-20,Battambang,Beverages
+122,1227.46,966.8,Wholesaler,INV-202404-01629,2024-04-20,Battambang,Snacks and food
+480,2631.83,2363.25,Minimart,INV-202404-01630,2024-04-20,Phnom Penh,Beverages
+362,1452.42,1185.71,Restaurant,INV-202404-01631,2024-04-20,Takeo,Snacks and food
+49,631.6,494.27,Wholesaler,INV-202404-01632,2024-04-20,Phnom Penh,Snacks and food
+23,285.96,238.56,Restaurant,INV-202404-01633,2024-04-20,Takeo,Beverages
+62,495.29,384.07,Market stall,INV-202404-01634,2024-04-20,Battambang,Snacks and food
+112,798.61,635.83,Wholesaler,INV-202404-01635,2024-04-20,Takeo,Snacks and food
+115,1102.22,831.47,Retail shop,INV-202404-01636,2024-04-20,Phnom Penh,Household goods
+29,307.84,206.39,Minimart,INV-202404-01637,2024-04-20,Kandal,Personal care
+25,126.18,99.9,Restaurant,INV-202404-01638,2024-04-20,Preah Sihanouk,Snacks and food
+12,188.93,165.01,Minimart,INV-202404-01639,2024-04-20,Kandal,Beverages
+20,240.2,173.28,Market stall,INV-202404-01640,2024-04-20,Preah Sihanouk,Household goods
+40,514.82,410.36,Wholesaler,INV-202404-01641,2024-04-20,Phnom Penh,Snacks and food
+18,254.66,188.75,Market stall,INV-202404-01642,2024-04-20,Phnom Penh,Household goods
+21,316.63,285.01,Retail shop,INV-202404-01643,2024-04-20,Kandal,Beverages
+114,1715.2,1268.17,Minimart,INV-202404-01644,2024-04-20,Kandal,Household goods
+105,430.44,387.97,Market stall,INV-202404-01645,2024-04-20,Siem Reap,Beverages
+83,617.74,464.06,Market stall,INV-202404-01646,2024-04-20,Takeo,Household goods
+28,413.69,310.9,Restaurant,INV-202404-01647,2024-04-20,Kampong Cham,Household goods
+56,365.38,279.46,Retail shop,INV-202404-01648,2024-04-20,Phnom Penh,Snacks and food
+73,488.49,392.51,Wholesaler,INV-202404-01649,2024-04-20,Battambang,Snacks and food
+18,232.21,199.19,Retail shop,INV-202404-01650,2024-04-20,Takeo,Beverages
+58,772.19,679.17,Market stall,INV-202404-01651,2024-04-20,Phnom Penh,Beverages
+41,392.11,297.02,Retail shop,INV-202404-01652,2024-04-20,Preah Sihanouk,Household goods
+21,160.71,144.22,Wholesaler,INV-202404-01653,2024-04-20,Kandal,Beverages
+55,323.35,288.03,Retail shop,INV-202404-01654,2024-04-20,Phnom Penh,Beverages
+32,513.89,366.08,Retail shop,INV-202404-01655,2024-04-20,Battambang,Household goods
+41,471.3,406.57,Minimart,INV-202404-01656,2024-04-20,Phnom Penh,Beverages
+42,397.11,344.79,Retail shop,INV-202404-01657,2024-04-20,Battambang,Beverages
+20,205.57,150.28,Minimart,INV-202404-01658,2024-04-20,Kandal,Household goods
+53,363.85,293.47,Retail shop,INV-202404-01659,2024-04-20,Kandal,Snacks and food
+51,308.74,228.41,Market stall,INV-202404-01660,2024-04-20,Kandal,Household goods
+66,409.66,310.36,Market stall,INV-202404-01661,2024-04-20,Siem Reap,Baby products
+66,543.7,471.69,Retail shop,INV-202404-01662,2024-04-20,Phnom Penh,Beverages
+16,193.23,143.02,Retail shop,INV-202404-01663,2024-04-20,Takeo,Personal care
+28,164.23,138.57,Retail shop,INV-202404-01664,2024-04-20,Siem Reap,Beverages
+303,1392.48,1017.56,Market stall,INV-202404-01665,2024-04-20,Kandal,Personal care
+29,324.43,287.04,Minimart,INV-202404-01666,2024-04-20,Kandal,Beverages
+19,246.56,187.32,Market stall,INV-202404-01667,2024-04-20,Preah Sihanouk,Snacks and food
+38,408.68,290.8,Retail shop,INV-202404-01668,2024-04-20,Phnom Penh,Personal care
+217,1594.44,1390.36,Minimart,INV-202404-01669,2024-04-20,Phnom Penh,Beverages
+121,1656.15,1216.12,Retail shop,INV-202404-01670,2024-04-20,Battambang,Household goods
+51,483.33,368.14,Restaurant,INV-202404-01671,2024-04-20,Phnom Penh,Baby products
+15,114.87,91.83,Market stall,INV-202404-01672,2024-04-20,Phnom Penh,Snacks and food
+23,281.34,217.63,Restaurant,INV-202404-01673,2024-04-20,Siem Reap,Snacks and food
+26,362.86,284.83,Minimart,INV-202404-01674,2024-04-20,Kandal,Snacks and food
+90,1266.55,1112.78,Minimart,INV-202404-01675,2024-04-20,Battambang,Beverages
+91,496.58,401.55,Market stall,INV-202404-01676,2024-04-20,Siem Reap,Snacks and food
+39,322.78,224.48,Restaurant,INV-202404-01677,2024-04-20,Kampong Cham,Personal care
+48,629.9,526.56,Restaurant,INV-202404-01678,2024-04-22,Battambang,Snacks and food
+100,1190.66,1071.74,Restaurant,INV-202404-01679,2024-04-22,Phnom Penh,Beverages
+20,181.4,139.0,Wholesaler,INV-202404-01680,2024-04-22,Kampong Cham,Snacks and food
+58,711.56,608.0,Wholesaler,INV-202404-01681,2024-04-22,Battambang,Beverages
+27,367.03,266.16,Retail shop,INV-202404-01682,2024-04-22,Phnom Penh,Household goods
+110,1077.84,796.89,Wholesaler,INV-202404-01683,2024-04-22,Siem Reap,Household goods
+34,516.97,452.19,Restaurant,INV-202404-01684,2024-04-22,Phnom Penh,Beverages
+70,339.57,263.73,Retail shop,INV-202404-01685,2024-04-22,Phnom Penh,Snacks and food
+22,235.51,205.85,Restaurant,INV-202404-01686,2024-04-22,Takeo,Beverages
+114,703.5,529.03,Wholesaler,INV-202404-01687,2024-04-22,Battambang,Personal care
+90,875.31,662.75,Retail shop,INV-202404-01688,2024-04-22,Phnom Penh,Household goods
+39,623.27,523.97,Retail shop,INV-202404-01689,2024-04-22,Battambang,Beverages
+62,932.72,670.96,Retail shop,INV-202404-01690,2024-04-22,Siem Reap,Household goods
+117,848.83,682.98,Market stall,INV-202404-01691,2024-04-22,Banteay Meanchey,Snacks and food
+31,325.07,244.13,Market stall,INV-202404-01692,2024-04-22,Battambang,Baby products
+19,190.55,139.83,Wholesaler,INV-202404-01693,2024-04-22,Takeo,Personal care
+29,220.88,190.24,Minimart,INV-202404-01694,2024-04-22,Siem Reap,Beverages
+98,678.24,524.8,Market stall,INV-202404-01695,2024-04-22,Preah Sihanouk,Snacks and food
+129,1465.56,1255.43,Wholesaler,INV-202404-01696,2024-04-22,Kandal,Beverages
+56,540.67,477.1,Retail shop,INV-202404-01697,2024-04-22,Battambang,Beverages
+117,998.51,864.79,Market stall,INV-202404-01698,2024-04-22,Phnom Penh,Beverages
+94,787.57,618.64,Wholesaler,INV-202404-01699,2024-04-22,Phnom Penh,Baby products
+16,206.06,160.47,Market stall,INV-202404-01700,2024-04-22,Phnom Penh,Snacks and food
+30,360.41,310.81,Retail shop,INV-202404-01701,2024-04-22,Phnom Penh,Beverages
+36,520.34,462.96,Retail shop,INV-202404-01702,2024-04-22,Preah Sihanouk,Beverages
+41,401.17,259.75,Wholesaler,INV-202404-01703,2024-04-22,Kandal,Personal care
+48,196.16,140.44,Minimart,INV-202404-01704,2024-04-22,Banteay Meanchey,Personal care
+93,576.11,488.63,Market stall,INV-202404-01705,2024-04-22,Preah Sihanouk,Snacks and food
+85,605.16,457.53,Retail shop,INV-202404-01706,2024-04-22,Phnom Penh,Baby products
+74,445.23,361.4,Restaurant,INV-202404-01707,2024-04-22,Phnom Penh,Snacks and food
+33,474.99,332.94,Retail shop,INV-202404-01708,2024-04-22,Kampong Cham,Household goods
+18,251.57,192.42,Wholesaler,INV-202404-01709,2024-04-22,Siem Reap,Baby products
+139,573.23,493.66,Restaurant,INV-202404-01710,2024-04-22,Battambang,Beverages
+58,613.05,532.53,Minimart,INV-202404-01711,2024-04-22,Phnom Penh,Beverages
+70,571.81,495.96,Market stall,INV-202404-01712,2024-04-22,Phnom Penh,Beverages
+34,237.77,206.86,Retail shop,INV-202404-01713,2024-04-22,Siem Reap,Beverages
+48,377.27,271.42,Restaurant,INV-202404-01714,2024-04-22,Banteay Meanchey,Personal care
+38,552.35,389.32,Wholesaler,INV-202404-01715,2024-04-22,Siem Reap,Personal care
+56,790.57,684.3,Retail shop,INV-202404-01716,2024-04-22,Banteay Meanchey,Beverages
+97,699.46,521.21,Restaurant,INV-202404-01717,2024-04-22,Phnom Penh,Household goods
+202,1329.97,1186.21,Wholesaler,INV-202404-01718,2024-04-22,Phnom Penh,Beverages
+41,225.29,192.99,Retail shop,INV-202404-01719,2024-04-22,Siem Reap,Beverages
+32,334.22,271.12,Minimart,INV-202404-01720,2024-04-22,Kandal,Snacks and food
+21,246.19,194.39,Wholesaler,INV-202404-01721,2024-04-22,Takeo,Snacks and food
+22,342.99,245.07,Retail shop,INV-202404-01722,2024-04-22,Phnom Penh,Personal care
+31,287.49,244.45,Minimart,INV-202404-01723,2024-04-22,Banteay Meanchey,Beverages
+140,944.89,799.34,Retail shop,INV-202404-01724,2024-04-22,Takeo,Beverages
+20,279.45,207.44,Market stall,INV-202404-01725,2024-04-22,Preah Sihanouk,Snacks and food
+36,166.78,147.0,Retail shop,INV-202404-01726,2024-04-22,Phnom Penh,Beverages
+45,315.81,275.5,Minimart,INV-202404-01727,2024-04-22,Phnom Penh,Beverages
+48,492.44,351.39,Wholesaler,INV-202404-01728,2024-04-22,Battambang,Personal care
+43,379.43,274.01,Wholesaler,INV-202404-01729,2024-04-22,Phnom Penh,Personal care
+84,775.74,680.81,Restaurant,INV-202404-01730,2024-04-22,Siem Reap,Beverages
+151,958.28,826.2,Minimart,INV-202404-01731,2024-04-22,Preah Sihanouk,Beverages
+34,437.54,311.78,Minimart,INV-202404-01732,2024-04-22,Battambang,Personal care
+79,843.23,662.63,Market stall,INV-202404-01733,2024-04-22,Kandal,Snacks and food
+145,1137.35,900.37,Restaurant,INV-202404-01734,2024-04-22,Phnom Penh,Household goods
+51,547.91,420.95,Market stall,INV-202404-01735,2024-04-22,Preah Sihanouk,Snacks and food
+24,262.21,185.4,Minimart,INV-202404-01736,2024-04-22,Siem Reap,Personal care
+55,347.48,263.98,Retail shop,INV-202404-01737,2024-04-22,Phnom Penh,Baby products
+26,302.16,221.77,Market stall,INV-202404-01738,2024-04-22,Kandal,Household goods
+79,871.5,675.85,Wholesaler,INV-202404-01739,2024-04-22,Siem Reap,Snacks and food
+60,452.69,339.33,Restaurant,INV-202404-01740,2024-04-22,Phnom Penh,Baby products
+61,717.72,602.93,Wholesaler,INV-202404-01741,2024-04-22,Kandal,Beverages
+156,974.64,797.74,Retail shop,INV-202404-01742,2024-04-22,Battambang,Snacks and food
+28,351.67,286.3,Restaurant,INV-202404-01743,2024-04-22,Battambang,Snacks and food
+24,332.86,239.99,Restaurant,INV-202404-01744,2024-04-22,Kampong Cham,Personal care
+160,2147.95,1602.53,Market stall,INV-202404-01745,2024-04-22,Kandal,Snacks and food
+78,753.77,548.73,Market stall,INV-202404-01746,2024-04-22,Banteay Meanchey,Personal care
+151,1387.48,1103.6,Restaurant,INV-202404-01747,2024-04-22,Kandal,Snacks and food
+83,610.18,430.33,Wholesaler,INV-202404-01748,2024-04-22,Siem Reap,Personal care
+44,575.25,462.82,Wholesaler,INV-202404-01749,2024-04-22,Siem Reap,Snacks and food
+99,1049.67,805.11,Restaurant,INV-202404-01750,2024-04-22,Battambang,Snacks and food
+25,382.02,334.11,Retail shop,INV-202404-01751,2024-04-22,Phnom Penh,Beverages
+92,874.39,696.38,Minimart,INV-202404-01752,2024-04-22,Phnom Penh,Snacks and food
+46,278.94,205.19,Wholesaler,INV-202404-01753,2024-04-22,Battambang,Personal care
+55,451.05,394.53,Wholesaler,INV-202404-01754,2024-04-22,Phnom Penh,Beverages
+24,298.57,227.97,Minimart,INV-202404-01755,2024-04-22,Takeo,Baby products
+71,723.54,507.82,Retail shop,INV-202404-01756,2024-04-22,Preah Sihanouk,Personal care
+113,619.17,488.79,Restaurant,INV-202404-01757,2024-04-22,Siem Reap,Baby products
+98,877.27,707.98,Wholesaler,INV-202404-01758,2024-04-22,Phnom Penh,Snacks and food
+45,575.09,430.82,Minimart,INV-202404-01759,2024-04-22,Phnom Penh,Baby products
+14,213.12,164.19,Retail shop,INV-202404-01760,2024-04-22,Kandal,Household goods
+44,586.27,507.55,Retail shop,INV-202404-01761,2024-04-22,Siem Reap,Beverages
+28,302.1,249.62,Restaurant,INV-202404-01762,2024-04-22,Banteay Meanchey,Beverages
+45,455.04,331.89,Restaurant,INV-202404-01763,2024-04-22,Banteay Meanchey,Household goods
+146,704.85,516.49,Market stall,INV-202404-01764,2024-04-22,Phnom Penh,Household goods
+70,308.14,268.04,Restaurant,INV-202404-01765,2024-04-22,Phnom Penh,Beverages
+47,313.17,239.38,Restaurant,INV-202404-01766,2024-04-22,Battambang,Baby products
+186,1572.72,1419.98,Retail shop,INV-202404-01767,2024-04-22,Phnom Penh,Beverages
+47,472.62,357.19,Retail shop,INV-202404-01768,2024-04-22,Phnom Penh,Baby products
+34,443.1,359.44,Wholesaler,INV-202404-01769,2024-04-22,Phnom Penh,Snacks and food
+53,659.3,494.05,Retail shop,INV-202404-01770,2024-04-22,Banteay Meanchey,Baby products
+86,755.34,600.79,Retail shop,INV-202404-01771,2024-04-22,Siem Reap,Snacks and food
+95,594.47,438.39,Retail shop,INV-202404-01772,2024-04-22,Kandal,Household goods
+76,871.87,762.93,Retail shop,INV-202404-01773,2024-04-22,Preah Sihanouk,Beverages
+137,1325.75,969.54,Market stall,INV-202404-01774,2024-04-22,Phnom Penh,Household goods
+29,217.92,176.55,Retail shop,INV-202404-01775,2024-04-22,Battambang,Snacks and food
+102,578.7,415.94,Market stall,INV-202404-01776,2024-04-22,Kandal,Household goods
+39,552.41,421.66,Minimart,INV-202404-01777,2024-04-23,Siem Reap,Baby products
+41,380.74,318.31,Market stall,INV-202404-01778,2024-04-23,Battambang,Beverages
+71,295.49,221.75,Retail shop,INV-202404-01779,2024-04-23,Phnom Penh,Household goods
+35,358.93,277.93,Market stall,INV-202404-01780,2024-04-23,Kandal,Snacks and food
+52,577.66,450.97,Retail shop,INV-202404-01781,2024-04-23,Kandal,Baby products
+13,190.7,149.02,Minimart,INV-202404-01782,2024-04-23,Banteay Meanchey,Snacks and food
+22,303.44,262.65,Retail shop,INV-202404-01783,2024-04-23,Kandal,Beverages
+157,937.4,710.46,Market stall,INV-202404-01784,2024-04-23,Kampong Cham,Baby products
+48,440.81,334.44,Retail shop,INV-202404-01785,2024-04-23,Phnom Penh,Snacks and food
+23,167.09,143.59,Retail shop,INV-202404-01786,2024-04-23,Phnom Penh,Beverages
+22,193.38,143.78,Minimart,INV-202404-01787,2024-04-23,Takeo,Household goods
+32,240.34,187.0,Retail shop,INV-202404-01788,2024-04-23,Phnom Penh,Snacks and food
+65,617.23,527.04,Retail shop,INV-202404-01789,2024-04-23,Battambang,Beverages
+93,544.0,459.78,Market stall,INV-202404-01790,2024-04-23,Battambang,Beverages
+27,316.6,252.96,Market stall,INV-202404-01791,2024-04-23,Siem Reap,Snacks and food
+45,453.83,339.07,Market stall,INV-202404-01792,2024-04-23,Siem Reap,Personal care
+22,294.44,253.91,Retail shop,INV-202404-01793,2024-04-23,Phnom Penh,Beverages
+27,245.58,195.91,Restaurant,INV-202404-01794,2024-04-23,Phnom Penh,Snacks and food
+17,259.37,225.97,Retail shop,INV-202404-01795,2024-04-23,Preah Sihanouk,Beverages
+40,370.85,291.73,Retail shop,INV-202404-01796,2024-04-23,Kampong Cham,Snacks and food
+110,686.21,555.61,Restaurant,INV-202404-01797,2024-04-23,Siem Reap,Snacks and food
+190,1498.86,1050.52,Market stall,INV-202404-01798,2024-04-23,Phnom Penh,Personal care
+16,244.04,187.28,Restaurant,INV-202404-01799,2024-04-23,Banteay Meanchey,Baby products
+29,419.99,365.98,Wholesaler,INV-202404-01800,2024-04-23,Phnom Penh,Beverages
+49,475.39,413.06,Retail shop,INV-202404-01801,2024-04-23,Phnom Penh,Beverages
+49,534.54,375.17,Market stall,INV-202404-01802,2024-04-23,Phnom Penh,Personal care
+143,1025.59,772.8,Minimart,INV-202404-01803,2024-04-23,Siem Reap,Household goods
+82,1060.89,835.35,Retail shop,INV-202404-01804,2024-04-23,Phnom Penh,Personal care
+115,936.98,820.22,Minimart,INV-202404-01805,2024-04-23,Preah Sihanouk,Beverages
+54,613.58,528.41,Restaurant,INV-202404-01806,2024-04-23,Battambang,Beverages
+71,769.71,521.48,Market stall,INV-202404-01807,2024-04-23,Battambang,Personal care
+104,1578.32,1119.56,Retail shop,INV-202404-01808,2024-04-23,Kampong Cham,Personal care
+130,1149.31,965.73,Restaurant,INV-202404-01809,2024-04-23,Takeo,Beverages
+88,684.02,548.4,Wholesaler,INV-202404-01810,2024-04-23,Kandal,Snacks and food
+124,882.25,716.48,Market stall,INV-202404-01811,2024-04-23,Preah Sihanouk,Snacks and food
+101,957.79,687.6,Wholesaler,INV-202404-01812,2024-04-23,Phnom Penh,Personal care
+26,361.43,269.8,Retail shop,INV-202404-01813,2024-04-23,Phnom Penh,Household goods
+22,325.43,280.05,Wholesaler,INV-202404-01814,2024-04-23,Battambang,Beverages
+36,540.55,402.19,Retail shop,INV-202404-01815,2024-04-23,Phnom Penh,Baby products
+86,968.99,852.49,Restaurant,INV-202404-01816,2024-04-23,Phnom Penh,Beverages
+29,432.16,329.78,Market stall,INV-202404-01817,2024-04-23,Battambang,Baby products
+14,61.7,44.6,Retail shop,INV-202404-01818,2024-04-23,Siem Reap,Personal care
+57,537.14,413.87,Retail shop,INV-202404-01819,2024-04-23,Siem Reap,Household goods
+128,571.94,508.5,Retail shop,INV-202404-01820,2024-04-23,Takeo,Beverages
+118,1094.85,945.73,Minimart,INV-202404-01821,2024-04-23,Kandal,Beverages
+58,445.57,315.83,Retail shop,INV-202404-01822,2024-04-23,Siem Reap,Personal care
+58,687.72,603.52,Minimart,INV-202404-01823,2024-04-23,Siem Reap,Beverages
+98,1071.68,861.89,Wholesaler,INV-202404-01824,2024-04-23,Takeo,Snacks and food
+23,262.4,224.44,Retail shop,INV-202404-01825,2024-04-23,Phnom Penh,Beverages
+29,464.23,404.97,Retail shop,INV-202404-01826,2024-04-23,Kampong Cham,Beverages
+32,480.24,336.61,Retail shop,INV-202404-01827,2024-04-23,Phnom Penh,Personal care
+57,326.12,264.43,Wholesaler,INV-202404-01828,2024-04-23,Preah Sihanouk,Snacks and food
+82,465.28,397.78,Minimart,INV-202404-01829,2024-04-23,Kampong Cham,Beverages
+38,542.29,399.19,Wholesaler,INV-202404-01830,2024-04-23,Preah Sihanouk,Personal care
+28,384.12,344.12,Restaurant,INV-202404-01831,2024-04-23,Banteay Meanchey,Beverages
+29,250.02,222.69,Minimart,INV-202404-01832,2024-04-23,Kandal,Beverages
+47,577.09,487.08,Minimart,INV-202404-01833,2024-04-23,Phnom Penh,Beverages
+65,266.76,209.67,Retail shop,INV-202404-01834,2024-04-23,Banteay Meanchey,Baby products
+38,305.43,219.74,Retail shop,INV-202404-01835,2024-04-23,Siem Reap,Personal care
+35,260.91,227.76,Retail shop,INV-202404-01836,2024-04-23,Phnom Penh,Beverages
+29,368.91,282.75,Wholesaler,INV-202404-01837,2024-04-23,Preah Sihanouk,Baby products
+13,197.45,140.85,Retail shop,INV-202404-01838,2024-04-23,Phnom Penh,Personal care
+71,364.55,282.33,Wholesaler,INV-202404-01839,2024-04-23,Takeo,Snacks and food
+53,684.08,536.91,Retail shop,INV-202404-01840,2024-04-23,Phnom Penh,Snacks and food
+238,1457.35,1150.96,Retail shop,INV-202404-01841,2024-04-23,Phnom Penh,Snacks and food
+19,138.01,110.27,Wholesaler,INV-202404-01842,2024-04-23,Kandal,Snacks and food
+19,242.4,171.53,Market stall,INV-202404-01843,2024-04-23,Kampong Cham,Baby products
+113,584.14,429.33,Market stall,INV-202404-01844,2024-04-23,Takeo,Household goods
+34,207.32,140.1,Market stall,INV-202404-01845,2024-04-23,Kandal,Personal care
+16,258.78,229.49,Market stall,INV-202404-01846,2024-04-23,Siem Reap,Beverages
+71,769.85,673.92,Restaurant,INV-202404-01847,2024-04-23,Kandal,Beverages
+41,648.02,461.01,Minimart,INV-202404-01848,2024-04-23,Phnom Penh,Personal care
+34,297.46,235.08,Wholesaler,INV-202404-01849,2024-04-23,Kandal,Snacks and food
+47,363.91,326.6,Restaurant,INV-202404-01850,2024-04-23,Phnom Penh,Beverages
+69,708.42,636.5,Market stall,INV-202404-01851,2024-04-23,Battambang,Beverages
+31,418.92,293.91,Restaurant,INV-202404-01852,2024-04-23,Takeo,Personal care
+156,886.12,693.88,Market stall,INV-202404-01853,2024-04-23,Kandal,Snacks and food
+54,454.36,348.29,Minimart,INV-202404-01854,2024-04-23,Banteay Meanchey,Household goods
+67,345.52,250.19,Market stall,INV-202404-01855,2024-04-23,Preah Sihanouk,Personal care
+14,208.54,146.9,Retail shop,INV-202404-01856,2024-04-23,Phnom Penh,Personal care
+7,112.08,91.18,Wholesaler,INV-202404-01857,2024-04-23,Kandal,Snacks and food
+25,169.27,138.34,Restaurant,INV-202404-01858,2024-04-23,Battambang,Snacks and food
+47,357.41,279.84,Minimart,INV-202404-01859,2024-04-23,Phnom Penh,Snacks and food
+51,482.74,367.03,Market stall,INV-202404-01860,2024-04-23,Siem Reap,Baby products
+49,347.8,283.04,Wholesaler,INV-202404-01861,2024-04-23,Phnom Penh,Snacks and food
+120,1109.82,863.61,Market stall,INV-202404-01862,2024-04-23,Battambang,Baby products
+53,565.38,414.4,Minimart,INV-202404-01863,2024-04-23,Kandal,Household goods
+30,470.59,374.2,Retail shop,INV-202404-01864,2024-04-23,Kandal,Snacks and food
+42,540.29,464.18,Restaurant,INV-202404-01865,2024-04-23,Preah Sihanouk,Beverages
+26,306.91,273.57,Market stall,INV-202404-01866,2024-04-23,Phnom Penh,Beverages
+58,675.1,538.32,Market stall,INV-202404-01867,2024-04-23,Phnom Penh,Snacks and food
+85,383.56,329.08,Restaurant,INV-202404-01868,2024-04-23,Battambang,Beverages
+45,570.74,410.44,Wholesaler,INV-202404-01869,2024-04-23,Kandal,Personal care
+56,720.42,540.82,Retail shop,INV-202404-01870,2024-04-23,Phnom Penh,Snacks and food
+175,844.43,636.04,Minimart,INV-202404-01871,2024-04-23,Siem Reap,Household goods
+56,693.63,515.49,Retail shop,INV-202404-01872,2024-04-23,Kampong Cham,Household goods
+92,992.97,691.8,Restaurant,INV-202404-01873,2024-04-23,Siem Reap,Personal care
+53,538.75,457.08,Retail shop,INV-202404-01874,2024-04-23,Battambang,Beverages
+14,192.28,148.79,Wholesaler,INV-202404-01875,2024-04-23,Battambang,Household goods
+50,573.38,474.44,Retail shop,INV-202404-01876,2024-04-23,Siem Reap,Beverages
+42,234.12,171.17,Market stall,INV-202404-01877,2024-04-23,Phnom Penh,Baby products
+23,364.87,280.23,Retail shop,INV-202404-01878,2024-04-23,Phnom Penh,Snacks and food
+62,795.76,602.53,Market stall,INV-202404-01879,2024-04-23,Kandal,Snacks and food
+162,787.05,634.67,Minimart,INV-202404-01880,2024-04-23,Phnom Penh,Snacks and food
+16,225.09,165.48,Retail shop,INV-202404-01881,2024-04-23,Kampong Cham,Personal care
+34,303.82,235.23,Restaurant,INV-202404-01882,2024-04-24,Takeo,Snacks and food
+222,1393.36,1099.33,Retail shop,INV-202404-01883,2024-04-24,Siem Reap,Snacks and food
+33,412.34,306.04,Market stall,INV-202404-01884,2024-04-24,Siem Reap,Baby products
+44,317.86,249.69,Retail shop,INV-202404-01885,2024-04-24,Siem Reap,Household goods
+46,724.69,555.11,Retail shop,INV-202404-01886,2024-04-24,Banteay Meanchey,Household goods
+10,119.54,102.28,Retail shop,INV-202404-01887,2024-04-24,Phnom Penh,Beverages
+14,204.9,145.45,Retail shop,INV-202404-01888,2024-04-24,Siem Reap,Personal care
+80,410.97,312.5,Restaurant,INV-202404-01889,2024-04-24,Phnom Penh,Snacks and food
+28,334.83,301.74,Wholesaler,INV-202404-01890,2024-04-24,Siem Reap,Beverages
+14,219.78,166.59,Minimart,INV-202404-01891,2024-04-24,Kandal,Personal care
+50,777.26,616.33,Minimart,INV-202404-01892,2024-04-24,Phnom Penh,Snacks and food
+51,304.52,241.65,Retail shop,INV-202404-01893,2024-04-24,Kandal,Snacks and food
+29,208.25,180.76,Retail shop,INV-202404-01894,2024-04-24,Phnom Penh,Beverages
+61,753.73,558.32,Retail shop,INV-202404-01895,2024-04-24,Kandal,Household goods
+50,382.57,297.61,Wholesaler,INV-202404-01896,2024-04-24,Kandal,Snacks and food
+31,194.46,157.16,Retail shop,INV-202404-01897,2024-04-24,Preah Sihanouk,Snacks and food
+22,271.02,200.08,Wholesaler,INV-202404-01898,2024-04-24,Phnom Penh,Household goods
+42,349.36,241.73,Wholesaler,INV-202404-01899,2024-04-24,Battambang,Personal care
+62,406.8,316.76,Retail shop,INV-202404-01900,2024-04-24,Phnom Penh,Baby products
+7,96.14,83.05,Minimart,INV-202404-01901,2024-04-24,Banteay Meanchey,Beverages
+22,338.35,298.72,Minimart,INV-202404-01902,2024-04-24,Battambang,Beverages
+10,87.13,77.99,Retail shop,INV-202404-01903,2024-04-24,Kandal,Beverages
+14,218.25,175.9,Retail shop,INV-202404-01904,2024-04-24,Takeo,Snacks and food
+22,314.22,249.0,Minimart,INV-202404-01905,2024-04-24,Preah Sihanouk,Snacks and food
+34,295.3,222.53,Retail shop,INV-202404-01906,2024-04-24,Kandal,Baby products
+14,226.88,191.21,Minimart,INV-202404-01907,2024-04-24,Battambang,Beverages
+127,747.31,613.12,Retail shop,INV-202404-01908,2024-04-24,Siem Reap,Snacks and food
+32,392.01,299.64,Minimart,INV-202404-01909,2024-04-24,Phnom Penh,Household goods
+88,429.29,370.52,Restaurant,INV-202404-01910,2024-04-24,Preah Sihanouk,Beverages
+30,403.85,320.25,Market stall,INV-202404-01911,2024-04-24,Siem Reap,Snacks and food
+90,740.54,539.29,Retail shop,INV-202404-01912,2024-04-24,Siem Reap,Household goods
+121,595.23,486.43,Minimart,INV-202404-01913,2024-04-24,Kandal,Snacks and food
+31,441.53,334.43,Restaurant,INV-202404-01914,2024-04-24,Kampong Cham,Baby products
+28,187.54,163.64,Retail shop,INV-202404-01915,2024-04-24,Kandal,Beverages
+28,180.2,124.89,Retail shop,INV-202404-01916,2024-04-24,Phnom Penh,Personal care
+23,343.02,249.96,Retail shop,INV-202404-01917,2024-04-24,Takeo,Household goods
+125,1066.81,907.05,Retail shop,INV-202404-01918,2024-04-24,Phnom Penh,Beverages
+72,559.02,428.39,Retail shop,INV-202404-01919,2024-04-24,Kampong Cham,Baby products
+95,894.89,633.24,Retail shop,INV-202404-01920,2024-04-24,Siem Reap,Personal care
+145,1298.92,994.81,Wholesaler,INV-202404-01921,2024-04-24,Siem Reap,Baby products
+38,508.14,392.2,Retail shop,INV-202404-01922,2024-04-24,Phnom Penh,Snacks and food
+23,349.36,299.19,Retail shop,INV-202404-01923,2024-04-24,Kandal,Beverages
+13,108.69,86.29,Wholesaler,INV-202404-01924,2024-04-24,Takeo,Baby products
+56,864.74,678.35,Market stall,INV-202404-01925,2024-04-24,Kandal,Snacks and food
+76,750.32,561.93,Retail shop,INV-202404-01926,2024-04-24,Siem Reap,Household goods
+90,615.61,464.08,Retail shop,INV-202404-01927,2024-04-24,Phnom Penh,Household goods
+22,187.15,158.79,Wholesaler,INV-202404-01928,2024-04-24,Phnom Penh,Beverages
+97,911.16,752.65,Wholesaler,INV-202404-01929,2024-04-24,Kampong Cham,Snacks and food
+26,216.05,189.99,Retail shop,INV-202404-01930,2024-04-24,Kampong Cham,Beverages
+32,209.06,182.11,Market stall,INV-202404-01931,2024-04-24,Kandal,Beverages
+36,545.41,488.78,Minimart,INV-202404-01932,2024-04-24,Siem Reap,Beverages
+26,271.91,231.29,Wholesaler,INV-202404-01933,2024-04-24,Siem Reap,Beverages
+43,642.59,548.51,Market stall,INV-202404-01934,2024-04-24,Phnom Penh,Beverages
+41,498.44,353.82,Minimart,INV-202404-01935,2024-04-24,Siem Reap,Personal care
+83,398.78,350.31,Wholesaler,INV-202404-01936,2024-04-24,Kandal,Beverages
+32,504.1,386.54,Retail shop,INV-202404-01937,2024-04-24,Kampong Cham,Snacks and food
+45,562.89,505.3,Market stall,INV-202404-01938,2024-04-24,Battambang,Beverages
+85,412.82,331.58,Restaurant,INV-202404-01939,2024-04-24,Phnom Penh,Snacks and food
+38,241.37,191.06,Restaurant,INV-202404-01940,2024-04-24,Siem Reap,Baby products
+19,280.01,190.75,Restaurant,INV-202404-01941,2024-04-24,Battambang,Personal care
+35,364.18,317.54,Retail shop,INV-202404-01942,2024-04-24,Banteay Meanchey,Beverages
+61,916.78,673.79,Restaurant,INV-202404-01943,2024-04-24,Banteay Meanchey,Baby products
+26,383.86,334.17,Market stall,INV-202404-01944,2024-04-24,Phnom Penh,Beverages
+49,577.23,404.98,Retail shop,INV-202404-01945,2024-04-24,Phnom Penh,Personal care
+48,296.82,231.93,Wholesaler,INV-202404-01946,2024-04-24,Siem Reap,Snacks and food
+188,1472.44,1060.98,Retail shop,INV-202404-01947,2024-04-24,Kampong Cham,Personal care
+21,313.97,221.8,Retail shop,INV-202404-01948,2024-04-24,Phnom Penh,Personal care
+64,653.92,529.36,Restaurant,INV-202404-01949,2024-04-24,Kandal,Baby products
+73,1079.15,966.03,Minimart,INV-202404-01950,2024-04-24,Siem Reap,Beverages
+64,519.45,421.19,Restaurant,INV-202404-01951,2024-04-24,Kampong Cham,Snacks and food
+135,846.43,584.28,Retail shop,INV-202404-01952,2024-04-24,Phnom Penh,Personal care
+27,290.03,247.78,Wholesaler,INV-202404-01953,2024-04-24,Kandal,Beverages
+87,555.71,440.88,Restaurant,INV-202404-01954,2024-04-24,Phnom Penh,Snacks and food
+9,103.42,79.91,Retail shop,INV-202404-01955,2024-04-24,Preah Sihanouk,Baby products
+62,437.15,358.28,Restaurant,INV-202404-01956,2024-04-24,Preah Sihanouk,Snacks and food
+49,764.25,618.39,Restaurant,INV-202404-01957,2024-04-24,Phnom Penh,Snacks and food
+51,704.17,453.11,Retail shop,INV-202404-01958,2024-04-24,Takeo,Personal care
+30,443.87,332.03,Retail shop,INV-202404-01959,2024-04-24,Kampong Cham,Personal care
+77,347.74,260.2,Restaurant,INV-202404-01960,2024-04-24,Battambang,Household goods
+45,708.01,497.42,Restaurant,INV-202404-01961,2024-04-24,Banteay Meanchey,Personal care
+17,176.13,127.89,Market stall,INV-202404-01962,2024-04-24,Preah Sihanouk,Household goods
+32,515.63,393.49,Retail shop,INV-202404-01963,2024-04-24,Kampong Cham,Baby products
+28,317.74,271.65,Wholesaler,INV-202404-01964,2024-04-24,Kampong Cham,Beverages
+27,404.91,356.94,Restaurant,INV-202404-01965,2024-04-24,Battambang,Beverages
+32,498.47,423.44,Minimart,INV-202404-01966,2024-04-24,Kampong Cham,Beverages
+46,470.28,377.12,Wholesaler,INV-202404-01967,2024-04-24,Takeo,Baby products
+106,812.04,635.45,Wholesaler,INV-202404-01968,2024-04-25,Kandal,Snacks and food
+14,217.76,195.29,Minimart,INV-202404-01969,2024-04-25,Battambang,Beverages
+27,273.09,183.73,Restaurant,INV-202404-01970,2024-04-25,Banteay Meanchey,Household goods
+127,596.69,437.99,Wholesaler,INV-202404-01971,2024-04-25,Banteay Meanchey,Personal care
+93,528.16,428.46,Market stall,INV-202404-01972,2024-04-25,Siem Reap,Snacks and food
+61,345.18,260.83,Wholesaler,INV-202404-01973,2024-04-25,Preah Sihanouk,Baby products
+66,819.72,723.59,Market stall,INV-202404-01974,2024-04-25,Kandal,Beverages
+84,897.63,661.03,Minimart,INV-202404-01975,2024-04-25,Phnom Penh,Personal care
+22,336.76,250.67,Retail shop,INV-202404-01976,2024-04-25,Phnom Penh,Household goods
+25,367.95,281.54,Restaurant,INV-202404-01977,2024-04-25,Phnom Penh,Snacks and food
+191,1331.41,988.72,Market stall,INV-202404-01978,2024-04-25,Battambang,Household goods
+63,286.33,227.64,Restaurant,INV-202404-01979,2024-04-25,Takeo,Snacks and food
+174,964.74,855.93,Market stall,INV-202404-01980,2024-04-25,Phnom Penh,Beverages
+25,347.53,241.0,Market stall,INV-202404-01981,2024-04-25,Phnom Penh,Personal care
+35,477.73,365.8,Restaurant,INV-202404-01982,2024-04-25,Preah Sihanouk,Baby products
+196,940.41,659.94,Restaurant,INV-202404-01983,2024-04-25,Battambang,Personal care
+90,958.78,661.1,Retail shop,INV-202404-01984,2024-04-25,Phnom Penh,Personal care
+74,1049.46,816.82,Restaurant,INV-202404-01985,2024-04-25,Preah Sihanouk,Snacks and food
+19,216.08,163.84,Market stall,INV-202404-01986,2024-04-25,Preah Sihanouk,Snacks and food
+93,687.49,499.7,Retail shop,INV-202404-01987,2024-04-25,Kampong Cham,Personal care
+28,376.74,267.57,Market stall,INV-202404-01988,2024-04-25,Phnom Penh,Personal care
+136,837.57,731.73,Retail shop,INV-202404-01989,2024-04-25,Takeo,Beverages
+129,547.5,428.54,Restaurant,INV-202404-01990,2024-04-25,Phnom Penh,Snacks and food
+34,309.83,246.49,Minimart,INV-202404-01991,2024-04-25,Battambang,Snacks and food
+66,398.98,301.02,Wholesaler,INV-202404-01992,2024-04-25,Siem Reap,Baby products
+67,280.19,210.09,Retail shop,INV-202404-01993,2024-04-25,Siem Reap,Snacks and food
+109,1239.15,955.35,Market stall,INV-202404-01994,2024-04-25,Takeo,Snacks and food
+53,677.56,579.54,Market stall,INV-202404-01995,2024-04-25,Phnom Penh,Beverages
+7,80.46,69.71,Retail shop,INV-202404-01996,2024-04-25,Phnom Penh,Beverages
+45,538.06,381.7,Minimart,INV-202404-01997,2024-04-25,Phnom Penh,Personal care
+100,631.59,494.93,Retail shop,INV-202404-01998,2024-04-25,Phnom Penh,Snacks and food
+23,286.93,249.84,Minimart,INV-202404-01999,2024-04-25,Phnom Penh,Beverages
+84,390.48,272.39,Market stall,INV-202404-02000,2024-04-25,Phnom Penh,Personal care
+42,589.94,516.13,Retail shop,INV-202404-02001,2024-04-25,Phnom Penh,Beverages
+27,422.3,299.43,Retail shop,INV-202404-02002,2024-04-25,Kandal,Personal care
+14,210.75,143.1,Minimart,INV-202404-02003,2024-04-25,Kandal,Personal care
+46,415.38,347.75,Market stall,INV-202404-02004,2024-04-25,Kampong Cham,Beverages
+71,348.85,291.58,Wholesaler,INV-202404-02005,2024-04-25,Kampong Cham,Beverages
+78,394.78,324.95,Retail shop,INV-202404-02006,2024-04-25,Kandal,Snacks and food
+9,148.8,112.19,Market stall,INV-202404-02007,2024-04-25,Kampong Cham,Household goods
+25,368.71,247.26,Retail shop,INV-202404-02008,2024-04-25,Battambang,Personal care
+52,487.97,434.08,Minimart,INV-202404-02009,2024-04-25,Phnom Penh,Beverages
+159,1361.96,961.42,Market stall,INV-202404-02010,2024-04-25,Battambang,Personal care
+42,301.83,219.87,Minimart,INV-202404-02011,2024-04-25,Preah Sihanouk,Household goods
+54,238.51,181.32,Retail shop,INV-202404-02012,2024-04-25,Preah Sihanouk,Baby products
+331,1575.95,1130.23,Restaurant,INV-202404-02013,2024-04-25,Phnom Penh,Personal care
+71,732.46,584.71,Minimart,INV-202404-02014,2024-04-25,Siem Reap,Snacks and food
+57,697.13,546.68,Retail shop,INV-202404-02015,2024-04-25,Siem Reap,Baby products
+48,288.57,224.08,Market stall,INV-202404-02016,2024-04-25,Preah Sihanouk,Snacks and food
+26,276.17,243.57,Wholesaler,INV-202404-02017,2024-04-25,Kampong Cham,Beverages
+30,425.35,343.33,Wholesaler,INV-202404-02018,2024-04-25,Kampong Cham,Snacks and food
+16,230.78,206.79,Market stall,INV-202404-02019,2024-04-25,Phnom Penh,Beverages
+66,910.43,697.0,Retail shop,INV-202404-02020,2024-04-25,Preah Sihanouk,Baby products
+20,177.51,141.83,Market stall,INV-202404-02021,2024-04-25,Kandal,Baby products
+77,562.61,403.08,Retail shop,INV-202404-02022,2024-04-25,Battambang,Household goods
+42,244.83,190.62,Market stall,INV-202404-02023,2024-04-25,Siem Reap,Snacks and food
+65,484.39,379.58,Retail shop,INV-202404-02024,2024-04-25,Battambang,Snacks and food
+38,246.87,200.24,Minimart,INV-202404-02025,2024-04-25,Siem Reap,Snacks and food
+64,770.01,553.05,Restaurant,INV-202404-02026,2024-04-25,Battambang,Personal care
+172,1006.25,806.3,Retail shop,INV-202404-02027,2024-04-25,Phnom Penh,Snacks and food
+101,1003.52,787.83,Minimart,INV-202404-02028,2024-04-25,Battambang,Snacks and food
+13,149.69,130.42,Retail shop,INV-202404-02029,2024-04-25,Phnom Penh,Beverages
+66,535.46,460.74,Minimart,INV-202404-02030,2024-04-25,Kampong Cham,Beverages
+44,438.2,348.92,Wholesaler,INV-202404-02031,2024-04-25,Phnom Penh,Snacks and food
+30,354.51,257.85,Market stall,INV-202404-02032,2024-04-25,Phnom Penh,Personal care
+25,384.44,321.51,Minimart,INV-202404-02033,2024-04-25,Kandal,Beverages
+33,328.76,258.69,Market stall,INV-202404-02034,2024-04-25,Kampong Cham,Household goods
+17,164.82,140.79,Market stall,INV-202404-02035,2024-04-25,Banteay Meanchey,Beverages
+58,461.74,350.15,Minimart,INV-202404-02036,2024-04-25,Phnom Penh,Snacks and food
+52,753.95,680.54,Minimart,INV-202404-02037,2024-04-25,Preah Sihanouk,Beverages
+74,450.95,356.86,Retail shop,INV-202404-02038,2024-04-25,Siem Reap,Snacks and food
+76,742.28,588.26,Market stall,INV-202404-02039,2024-04-25,Phnom Penh,Snacks and food
+14,135.95,100.66,Market stall,INV-202404-02040,2024-04-25,Siem Reap,Snacks and food
+53,637.55,496.09,Retail shop,INV-202404-02041,2024-04-25,Phnom Penh,Household goods
+33,457.07,375.98,Market stall,INV-202404-02042,2024-04-25,Kampong Cham,Snacks and food
+102,568.85,393.13,Minimart,INV-202404-02043,2024-04-25,Preah Sihanouk,Personal care
+94,1172.92,869.67,Restaurant,INV-202404-02044,2024-04-25,Preah Sihanouk,Baby products
+9,134.05,115.58,Retail shop,INV-202404-02045,2024-04-25,Battambang,Beverages
+53,766.36,607.0,Retail shop,INV-202404-02046,2024-04-25,Phnom Penh,Snacks and food
+25,234.28,194.84,Wholesaler,INV-202404-02047,2024-04-25,Phnom Penh,Snacks and food
+42,291.44,204.83,Retail shop,INV-202404-02048,2024-04-25,Kampong Cham,Personal care
+31,478.66,389.24,Restaurant,INV-202404-02049,2024-04-25,Phnom Penh,Snacks and food
+13,203.57,143.34,Market stall,INV-202404-02050,2024-04-26,Phnom Penh,Personal care
+52,313.4,243.6,Retail shop,INV-202404-02051,2024-04-26,Battambang,Snacks and food
+37,467.16,405.66,Market stall,INV-202404-02052,2024-04-26,Takeo,Beverages
+51,302.7,244.8,Market stall,INV-202404-02053,2024-04-26,Kandal,Snacks and food
+55,334.02,277.25,Retail shop,INV-202404-02054,2024-04-26,Preah Sihanouk,Snacks and food
+271,1179.12,890.46,Retail shop,INV-202404-02055,2024-04-26,Kampong Cham,Household goods
+47,366.52,329.13,Minimart,INV-202404-02056,2024-04-26,Phnom Penh,Beverages
+48,343.35,266.34,Restaurant,INV-202404-02057,2024-04-26,Battambang,Baby products
+76,929.89,816.04,Wholesaler,INV-202404-02058,2024-04-26,Preah Sihanouk,Beverages
+32,408.24,357.15,Minimart,INV-202404-02059,2024-04-26,Kandal,Beverages
+37,476.07,368.64,Market stall,INV-202404-02060,2024-04-26,Phnom Penh,Snacks and food
+74,860.11,639.42,Wholesaler,INV-202404-02061,2024-04-26,Banteay Meanchey,Household goods
+18,216.67,155.49,Restaurant,INV-202404-02062,2024-04-26,Phnom Penh,Household goods
+110,781.33,568.16,Minimart,INV-202404-02063,2024-04-26,Kandal,Personal care
+80,383.14,343.99,Restaurant,INV-202404-02064,2024-04-26,Preah Sihanouk,Beverages
+37,534.93,481.89,Wholesaler,INV-202404-02065,2024-04-26,Phnom Penh,Beverages
+95,661.2,607.82,Market stall,INV-202404-02066,2024-04-26,Takeo,Beverages
+14,189.63,140.15,Minimart,INV-202404-02067,2024-04-26,Phnom Penh,Baby products
+51,674.05,525.61,Retail shop,INV-202404-02068,2024-04-26,Siem Reap,Snacks and food
+19,223.54,177.66,Retail shop,INV-202404-02069,2024-04-26,Phnom Penh,Snacks and food
+59,500.67,425.91,Restaurant,INV-202404-02070,2024-04-26,Kandal,Beverages
+56,481.83,422.04,Retail shop,INV-202404-02071,2024-04-26,Kampong Cham,Beverages
+98,694.48,555.15,Wholesaler,INV-202404-02072,2024-04-26,Phnom Penh,Snacks and food
+72,831.85,632.42,Market stall,INV-202404-02073,2024-04-26,Takeo,Household goods
+150,696.71,594.02,Wholesaler,INV-202404-02074,2024-04-26,Takeo,Beverages
+20,232.72,175.47,Retail shop,INV-202404-02075,2024-04-26,Banteay Meanchey,Household goods
+46,364.28,296.98,Retail shop,INV-202404-02076,2024-04-26,Phnom Penh,Snacks and food
+24,225.25,183.94,Retail shop,INV-202404-02077,2024-04-26,Kampong Cham,Snacks and food
+94,399.04,288.68,Market stall,INV-202404-02078,2024-04-26,Siem Reap,Personal care
+53,591.14,448.53,Retail shop,INV-202404-02079,2024-04-26,Kandal,Household goods
+50,724.64,548.56,Restaurant,INV-202404-02080,2024-04-26,Phnom Penh,Household goods
+64,993.66,888.6,Minimart,INV-202404-02081,2024-04-26,Preah Sihanouk,Beverages
+35,280.9,210.87,Market stall,INV-202404-02082,2024-04-26,Kampong Cham,Baby products
+119,803.26,719.83,Restaurant,INV-202404-02083,2024-04-26,Preah Sihanouk,Beverages
+22,309.69,226.74,Wholesaler,INV-202404-02084,2024-04-26,Phnom Penh,Household goods
+118,1790.57,1552.37,Wholesaler,INV-202404-02085,2024-04-26,Siem Reap,Beverages
+23,256.26,227.59,Retail shop,INV-202404-02086,2024-04-26,Banteay Meanchey,Beverages
+117,1657.13,1264.01,Minimart,INV-202404-02087,2024-04-26,Phnom Penh,Baby products
+190,977.87,771.32,Market stall,INV-202404-02088,2024-04-26,Siem Reap,Snacks and food
+39,343.97,259.06,Minimart,INV-202404-02089,2024-04-26,Battambang,Personal care
+87,398.7,315.68,Market stall,INV-202404-02090,2024-04-26,Takeo,Snacks and food
+78,523.88,384.54,Wholesaler,INV-202404-02091,2024-04-26,Siem Reap,Household goods
+35,201.55,170.99,Retail shop,INV-202404-02092,2024-04-26,Siem Reap,Beverages
+9,132.67,95.85,Minimart,INV-202404-02093,2024-04-26,Siem Reap,Personal care
+80,323.5,257.13,Restaurant,INV-202404-02094,2024-04-26,Siem Reap,Snacks and food
+11,127.57,96.3,Market stall,INV-202404-02095,2024-04-26,Phnom Penh,Household goods
+13,138.86,118.77,Retail shop,INV-202404-02096,2024-04-26,Banteay Meanchey,Beverages
+37,477.18,350.76,Wholesaler,INV-202404-02097,2024-04-26,Phnom Penh,Household goods
+18,162.33,147.99,Retail shop,INV-202404-02098,2024-04-26,Phnom Penh,Beverages
+16,146.69,120.37,Minimart,INV-202404-02099,2024-04-26,Phnom Penh,Snacks and food
+21,136.84,100.77,Retail shop,INV-202404-02100,2024-04-26,Kampong Cham,Household goods
+37,175.93,154.36,Wholesaler,INV-202404-02101,2024-04-26,Battambang,Beverages
+81,619.2,444.58,Market stall,INV-202404-02102,2024-04-26,Banteay Meanchey,Personal care
+17,272.99,250.96,Wholesaler,INV-202404-02103,2024-04-26,Phnom Penh,Beverages
+30,316.61,251.84,Market stall,INV-202404-02104,2024-04-26,Kandal,Snacks and food
+120,713.23,545.88,Minimart,INV-202404-02105,2024-04-26,Phnom Penh,Baby products
+43,347.94,310.16,Retail shop,INV-202404-02106,2024-04-26,Battambang,Beverages
+38,575.08,492.89,Restaurant,INV-202404-02107,2024-04-26,Kandal,Beverages
+15,230.93,205.82,Minimart,INV-202404-02108,2024-04-26,Kandal,Beverages
+29,400.88,350.29,Market stall,INV-202404-02109,2024-04-26,Kandal,Beverages
+32,341.01,307.51,Retail shop,INV-202404-02110,2024-04-26,Takeo,Beverages
+27,264.2,206.3,Retail shop,INV-202404-02111,2024-04-26,Phnom Penh,Snacks and food
+90,1018.67,801.57,Minimart,INV-202404-02112,2024-04-26,Preah Sihanouk,Snacks and food
+23,332.45,284.26,Market stall,INV-202404-02113,2024-04-26,Banteay Meanchey,Beverages
+34,228.65,173.83,Minimart,INV-202404-02114,2024-04-26,Phnom Penh,Snacks and food
+45,476.0,323.16,Wholesaler,INV-202404-02115,2024-04-26,Kandal,Personal care
+35,403.34,289.04,Minimart,INV-202404-02116,2024-04-26,Phnom Penh,Personal care
+65,439.42,387.13,Retail shop,INV-202404-02117,2024-04-26,Phnom Penh,Beverages
+9,129.01,116.64,Retail shop,INV-202404-02118,2024-04-26,Preah Sihanouk,Beverages
+82,1243.36,953.27,Minimart,INV-202404-02119,2024-04-26,Preah Sihanouk,Baby products
+59,635.37,509.17,Wholesaler,INV-202404-02120,2024-04-26,Phnom Penh,Snacks and food
+169,884.26,627.53,Market stall,INV-202404-02121,2024-04-26,Banteay Meanchey,Household goods
+197,1149.27,933.91,Minimart,INV-202404-02122,2024-04-26,Kampong Cham,Snacks and food
+10,91.31,72.84,Retail shop,INV-202404-02123,2024-04-26,Kandal,Snacks and food
+24,351.99,277.67,Restaurant,INV-202404-02124,2024-04-26,Kandal,Snacks and food
+59,802.81,635.36,Restaurant,INV-202404-02125,2024-04-26,Kandal,Snacks and food
+15,204.35,174.42,Wholesaler,INV-202404-02126,2024-04-26,Siem Reap,Beverages
+52,268.87,214.14,Retail shop,INV-202404-02127,2024-04-26,Takeo,Snacks and food
+88,876.52,788.79,Retail shop,INV-202404-02128,2024-04-26,Takeo,Beverages
+33,450.29,407.9,Market stall,INV-202404-02129,2024-04-26,Phnom Penh,Beverages
+76,704.18,613.4,Wholesaler,INV-202404-02130,2024-04-26,Battambang,Beverages
+261,2479.36,1851.05,Minimart,INV-202404-02131,2024-04-26,Battambang,Household goods
+14,193.25,157.53,Market stall,INV-202404-02132,2024-04-26,Siem Reap,Snacks and food
+57,788.87,608.58,Retail shop,INV-202404-02133,2024-04-26,Kandal,Snacks and food
+65,563.28,471.6,Minimart,INV-202404-02134,2024-04-26,Battambang,Beverages
+58,359.47,264.83,Retail shop,INV-202404-02135,2024-04-26,Kampong Cham,Personal care
+45,477.68,420.02,Retail shop,INV-202404-02136,2024-04-26,Preah Sihanouk,Beverages
+30,385.45,339.67,Retail shop,INV-202404-02137,2024-04-26,Phnom Penh,Beverages
+75,877.25,724.68,Market stall,INV-202404-02138,2024-04-26,Kampong Cham,Snacks and food
+33,266.9,206.39,Minimart,INV-202404-02139,2024-04-26,Preah Sihanouk,Baby products
+51,554.42,475.74,Minimart,INV-202404-02140,2024-04-26,Takeo,Beverages
+61,479.79,348.27,Market stall,INV-202404-02141,2024-04-26,Battambang,Personal care
+30,203.2,146.83,Market stall,INV-202404-02142,2024-04-26,Siem Reap,Personal care
+115,865.32,753.48,Retail shop,INV-202404-02143,2024-04-26,Siem Reap,Beverages
+26,307.54,236.76,Retail shop,INV-202404-02144,2024-04-26,Preah Sihanouk,Snacks and food
+81,472.79,422.83,Restaurant,INV-202404-02145,2024-04-26,Siem Reap,Beverages
+179,792.25,631.75,Retail shop,INV-202404-02146,2024-04-26,Battambang,Snacks and food
+70,579.97,438.96,Wholesaler,INV-202404-02147,2024-04-26,Phnom Penh,Baby products
+65,420.21,307.09,Retail shop,INV-202404-02148,2024-04-27,Battambang,Baby products
+54,515.04,468.32,Retail shop,INV-202404-02149,2024-04-27,Kampong Cham,Beverages
+95,445.6,340.64,Wholesaler,INV-202404-02150,2024-04-27,Preah Sihanouk,Snacks and food
+96,1138.84,879.67,Restaurant,INV-202404-02151,2024-04-27,Siem Reap,Snacks and food
+117,906.01,617.87,Market stall,INV-202404-02152,2024-04-27,Battambang,Personal care
+35,419.32,376.42,Retail shop,INV-202404-02153,2024-04-27,Phnom Penh,Beverages
+34,528.98,448.43,Wholesaler,INV-202404-02154,2024-04-27,Phnom Penh,Beverages
+128,532.54,404.86,Market stall,INV-202404-02155,2024-04-27,Preah Sihanouk,Household goods
+130,637.56,560.22,Retail shop,INV-202404-02156,2024-04-27,Kandal,Beverages
+42,269.35,221.66,Restaurant,INV-202404-02157,2024-04-27,Takeo,Snacks and food
+99,1082.36,800.97,Minimart,INV-202404-02158,2024-04-27,Kandal,Household goods
+32,462.24,360.04,Retail shop,INV-202404-02159,2024-04-27,Battambang,Baby products
+173,898.36,649.16,Market stall,INV-202404-02160,2024-04-27,Siem Reap,Household goods
+14,175.98,131.41,Market stall,INV-202404-02161,2024-04-27,Phnom Penh,Personal care
+129,670.44,576.32,Restaurant,INV-202404-02162,2024-04-27,Kandal,Beverages
+48,441.09,327.3,Retail shop,INV-202404-02163,2024-04-27,Phnom Penh,Household goods
+15,110.55,100.37,Market stall,INV-202404-02164,2024-04-27,Kandal,Beverages
+53,813.32,576.65,Wholesaler,INV-202404-02165,2024-04-27,Battambang,Personal care
+26,301.26,206.38,Retail shop,INV-202404-02166,2024-04-27,Takeo,Personal care
+16,203.32,174.39,Minimart,INV-202404-02167,2024-04-27,Siem Reap,Beverages
+48,503.6,377.28,Retail shop,INV-202404-02168,2024-04-27,Preah Sihanouk,Household goods
+104,785.28,593.43,Market stall,INV-202404-02169,2024-04-27,Phnom Penh,Household goods
+82,722.41,526.51,Wholesaler,INV-202404-02170,2024-04-27,Battambang,Household goods
+19,143.09,109.11,Market stall,INV-202404-02171,2024-04-27,Battambang,Snacks and food
+40,539.35,409.32,Restaurant,INV-202404-02172,2024-04-27,Siem Reap,Snacks and food
+77,1027.22,771.69,Market stall,INV-202404-02173,2024-04-27,Battambang,Household goods
+85,555.08,432.95,Retail shop,INV-202404-02174,2024-04-27,Phnom Penh,Snacks and food
+51,773.39,574.81,Retail shop,INV-202404-02175,2024-04-27,Siem Reap,Household goods
+74,1039.58,755.46,Retail shop,INV-202404-02176,2024-04-27,Battambang,Household goods
+41,484.31,326.17,Market stall,INV-202404-02177,2024-04-27,Siem Reap,Personal care
+53,640.11,546.78,Retail shop,INV-202404-02178,2024-04-27,Battambang,Beverages
+69,408.36,309.51,Minimart,INV-202404-02179,2024-04-27,Phnom Penh,Snacks and food
+42,377.08,278.16,Wholesaler,INV-202404-02180,2024-04-27,Phnom Penh,Household goods
+19,212.45,149.98,Market stall,INV-202404-02181,2024-04-27,Preah Sihanouk,Personal care
+38,189.2,144.32,Market stall,INV-202404-02182,2024-04-27,Kandal,Household goods
+85,542.48,395.73,Market stall,INV-202404-02183,2024-04-27,Takeo,Household goods
+45,709.76,480.66,Wholesaler,INV-202404-02184,2024-04-27,Battambang,Personal care
+61,630.53,549.71,Retail shop,INV-202404-02185,2024-04-27,Kampong Cham,Beverages
+38,288.35,226.32,Retail shop,INV-202404-02186,2024-04-27,Kandal,Snacks and food
+30,338.93,252.16,Market stall,INV-202404-02187,2024-04-27,Phnom Penh,Baby products
+112,1091.98,947.6,Wholesaler,INV-202404-02188,2024-04-27,Phnom Penh,Beverages
+65,613.5,545.91,Wholesaler,INV-202404-02189,2024-04-27,Phnom Penh,Beverages
+146,1188.7,966.05,Retail shop,INV-202404-02190,2024-04-27,Kampong Cham,Snacks and food
+69,305.78,271.44,Restaurant,INV-202404-02191,2024-04-27,Preah Sihanouk,Beverages
+84,1005.2,892.17,Market stall,INV-202404-02192,2024-04-27,Battambang,Beverages
+41,505.07,420.81,Minimart,INV-202404-02193,2024-04-27,Phnom Penh,Snacks and food
+36,272.99,237.64,Restaurant,INV-202404-02194,2024-04-27,Phnom Penh,Beverages
+39,256.6,198.34,Market stall,INV-202404-02195,2024-04-27,Siem Reap,Baby products
+72,320.89,247.55,Wholesaler,INV-202404-02196,2024-04-27,Kandal,Snacks and food
+100,607.71,472.56,Retail shop,INV-202404-02197,2024-04-27,Battambang,Snacks and food
+38,457.62,347.23,Retail shop,INV-202404-02198,2024-04-27,Kampong Cham,Household goods
+33,524.56,386.16,Market stall,INV-202404-02199,2024-04-27,Kampong Cham,Household goods
+44,449.16,337.38,Market stall,INV-202404-02200,2024-04-27,Phnom Penh,Baby products
+96,618.71,488.09,Wholesaler,INV-202404-02201,2024-04-27,Kampong Cham,Snacks and food
+22,272.21,210.02,Wholesaler,INV-202404-02202,2024-04-27,Kampong Cham,Snacks and food
+106,527.01,428.78,Wholesaler,INV-202404-02203,2024-04-27,Banteay Meanchey,Snacks and food
+114,462.94,323.51,Restaurant,INV-202404-02204,2024-04-27,Phnom Penh,Personal care
+31,431.2,319.27,Minimart,INV-202404-02205,2024-04-27,Battambang,Personal care
+31,232.75,203.43,Restaurant,INV-202404-02206,2024-04-27,Phnom Penh,Beverages
+54,365.12,261.57,Wholesaler,INV-202404-02207,2024-04-27,Phnom Penh,Household goods
+45,468.42,408.7,Minimart,INV-202404-02208,2024-04-27,Battambang,Beverages
+41,527.85,403.39,Retail shop,INV-202404-02209,2024-04-27,Banteay Meanchey,Baby products
+130,1208.75,973.81,Wholesaler,INV-202404-02210,2024-04-27,Battambang,Snacks and food
+76,1044.44,912.31,Retail shop,INV-202404-02211,2024-04-27,Siem Reap,Beverages
+78,542.11,390.18,Retail shop,INV-202404-02212,2024-04-27,Phnom Penh,Personal care
+38,167.27,147.47,Retail shop,INV-202404-02213,2024-04-27,Phnom Penh,Beverages
+48,383.65,301.83,Retail shop,INV-202404-02214,2024-04-27,Battambang,Snacks and food
+89,473.41,380.28,Retail shop,INV-202404-02215,2024-04-27,Phnom Penh,Snacks and food
+48,376.34,282.15,Market stall,INV-202404-02216,2024-04-27,Battambang,Household goods
+186,1784.63,1443.63,Wholesaler,INV-202404-02217,2024-04-27,Siem Reap,Snacks and food
+24,266.16,232.68,Retail shop,INV-202404-02218,2024-04-27,Battambang,Beverages
+34,488.82,424.82,Retail shop,INV-202404-02219,2024-04-27,Phnom Penh,Beverages
+81,519.66,387.21,Minimart,INV-202404-02220,2024-04-27,Kampong Cham,Snacks and food
+153,1214.58,933.2,Minimart,INV-202404-02221,2024-04-27,Phnom Penh,Baby products
+149,764.52,624.65,Minimart,INV-202404-02222,2024-04-27,Preah Sihanouk,Baby products
+50,431.23,303.67,Wholesaler,INV-202404-02223,2024-04-27,Banteay Meanchey,Personal care
+11,174.34,129.33,Retail shop,INV-202404-02224,2024-04-27,Kampong Cham,Household goods
+107,1228.57,866.87,Market stall,INV-202404-02225,2024-04-27,Kampong Cham,Household goods
+12,120.89,93.68,Wholesaler,INV-202404-02226,2024-04-27,Battambang,Snacks and food
+44,491.3,349.29,Minimart,INV-202404-02227,2024-04-27,Phnom Penh,Personal care
+43,251.19,216.56,Retail shop,INV-202404-02228,2024-04-27,Banteay Meanchey,Beverages
+18,252.16,182.47,Minimart,INV-202404-02229,2024-04-27,Kandal,Household goods
+32,260.24,229.51,Retail shop,INV-202404-02230,2024-04-27,Phnom Penh,Beverages
+47,687.67,507.17,Minimart,INV-202404-02231,2024-04-27,Phnom Penh,Household goods
+47,212.98,183.4,Retail shop,INV-202404-02232,2024-04-27,Siem Reap,Beverages
+122,609.12,453.3,Retail shop,INV-202404-02233,2024-04-27,Phnom Penh,Household goods
+44,678.11,482.39,Retail shop,INV-202404-02234,2024-04-27,Siem Reap,Personal care
+29,416.82,365.24,Restaurant,INV-202404-02235,2024-04-27,Kampong Cham,Beverages
+20,239.18,215.68,Restaurant,INV-202404-02236,2024-04-27,Takeo,Beverages
+72,506.52,455.77,Wholesaler,INV-202404-02237,2024-04-27,Phnom Penh,Beverages
+16,142.49,110.54,Minimart,INV-202404-02238,2024-04-27,Kandal,Baby products
+45,361.0,251.06,Retail shop,INV-202404-02239,2024-04-27,Siem Reap,Personal care
+125,784.64,695.2,Retail shop,INV-202404-02240,2024-04-27,Kampong Cham,Beverages
+41,250.06,215.42,Retail shop,INV-202404-02241,2024-04-27,Phnom Penh,Beverages
+28,312.53,269.18,Wholesaler,INV-202404-02242,2024-04-27,Phnom Penh,Beverages
+38,325.09,249.42,Market stall,INV-202404-02243,2024-04-27,Phnom Penh,Snacks and food
+75,487.04,368.83,Restaurant,INV-202404-02244,2024-04-27,Phnom Penh,Household goods
+80,402.89,367.43,Restaurant,INV-202404-02245,2024-04-27,Takeo,Beverages
+44,177.4,152.45,Market stall,INV-202404-02246,2024-04-27,Kampong Cham,Beverages
+17,198.24,169.47,Restaurant,INV-202404-02247,2024-04-27,Kandal,Beverages
+45,514.26,374.75,Wholesaler,INV-202404-02248,2024-04-27,Siem Reap,Household goods
+17,181.39,126.51,Retail shop,INV-202404-02249,2024-04-27,Kandal,Personal care
+46,459.21,358.45,Wholesaler,INV-202404-02250,2024-04-27,Kampong Cham,Household goods
+50,434.83,324.26,Restaurant,INV-202404-02251,2024-04-27,Kandal,Household goods
+26,236.77,173.83,Wholesaler,INV-202404-02252,2024-04-27,Kandal,Baby products
+81,1134.14,889.28,Retail shop,INV-202404-02253,2024-04-27,Siem Reap,Snacks and food
+8,118.69,100.54,Market stall,INV-202404-02254,2024-04-29,Siem Reap,Beverages
+77,449.46,359.04,Restaurant,INV-202404-02255,2024-04-29,Kandal,Snacks and food
+62,339.39,248.74,Retail shop,INV-202404-02256,2024-04-29,Preah Sihanouk,Household goods
+53,715.84,601.73,Market stall,INV-202404-02257,2024-04-29,Phnom Penh,Beverages
+28,416.57,315.87,Retail shop,INV-202404-02258,2024-04-29,Phnom Penh,Snacks and food
+122,1008.06,796.07,Minimart,INV-202404-02259,2024-04-29,Battambang,Snacks and food
+80,351.29,299.42,Restaurant,INV-202404-02260,2024-04-29,Phnom Penh,Beverages
+30,351.85,257.59,Wholesaler,INV-202404-02261,2024-04-29,Siem Reap,Household goods
+50,735.59,627.4,Restaurant,INV-202404-02262,2024-04-29,Takeo,Beverages
+24,252.68,204.96,Retail shop,INV-202404-02263,2024-04-29,Phnom Penh,Snacks and food
+67,891.45,754.72,Restaurant,INV-202404-02264,2024-04-29,Battambang,Beverages
+19,228.52,159.61,Minimart,INV-202404-02265,2024-04-29,Kandal,Personal care
+59,707.72,511.11,Wholesaler,INV-202404-02266,2024-04-29,Battambang,Baby products
+211,1027.78,837.94,Restaurant,INV-202404-02267,2024-04-29,Takeo,Snacks and food
+29,256.97,230.7,Retail shop,INV-202404-02268,2024-04-29,Kandal,Beverages
+28,320.96,254.93,Restaurant,INV-202404-02269,2024-04-29,Siem Reap,Snacks and food
+29,257.06,231.9,Wholesaler,INV-202404-02270,2024-04-29,Phnom Penh,Beverages
+39,581.5,520.47,Market stall,INV-202404-02271,2024-04-29,Kandal,Beverages
+34,208.06,180.56,Retail shop,INV-202404-02272,2024-04-29,Banteay Meanchey,Beverages
+41,647.69,585.33,Retail shop,INV-202404-02273,2024-04-29,Phnom Penh,Beverages
+51,549.84,477.4,Retail shop,INV-202404-02274,2024-04-29,Siem Reap,Beverages
+99,929.97,814.5,Restaurant,INV-202404-02275,2024-04-29,Kandal,Beverages
+46,691.31,554.07,Market stall,INV-202404-02276,2024-04-29,Siem Reap,Snacks and food
+205,1083.96,948.78,Market stall,INV-202404-02277,2024-04-29,Banteay Meanchey,Beverages
+28,409.17,303.27,Market stall,INV-202404-02278,2024-04-29,Siem Reap,Household goods
+200,2282.41,1772.78,Market stall,INV-202404-02279,2024-04-29,Phnom Penh,Snacks and food
+21,311.28,240.83,Retail shop,INV-202404-02280,2024-04-29,Phnom Penh,Baby products
+114,615.75,553.81,Minimart,INV-202404-02281,2024-04-29,Siem Reap,Beverages
+22,312.12,238.92,Wholesaler,INV-202404-02282,2024-04-29,Siem Reap,Snacks and food
+259,1596.98,1101.8,Market stall,INV-202404-02283,2024-04-29,Kandal,Personal care
+45,625.02,564.6,Retail shop,INV-202404-02284,2024-04-29,Battambang,Beverages
+32,465.13,351.9,Minimart,INV-202404-02285,2024-04-29,Battambang,Household goods
+61,594.48,531.15,Retail shop,INV-202404-02286,2024-04-29,Kandal,Beverages
+40,322.49,280.75,Market stall,INV-202404-02287,2024-04-29,Siem Reap,Beverages
+217,893.33,685.31,Market stall,INV-202404-02288,2024-04-29,Preah Sihanouk,Snacks and food
+38,206.33,142.53,Market stall,INV-202404-02289,2024-04-29,Siem Reap,Personal care
+85,1360.27,947.68,Restaurant,INV-202404-02290,2024-04-29,Phnom Penh,Personal care
+76,1087.7,935.5,Retail shop,INV-202404-02291,2024-04-29,Phnom Penh,Beverages
+57,669.13,489.16,Market stall,INV-202404-02292,2024-04-29,Phnom Penh,Personal care
+25,405.48,346.09,Wholesaler,INV-202404-02293,2024-04-29,Siem Reap,Beverages
+33,455.26,350.34,Minimart,INV-202404-02294,2024-04-29,Phnom Penh,Snacks and food
+45,248.12,182.61,Market stall,INV-202404-02295,2024-04-29,Preah Sihanouk,Household goods
+132,1220.85,895.66,Retail shop,INV-202404-02296,2024-04-29,Siem Reap,Household goods
+18,184.03,132.29,Wholesaler,INV-202404-02297,2024-04-29,Phnom Penh,Personal care
+88,600.48,474.65,Wholesaler,INV-202404-02298,2024-04-29,Kandal,Snacks and food
+62,547.91,414.71,Minimart,INV-202404-02299,2024-04-29,Takeo,Snacks and food
+52,489.81,426.07,Market stall,INV-202404-02300,2024-04-29,Kandal,Beverages
+27,231.13,194.22,Wholesaler,INV-202404-02301,2024-04-29,Preah Sihanouk,Beverages
+131,942.63,812.55,Market stall,INV-202404-02302,2024-04-29,Phnom Penh,Beverages
+38,421.15,313.64,Minimart,INV-202404-02303,2024-04-29,Battambang,Household goods
+23,171.16,152.08,Wholesaler,INV-202404-02304,2024-04-29,Preah Sihanouk,Beverages
+64,304.75,250.51,Market stall,INV-202404-02305,2024-04-29,Siem Reap,Snacks and food
+17,159.0,141.79,Market stall,INV-202404-02306,2024-04-29,Preah Sihanouk,Beverages
+33,244.32,212.91,Minimart,INV-202404-02307,2024-04-29,Phnom Penh,Beverages
+45,624.48,571.09,Retail shop,INV-202404-02308,2024-04-29,Siem Reap,Beverages
+36,429.42,313.67,Minimart,INV-202404-02309,2024-04-29,Siem Reap,Snacks and food
+281,1513.42,1236.18,Retail shop,INV-202404-02310,2024-04-29,Phnom Penh,Snacks and food
+33,432.64,389.12,Minimart,INV-202404-02311,2024-04-29,Preah Sihanouk,Beverages
+103,1249.69,893.2,Retail shop,INV-202404-02312,2024-04-29,Banteay Meanchey,Personal care
+27,366.77,271.24,Retail shop,INV-202404-02313,2024-04-29,Takeo,Baby products
+108,485.89,352.42,Retail shop,INV-202404-02314,2024-04-29,Battambang,Personal care
+260,1161.42,860.92,Market stall,INV-202404-02315,2024-04-29,Phnom Penh,Snacks and food
+84,1248.73,875.67,Retail shop,INV-202404-02316,2024-04-29,Battambang,Personal care
+47,659.69,490.5,Minimart,INV-202404-02317,2024-04-29,Kandal,Household goods
+7,113.07,82.64,Retail shop,INV-202404-02318,2024-04-29,Phnom Penh,Household goods
+89,722.89,500.81,Market stall,INV-202404-02319,2024-04-29,Kandal,Personal care
+28,349.91,309.32,Restaurant,INV-202404-02320,2024-04-29,Phnom Penh,Beverages
+22,283.44,226.37,Retail shop,INV-202404-02321,2024-04-29,Phnom Penh,Snacks and food
+26,400.7,348.8,Retail shop,INV-202404-02322,2024-04-29,Phnom Penh,Beverages
+45,563.89,396.08,Retail shop,INV-202404-02323,2024-04-29,Battambang,Household goods
+112,559.32,489.21,Market stall,INV-202404-02324,2024-04-29,Phnom Penh,Beverages
+152,2083.23,1808.66,Retail shop,INV-202404-02325,2024-04-29,Phnom Penh,Beverages
+34,357.13,322.14,Market stall,INV-202404-02326,2024-04-29,Banteay Meanchey,Beverages
+45,669.77,489.27,Retail shop,INV-202404-02327,2024-04-29,Phnom Penh,Personal care
+106,590.42,439.78,Retail shop,INV-202404-02328,2024-04-29,Phnom Penh,Household goods
+17,211.12,158.94,Wholesaler,INV-202404-02329,2024-04-29,Kampong Cham,Baby products
+29,426.7,336.03,Retail shop,INV-202404-02330,2024-04-29,Siem Reap,Snacks and food
+45,416.77,312.34,Wholesaler,INV-202404-02331,2024-04-29,Phnom Penh,Household goods
+7,104.81,71.65,Restaurant,INV-202404-02332,2024-04-29,Kampong Cham,Personal care
+39,476.89,331.74,Retail shop,INV-202404-02333,2024-04-29,Siem Reap,Personal care
+22,340.46,252.32,Market stall,INV-202404-02334,2024-04-29,Phnom Penh,Household goods
+49,529.87,459.16,Wholesaler,INV-202404-02335,2024-04-29,Battambang,Beverages
+26,324.78,273.6,Restaurant,INV-202404-02336,2024-04-29,Siem Reap,Beverages
+31,434.99,312.41,Minimart,INV-202404-02337,2024-04-29,Battambang,Personal care
+62,340.8,282.77,Market stall,INV-202404-02338,2024-04-29,Kandal,Beverages
+17,247.07,209.85,Minimart,INV-202404-02339,2024-04-29,Preah Sihanouk,Beverages
+58,724.32,595.56,Minimart,INV-202404-02340,2024-04-29,Siem Reap,Snacks and food
+98,826.07,653.78,Retail shop,INV-202404-02341,2024-04-29,Phnom Penh,Snacks and food
+25,388.27,334.23,Market stall,INV-202404-02342,2024-04-29,Siem Reap,Beverages
+52,589.24,501.02,Retail shop,INV-202404-02343,2024-04-29,Siem Reap,Beverages
+67,770.98,681.09,Wholesaler,INV-202404-02344,2024-04-29,Phnom Penh,Beverages
+35,215.53,191.7,Market stall,INV-202404-02345,2024-04-30,Preah Sihanouk,Beverages
+39,428.02,360.54,Minimart,INV-202404-02346,2024-04-30,Banteay Meanchey,Beverages
+75,1021.95,730.2,Minimart,INV-202404-02347,2024-04-30,Battambang,Personal care
+39,570.35,485.21,Minimart,INV-202404-02348,2024-04-30,Kampong Cham,Beverages
+202,1447.65,1286.74,Market stall,INV-202404-02349,2024-04-30,Phnom Penh,Beverages
+65,380.33,298.13,Minimart,INV-202404-02350,2024-04-30,Kampong Cham,Snacks and food
+34,271.89,214.93,Retail shop,INV-202404-02351,2024-04-30,Phnom Penh,Snacks and food
+35,260.62,200.71,Retail shop,INV-202404-02352,2024-04-30,Battambang,Household goods
+58,769.67,585.8,Retail shop,INV-202404-02353,2024-04-30,Phnom Penh,Household goods
+23,297.78,210.71,Wholesaler,INV-202404-02354,2024-04-30,Phnom Penh,Personal care
+89,553.72,399.51,Minimart,INV-202404-02355,2024-04-30,Kandal,Personal care
+62,318.4,248.36,Market stall,INV-202404-02356,2024-04-30,Siem Reap,Baby products
+10,100.96,78.47,Minimart,INV-202404-02357,2024-04-30,Battambang,Snacks and food
+80,535.78,429.79,Market stall,INV-202404-02358,2024-04-30,Siem Reap,Snacks and food
+85,824.72,613.79,Retail shop,INV-202404-02359,2024-04-30,Phnom Penh,Household goods
+13,209.64,160.94,Retail shop,INV-202404-02360,2024-04-30,Phnom Penh,Baby products
+129,1772.47,1222.86,Market stall,INV-202404-02361,2024-04-30,Kandal,Personal care
+120,640.83,496.6,Wholesaler,INV-202404-02362,2024-04-30,Phnom Penh,Snacks and food
+36,468.53,323.19,Retail shop,INV-202404-02363,2024-04-30,Siem Reap,Personal care
+69,463.01,337.29,Market stall,INV-202404-02364,2024-04-30,Siem Reap,Household goods
+82,758.04,652.84,Retail shop,INV-202404-02365,2024-04-30,Kandal,Beverages
+61,544.26,431.64,Wholesaler,INV-202404-02366,2024-04-30,Siem Reap,Snacks and food
+32,464.58,410.98,Market stall,INV-202404-02367,2024-04-30,Siem Reap,Beverages
+24,185.29,163.08,Retail shop,INV-202404-02368,2024-04-30,Phnom Penh,Beverages
+480,2277.38,1742.97,Market stall,INV-202404-02369,2024-04-30,Battambang,Household goods
+146,1047.41,774.41,Market stall,INV-202404-02370,2024-04-30,Kampong Cham,Personal care
+104,737.24,660.09,Minimart,INV-202404-02371,2024-04-30,Siem Reap,Beverages
+58,687.65,611.75,Retail shop,INV-202404-02372,2024-04-30,Phnom Penh,Beverages
+35,470.67,333.05,Wholesaler,INV-202404-02373,2024-04-30,Phnom Penh,Personal care
+15,197.88,165.89,Retail shop,INV-202404-02374,2024-04-30,Takeo,Beverages
+53,640.29,430.6,Market stall,INV-202404-02375,2024-04-30,Battambang,Personal care
+36,459.23,374.89,Restaurant,INV-202404-02376,2024-04-30,Battambang,Snacks and food
+56,326.15,288.6,Retail shop,INV-202404-02377,2024-04-30,Phnom Penh,Beverages
+30,205.09,163.61,Minimart,INV-202404-02378,2024-04-30,Phnom Penh,Snacks and food
+23,133.47,100.11,Retail shop,INV-202404-02379,2024-04-30,Siem Reap,Snacks and food
+34,430.82,342.35,Wholesaler,INV-202404-02380,2024-04-30,Battambang,Snacks and food
+46,721.56,636.13,Market stall,INV-202404-02381,2024-04-30,Phnom Penh,Beverages
+18,289.21,216.16,Minimart,INV-202404-02382,2024-04-30,Siem Reap,Household goods
+63,450.22,365.53,Market stall,INV-202404-02383,2024-04-30,Banteay Meanchey,Snacks and food
+25,335.34,266.9,Minimart,INV-202404-02384,2024-04-30,Battambang,Snacks and food
+149,672.89,503.31,Retail shop,INV-202404-02385,2024-04-30,Phnom Penh,Household goods
+33,426.44,367.67,Market stall,INV-202404-02386,2024-04-30,Kandal,Beverages
+14,210.58,160.81,Retail shop,INV-202404-02387,2024-04-30,Banteay Meanchey,Household goods
+8,116.89,103.2,Market stall,INV-202404-02388,2024-04-30,Phnom Penh,Beverages
+142,632.39,499.23,Wholesaler,INV-202404-02389,2024-04-30,Siem Reap,Snacks and food
+29,372.28,299.62,Market stall,INV-202404-02390,2024-04-30,Phnom Penh,Snacks and food
+65,716.49,511.21,Market stall,INV-202404-02391,2024-04-30,Kampong Cham,Personal care
+54,446.02,340.77,Market stall,INV-202404-02392,2024-04-30,Kandal,Baby products
+100,892.13,670.99,Market stall,INV-202404-02393,2024-04-30,Phnom Penh,Baby products
+30,350.39,246.64,Restaurant,INV-202404-02394,2024-04-30,Phnom Penh,Personal care
+61,772.81,616.53,Restaurant,INV-202404-02395,2024-04-30,Kampong Cham,Snacks and food
+23,113.99,86.21,Market stall,INV-202404-02396,2024-04-30,Kampong Cham,Baby products
+84,619.11,497.83,Market stall,INV-202404-02397,2024-04-30,Kampong Cham,Snacks and food
+21,171.14,152.79,Restaurant,INV-202404-02398,2024-04-30,Kandal,Beverages
+31,374.58,292.59,Retail shop,INV-202404-02399,2024-04-30,Phnom Penh,Snacks and food
+26,257.57,224.29,Retail shop,INV-202404-02400,2024-04-30,Kandal,Beverages
+62,702.29,556.07,Market stall,INV-202404-02401,2024-04-30,Battambang,Snacks and food
+48,559.67,435.19,Retail shop,INV-202404-02402,2024-04-30,Preah Sihanouk,Snacks and food
+35,427.17,321.11,Restaurant,INV-202404-02403,2024-04-30,Battambang,Snacks and food
+150,2133.07,1885.29,Retail shop,INV-202404-02404,2024-04-30,Siem Reap,Beverages
+23,197.07,152.51,Minimart,INV-202404-02405,2024-04-30,Phnom Penh,Household goods
+38,494.59,368.42,Minimart,INV-202404-02406,2024-04-30,Phnom Penh,Household goods
+26,306.29,255.24,Wholesaler,INV-202404-02407,2024-04-30,Battambang,Snacks and food
+213,1052.01,849.36,Restaurant,INV-202404-02408,2024-04-30,Preah Sihanouk,Snacks and food
+95,858.69,724.6,Minimart,INV-202404-02409,2024-04-30,Phnom Penh,Beverages
+16,225.8,199.46,Wholesaler,INV-202404-02410,2024-04-30,Battambang,Beverages
+40,613.95,535.08,Restaurant,INV-202404-02411,2024-04-30,Takeo,Beverages
+199,877.19,659.56,Market stall,INV-202404-02412,2024-04-30,Battambang,Household goods
+70,553.28,382.58,Wholesaler,INV-202404-02413,2024-04-30,Siem Reap,Personal care
+13,175.7,131.05,Minimart,INV-202404-02414,2024-04-30,Kampong Cham,Baby products
+78,370.74,284.93,Minimart,INV-202404-02415,2024-04-30,Phnom Penh,Household goods
+19,146.78,115.24,Retail shop,INV-202404-02416,2024-04-30,Takeo,Snacks and food
+101,482.11,371.55,Retail shop,INV-202404-02417,2024-04-30,Phnom Penh,Snacks and food
+34,500.8,393.52,Retail shop,INV-202404-02418,2024-04-30,Takeo,Household goods
+14,201.49,176.12,Market stall,INV-202404-02419,2024-04-30,Phnom Penh,Beverages
+64,308.18,261.54,Minimart,INV-202404-02420,2024-04-30,Takeo,Beverages
+38,552.44,502.86,Restaurant,INV-202404-02421,2024-04-30,Phnom Penh,Beverages
+61,628.72,454.58,Retail shop,INV-202404-02422,2024-04-30,Phnom Penh,Household goods
+30,443.37,296.31,Retail shop,INV-202404-02423,2024-04-30,Kandal,Personal care
+62,267.22,200.44,Retail shop,INV-202404-02424,2024-04-30,Preah Sihanouk,Household goods
+112,1107.67,868.31,Market stall,INV-202404-02425,2024-04-30,Phnom Penh,Snacks and food
+69,1072.13,774.13,Restaurant,INV-202404-02426,2024-04-30,Phnom Penh,Personal care
+26,312.18,244.69,Retail shop,INV-202404-02427,2024-04-30,Siem Reap,Snacks and food
+61,442.8,320.55,Retail shop,INV-202404-02428,2024-04-30,Kandal,Household goods
+31,430.78,293.26,Market stall,INV-202404-02429,2024-04-30,Kandal,Personal care
+95,456.71,329.37,Minimart,INV-202404-02430,2024-04-30,Phnom Penh,Personal care
+57,444.99,298.08,Market stall,INV-202404-02431,2024-04-30,Phnom Penh,Personal care
+64,729.13,605.2,Retail shop,INV-202404-02432,2024-04-30,Phnom Penh,Beverages
+45,654.42,514.26,Wholesaler,INV-202404-02433,2024-04-30,Banteay Meanchey,Snacks and food

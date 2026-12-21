@@ -1,0 +1,791 @@
+invoice_no,invoice_date,branch,product_group,customer_type,quantity,sales_amount,cost_usd
+INV-202503-01787,2025-03-21,Kampong Cham,Beverages,Retail shop,83,613.42,515.79
+INV-202503-01788,2025-03-21,Kandal,Personal care,Market stall,47,644.98,481.16
+INV-202503-01789,2025-03-21,Phnom Penh,Snacks and food,Wholesaler,11,101.32,77.91
+INV-202503-01790,2025-03-21,Kandal,Snacks and food,Minimart,85,1264.91,1034.62
+INV-202503-01791,2025-03-21,Kampong Cham,Beverages,Retail shop,35,348.4,299.22
+INV-202503-01792,2025-03-21,Kandal,Beverages,Retail shop,121,791.72,699.17
+INV-202503-01793,2025-03-21,Siem Reap,Snacks and food,Retail shop,166,1064.59,806.01
+INV-202503-01794,2025-03-21,Siem Reap,Snacks and food,Market stall,21,187.18,144.36
+INV-202503-01795,2025-03-21,Kampong Cham,Personal care,Market stall,80,527.33,384.22
+INV-202503-01796,2025-03-21,Siem Reap,Snacks and food,Minimart,41,515.87,406.77
+INV-202503-01797,2025-03-21,Siem Reap,Snacks and food,Retail shop,34,516.18,404.48
+INV-202503-01798,2025-03-21,Battambang,Beverages,Market stall,88,836.65,709.73
+INV-202503-01799,2025-03-21,Siem Reap,Snacks and food,Wholesaler,296,1418.49,1149.9
+INV-202503-01800,2025-03-21,Banteay Meanchey,Beverages,Retail shop,169,831.31,716.37
+INV-202503-01801,2025-03-21,Phnom Penh,Beverages,Retail shop,88,741.94,657.97
+INV-202503-01802,2025-03-21,Battambang,Snacks and food,Retail shop,98,784.99,628.13
+INV-202503-01803,2025-03-21,Phnom Penh,Beverages,Wholesaler,15,231.55,198.77
+INV-202503-01804,2025-03-21,Kandal,Snacks and food,Market stall,81,787.63,637.32
+INV-202503-01805,2025-03-21,Phnom Penh,Personal care,Wholesaler,37,381.98,273.55
+INV-202503-01806,2025-03-21,Phnom Penh,Beverages,Minimart,24,349.81,296.55
+INV-202503-01807,2025-03-21,Phnom Penh,Personal care,Retail shop,172,780.97,520.81
+INV-202503-01808,2025-03-21,Kandal,Beverages,Retail shop,23,321.02,276.45
+INV-202503-01809,2025-03-21,Battambang,Beverages,Retail shop,49,751.01,641.75
+INV-202503-01810,2025-03-21,Phnom Penh,Personal care,Market stall,68,288.93,203.92
+INV-202503-01811,2025-03-21,Banteay Meanchey,Beverages,Wholesaler,8,128.12,115.88
+INV-202503-01812,2025-03-21,Phnom Penh,Baby products,Wholesaler,27,384.95,280.58
+INV-202503-01813,2025-03-21,Kampong Cham,Beverages,Retail shop,201,1336.07,1148.57
+INV-202503-01814,2025-03-21,Banteay Meanchey,Household goods,Restaurant,21,290.24,215.48
+INV-202503-01815,2025-03-21,Preah Sihanouk,Household goods,Retail shop,27,373.19,282.46
+INV-202503-01816,2025-03-21,Preah Sihanouk,Personal care,Market stall,21,213.38,154.13
+INV-202503-01817,2025-03-21,Takeo,Beverages,Restaurant,61,278.83,248.02
+INV-202503-01818,2025-03-21,Phnom Penh,Snacks and food,Minimart,108,577.54,466.66
+INV-202503-01819,2025-03-21,Kampong Cham,Personal care,Minimart,103,1072.02,790.03
+INV-202503-01820,2025-03-21,Kandal,Snacks and food,Retail shop,12,130.17,104.05
+INV-202503-01821,2025-03-21,Phnom Penh,Snacks and food,Retail shop,25,230.84,183.69
+INV-202503-01822,2025-03-21,Phnom Penh,Beverages,Retail shop,35,301.03,265.2
+INV-202503-01823,2025-03-21,Preah Sihanouk,Beverages,Retail shop,21,305.9,269.47
+INV-202503-01824,2025-03-21,Kandal,Snacks and food,Restaurant,58,393.58,308.47
+INV-202503-01825,2025-03-21,Phnom Penh,Snacks and food,Wholesaler,111,525.18,430.62
+INV-202503-01826,2025-03-21,Battambang,Beverages,Restaurant,22,349.46,306.89
+INV-202503-01827,2025-03-22,Phnom Penh,Beverages,Retail shop,37,355.8,315.55
+INV-202503-01828,2025-03-22,Preah Sihanouk,Snacks and food,Minimart,30,398.88,305.07
+INV-202503-01829,2025-03-22,Phnom Penh,Personal care,Retail shop,46,442.15,311.41
+INV-202503-01830,2025-03-22,Phnom Penh,Snacks and food,Market stall,60,357.08,291.47
+INV-202503-01831,2025-03-22,Phnom Penh,Beverages,Retail shop,78,868.78,756.88
+INV-202503-01832,2025-03-22,Kandal,Snacks and food,Wholesaler,116,543.66,424.4
+INV-202503-01833,2025-03-22,Phnom Penh,Snacks and food,Wholesaler,52,327.25,259.58
+INV-202503-01834,2025-03-22,Phnom Penh,Snacks and food,Retail shop,50,522.79,416.25
+INV-202503-01835,2025-03-22,Kampong Cham,Snacks and food,Retail shop,30,361.0,279.13
+INV-202503-01836,2025-03-22,Kandal,Snacks and food,Restaurant,63,479.16,391.33
+INV-202503-01837,2025-03-22,Kandal,Snacks and food,Market stall,29,294.76,229.58
+INV-202503-01838,2025-03-22,Phnom Penh,Beverages,Retail shop,23,251.0,216.67
+INV-202503-01839,2025-03-22,Kandal,Snacks and food,Market stall,45,330.4,275.41
+INV-202503-01840,2025-03-22,Kampong Cham,Beverages,Retail shop,27,257.76,220.84
+INV-202503-01841,2025-03-22,Kampong Cham,Household goods,Retail shop,18,281.12,207.75
+INV-202503-01842,2025-03-22,Phnom Penh,Baby products,Minimart,50,444.86,343.94
+INV-202503-01843,2025-03-22,Preah Sihanouk,Beverages,Minimart,115,508.46,447.92
+INV-202503-01844,2025-03-22,Phnom Penh,Personal care,Market stall,47,534.93,367.95
+INV-202503-01845,2025-03-22,Battambang,Beverages,Retail shop,44,322.83,280.39
+INV-202503-01846,2025-03-22,Kampong Cham,Snacks and food,Wholesaler,21,326.32,247.41
+INV-202503-01847,2025-03-22,Takeo,Beverages,Minimart,22,273.15,237.43
+INV-202503-01848,2025-03-22,Siem Reap,Snacks and food,Retail shop,74,325.74,254.97
+INV-202503-01849,2025-03-22,Phnom Penh,Personal care,Market stall,72,420.63,302.92
+INV-202503-01850,2025-03-22,Siem Reap,Baby products,Retail shop,148,1182.49,906.16
+INV-202503-01851,2025-03-22,Battambang,Snacks and food,Retail shop,118,678.07,534.03
+INV-202503-01852,2025-03-22,Kampong Cham,Snacks and food,Restaurant,12,185.22,141.61
+INV-202503-01853,2025-03-22,Preah Sihanouk,Baby products,Market stall,31,460.84,367.13
+INV-202503-01854,2025-03-22,Siem Reap,Household goods,Market stall,66,782.46,574.32
+INV-202503-01855,2025-03-22,Phnom Penh,Personal care,Retail shop,199,843.38,612.85
+INV-202503-01856,2025-03-22,Kampong Cham,Household goods,Wholesaler,178,1277.39,934.65
+INV-202503-01857,2025-03-22,Siem Reap,Beverages,Wholesaler,96,784.81,646.47
+INV-202503-01858,2025-03-22,Siem Reap,Snacks and food,Retail shop,68,410.26,329.61
+INV-202503-01859,2025-03-22,Phnom Penh,Snacks and food,Restaurant,50,650.36,512.9
+INV-202503-01860,2025-03-22,Preah Sihanouk,Personal care,Market stall,173,712.95,499.03
+INV-202503-01861,2025-03-22,Siem Reap,Household goods,Retail shop,44,515.44,377.23
+INV-202503-01862,2025-03-22,Battambang,Beverages,Minimart,35,300.68,254.44
+INV-202503-01863,2025-03-22,Phnom Penh,Personal care,Restaurant,69,678.28,484.95
+INV-202503-01864,2025-03-22,Siem Reap,Household goods,Restaurant,73,540.25,407.01
+INV-202503-01865,2025-03-22,Phnom Penh,Beverages,Retail shop,27,406.68,346.68
+INV-202503-01866,2025-03-22,Phnom Penh,Personal care,Restaurant,234,1138.97,800.91
+INV-202503-01867,2025-03-22,Siem Reap,Personal care,Market stall,17,111.72,84.18
+INV-202503-01868,2025-03-22,Battambang,Snacks and food,Wholesaler,44,303.76,238.01
+INV-202503-01869,2025-03-22,Banteay Meanchey,Snacks and food,Minimart,96,471.37,370.36
+INV-202503-01870,2025-03-22,Battambang,Beverages,Wholesaler,20,261.09,232.72
+INV-202503-01871,2025-03-22,Phnom Penh,Personal care,Retail shop,28,144.22,106.23
+INV-202503-01872,2025-03-22,Battambang,Personal care,Wholesaler,27,274.27,194.71
+INV-202503-01873,2025-03-22,Banteay Meanchey,Household goods,Retail shop,196,1304.76,964.1
+INV-202503-01874,2025-03-22,Siem Reap,Beverages,Wholesaler,111,740.66,628.67
+INV-202503-01875,2025-03-22,Kandal,Snacks and food,Retail shop,42,417.31,328.81
+INV-202503-01876,2025-03-22,Kampong Cham,Beverages,Retail shop,36,403.09,347.53
+INV-202503-01877,2025-03-22,Battambang,Snacks and food,Market stall,153,1008.21,774.94
+INV-202503-01878,2025-03-22,Kandal,Beverages,Market stall,25,211.42,176.03
+INV-202503-01879,2025-03-22,Kandal,Beverages,Retail shop,80,833.09,737.12
+INV-202503-01880,2025-03-22,Phnom Penh,Beverages,Wholesaler,156,1194.19,1043.68
+INV-202503-01881,2025-03-22,Kandal,Beverages,Wholesaler,95,479.34,411.2
+INV-202503-01882,2025-03-22,Preah Sihanouk,Beverages,Market stall,16,197.96,167.35
+INV-202503-01883,2025-03-22,Takeo,Beverages,Retail shop,54,433.02,383.33
+INV-202503-01884,2025-03-22,Phnom Penh,Beverages,Restaurant,73,470.86,400.75
+INV-202503-01885,2025-03-22,Phnom Penh,Snacks and food,Retail shop,50,675.93,543.7
+INV-202503-01886,2025-03-22,Battambang,Beverages,Minimart,93,1075.35,951.56
+INV-202503-01887,2025-03-22,Banteay Meanchey,Household goods,Retail shop,103,819.94,600.69
+INV-202503-01888,2025-03-22,Preah Sihanouk,Household goods,Wholesaler,49,226.15,174.08
+INV-202503-01889,2025-03-22,Battambang,Beverages,Minimart,27,405.5,341.67
+INV-202503-01890,2025-03-22,Siem Reap,Beverages,Retail shop,238,1315.64,1147.99
+INV-202503-01891,2025-03-22,Phnom Penh,Snacks and food,Retail shop,25,252.97,191.67
+INV-202503-01892,2025-03-22,Siem Reap,Beverages,Retail shop,39,495.64,450.83
+INV-202503-01893,2025-03-22,Siem Reap,Beverages,Market stall,57,811.3,706.61
+INV-202503-01894,2025-03-22,Battambang,Personal care,Minimart,67,418.54,304.49
+INV-202503-01895,2025-03-22,Kandal,Household goods,Retail shop,16,174.63,124.94
+INV-202503-01896,2025-03-22,Kandal,Beverages,Minimart,25,324.61,287.79
+INV-202503-01897,2025-03-22,Kandal,Snacks and food,Restaurant,24,154.62,126.23
+INV-202503-01898,2025-03-22,Phnom Penh,Beverages,Wholesaler,58,450.55,412.97
+INV-202503-01899,2025-03-22,Kandal,Household goods,Market stall,55,425.15,334.02
+INV-202503-01900,2025-03-22,Siem Reap,Snacks and food,Restaurant,44,562.9,458.99
+INV-202503-01901,2025-03-22,Phnom Penh,Snacks and food,Market stall,135,1019.48,797.59
+INV-202503-01902,2025-03-22,Siem Reap,Snacks and food,Retail shop,151,838.2,665.1
+INV-202503-01903,2025-03-22,Battambang,Beverages,Restaurant,14,180.84,165.2
+INV-202503-01904,2025-03-22,Preah Sihanouk,Snacks and food,Wholesaler,33,528.36,403.02
+INV-202503-01905,2025-03-22,Battambang,Beverages,Retail shop,111,1054.34,924.53
+INV-202503-01906,2025-03-22,Preah Sihanouk,Baby products,Minimart,26,400.38,316.37
+INV-202503-01907,2025-03-22,Phnom Penh,Snacks and food,Wholesaler,25,327.16,268.97
+INV-202503-01908,2025-03-22,Takeo,Beverages,Wholesaler,62,378.47,313.96
+INV-202503-01909,2025-03-22,Phnom Penh,Personal care,Wholesaler,36,537.27,370.68
+INV-202503-01910,2025-03-22,Phnom Penh,Beverages,Retail shop,159,714.81,650.76
+INV-202503-01911,2025-03-22,Phnom Penh,Beverages,Market stall,48,323.96,275.02
+INV-202503-01912,2025-03-22,Siem Reap,Snacks and food,Restaurant,68,590.73,469.33
+INV-202503-01913,2025-03-22,Kampong Cham,Personal care,Retail shop,69,785.61,555.41
+INV-202503-01914,2025-03-22,Phnom Penh,Beverages,Wholesaler,50,769.93,664.85
+INV-202503-01915,2025-03-24,Phnom Penh,Personal care,Wholesaler,76,754.06,530.6
+INV-202503-01916,2025-03-24,Phnom Penh,Snacks and food,Restaurant,43,295.52,236.19
+INV-202503-01917,2025-03-24,Kampong Cham,Household goods,Retail shop,52,464.07,340.47
+INV-202503-01918,2025-03-24,Takeo,Beverages,Market stall,29,262.93,230.17
+INV-202503-01919,2025-03-24,Phnom Penh,Personal care,Retail shop,60,478.01,345.22
+INV-202503-01920,2025-03-24,Phnom Penh,Household goods,Retail shop,14,125.59,94.24
+INV-202503-01921,2025-03-24,Phnom Penh,Snacks and food,Retail shop,38,356.59,277.94
+INV-202503-01922,2025-03-24,Phnom Penh,Beverages,Minimart,20,294.26,257.43
+INV-202503-01923,2025-03-24,Phnom Penh,Snacks and food,Minimart,33,160.61,131.78
+INV-202503-01924,2025-03-24,Phnom Penh,Beverages,Retail shop,274,1740.81,1537.41
+INV-202503-01925,2025-03-24,Phnom Penh,Snacks and food,Retail shop,27,254.22,208.16
+INV-202503-01926,2025-03-24,Siem Reap,Personal care,Restaurant,11,167.2,123.32
+INV-202503-01927,2025-03-24,Phnom Penh,Baby products,Minimart,37,498.66,393.52
+INV-202503-01928,2025-03-24,Siem Reap,Snacks and food,Restaurant,33,338.02,257.52
+INV-202503-01929,2025-03-24,Phnom Penh,Personal care,Retail shop,154,744.66,521.19
+INV-202503-01930,2025-03-24,Phnom Penh,Beverages,Retail shop,51,313.35,272.5
+INV-202503-01931,2025-03-24,Phnom Penh,Beverages,Market stall,31,230.41,199.74
+INV-202503-01932,2025-03-24,Kampong Cham,Beverages,Minimart,80,710.09,638.8
+INV-202503-01933,2025-03-24,Phnom Penh,Baby products,Minimart,139,645.44,512.33
+INV-202503-01934,2025-03-24,Kandal,Personal care,Market stall,60,377.76,268.53
+INV-202503-01935,2025-03-24,Phnom Penh,Snacks and food,Retail shop,21,328.46,266.79
+INV-202503-01936,2025-03-24,Phnom Penh,Beverages,Wholesaler,169,1442.53,1196.97
+INV-202503-01937,2025-03-24,Battambang,Personal care,Restaurant,30,421.7,298.83
+INV-202503-01938,2025-03-24,Siem Reap,Household goods,Retail shop,67,838.82,630.36
+INV-202503-01939,2025-03-24,Takeo,Snacks and food,Retail shop,28,266.15,197.48
+INV-202503-01940,2025-03-24,Battambang,Beverages,Wholesaler,78,622.14,535.57
+INV-202503-01941,2025-03-24,Siem Reap,Household goods,Market stall,38,195.51,146.77
+INV-202503-01942,2025-03-24,Kampong Cham,Beverages,Wholesaler,244,1071.88,954.08
+INV-202503-01943,2025-03-24,Phnom Penh,Beverages,Wholesaler,34,360.76,301.91
+INV-202503-01944,2025-03-24,Phnom Penh,Beverages,Minimart,43,235.09,208.8
+INV-202503-01945,2025-03-24,Siem Reap,Beverages,Restaurant,46,501.71,438.45
+INV-202503-01946,2025-03-24,Kandal,Personal care,Restaurant,26,252.7,176.06
+INV-202503-01947,2025-03-24,Banteay Meanchey,Snacks and food,Minimart,49,707.62,565.15
+INV-202503-01948,2025-03-24,Siem Reap,Household goods,Restaurant,37,419.16,305.92
+INV-202503-01949,2025-03-24,Kandal,Beverages,Wholesaler,43,587.55,514.46
+INV-202503-01950,2025-03-24,Kampong Cham,Beverages,Minimart,39,497.53,435.67
+INV-202503-01951,2025-03-24,Siem Reap,Beverages,Market stall,266,1114.65,958.63
+INV-202503-01952,2025-03-24,Battambang,Snacks and food,Minimart,303,2570.3,1987.01
+INV-202503-01953,2025-03-24,Kampong Cham,Beverages,Market stall,67,557.79,473.23
+INV-202503-01954,2025-03-24,Kampong Cham,Beverages,Retail shop,245,1831.84,1541.68
+INV-202503-01955,2025-03-24,Takeo,Personal care,Retail shop,28,289.11,189.45
+INV-202503-01956,2025-03-24,Siem Reap,Personal care,Minimart,128,535.08,376.71
+INV-202503-01957,2025-03-24,Phnom Penh,Personal care,Minimart,13,163.09,114.56
+INV-202503-01958,2025-03-24,Phnom Penh,Household goods,Market stall,48,634.24,468.97
+INV-202503-01959,2025-03-24,Preah Sihanouk,Household goods,Retail shop,19,171.21,122.89
+INV-202503-01960,2025-03-24,Phnom Penh,Baby products,Retail shop,88,466.46,362.62
+INV-202503-01961,2025-03-24,Battambang,Snacks and food,Retail shop,22,308.04,242.64
+INV-202503-01962,2025-03-24,Kandal,Beverages,Market stall,51,698.23,592.37
+INV-202503-01963,2025-03-24,Phnom Penh,Personal care,Wholesaler,46,682.52,515.22
+INV-202503-01964,2025-03-24,Phnom Penh,Beverages,Market stall,36,490.0,450.26
+INV-202503-01965,2025-03-24,Banteay Meanchey,Beverages,Retail shop,59,772.68,673.08
+INV-202503-01966,2025-03-24,Kandal,Household goods,Wholesaler,50,368.48,268.49
+INV-202503-01967,2025-03-24,Battambang,Snacks and food,Retail shop,44,512.67,406.21
+INV-202503-01968,2025-03-24,Preah Sihanouk,Personal care,Retail shop,24,262.08,177.18
+INV-202503-01969,2025-03-24,Siem Reap,Beverages,Market stall,15,163.54,144.29
+INV-202503-01970,2025-03-24,Kandal,Personal care,Retail shop,142,761.6,539.74
+INV-202503-01971,2025-03-24,Battambang,Snacks and food,Retail shop,34,501.22,404.58
+INV-202503-01972,2025-03-24,Phnom Penh,Beverages,Restaurant,133,659.87,580.09
+INV-202503-01973,2025-03-24,Siem Reap,Snacks and food,Restaurant,46,451.54,363.56
+INV-202503-01974,2025-03-24,Preah Sihanouk,Beverages,Retail shop,11,139.96,121.82
+INV-202503-01975,2025-03-24,Phnom Penh,Household goods,Retail shop,99,894.9,650.2
+INV-202503-01976,2025-03-24,Siem Reap,Beverages,Retail shop,22,285.77,249.02
+INV-202503-01977,2025-03-24,Kandal,Beverages,Wholesaler,68,1047.51,906.01
+INV-202503-01978,2025-03-24,Phnom Penh,Baby products,Wholesaler,39,507.53,366.23
+INV-202503-01979,2025-03-24,Siem Reap,Personal care,Retail shop,126,1289.52,947.36
+INV-202503-01980,2025-03-24,Banteay Meanchey,Household goods,Retail shop,94,750.96,580.71
+INV-202503-01981,2025-03-24,Siem Reap,Snacks and food,Minimart,28,345.67,278.35
+INV-202503-01982,2025-03-24,Banteay Meanchey,Household goods,Wholesaler,10,144.58,110.48
+INV-202503-01983,2025-03-24,Kandal,Baby products,Market stall,17,209.95,158.58
+INV-202503-01984,2025-03-24,Battambang,Beverages,Market stall,135,901.02,801.33
+INV-202503-01985,2025-03-24,Takeo,Household goods,Wholesaler,58,812.33,602.98
+INV-202503-01986,2025-03-24,Preah Sihanouk,Beverages,Market stall,26,376.51,327.49
+INV-202503-01987,2025-03-24,Kampong Cham,Snacks and food,Wholesaler,114,528.36,428.36
+INV-202503-01988,2025-03-24,Phnom Penh,Beverages,Retail shop,104,812.82,709.21
+INV-202503-01989,2025-03-24,Preah Sihanouk,Beverages,Minimart,22,217.4,186.09
+INV-202503-01990,2025-03-24,Phnom Penh,Baby products,Market stall,16,196.36,152.77
+INV-202503-01991,2025-03-24,Siem Reap,Beverages,Market stall,83,852.2,730.2
+INV-202503-01992,2025-03-24,Phnom Penh,Beverages,Market stall,24,331.66,294.6
+INV-202503-01993,2025-03-24,Siem Reap,Snacks and food,Market stall,51,567.91,457.69
+INV-202503-01994,2025-03-24,Preah Sihanouk,Beverages,Minimart,69,645.82,554.75
+INV-202503-01995,2025-03-24,Siem Reap,Personal care,Minimart,58,505.15,356.09
+INV-202503-01996,2025-03-24,Battambang,Beverages,Minimart,53,521.28,452.93
+INV-202503-01997,2025-03-24,Kandal,Baby products,Minimart,60,502.08,383.25
+INV-202503-01998,2025-03-24,Takeo,Snacks and food,Wholesaler,16,234.48,188.87
+INV-202503-01999,2025-03-24,Siem Reap,Beverages,Wholesaler,152,683.41,586.3
+INV-202503-02000,2025-03-24,Preah Sihanouk,Household goods,Market stall,398,1709.36,1230.73
+INV-202503-02001,2025-03-24,Kandal,Snacks and food,Retail shop,136,635.08,485.8
+INV-202503-02002,2025-03-24,Phnom Penh,Snacks and food,Retail shop,77,886.81,718.69
+INV-202503-02003,2025-03-24,Preah Sihanouk,Personal care,Retail shop,153,1311.84,980.26
+INV-202503-02004,2025-03-24,Kandal,Snacks and food,Minimart,18,188.73,155.72
+INV-202503-02005,2025-03-24,Phnom Penh,Snacks and food,Retail shop,53,790.39,601.1
+INV-202503-02006,2025-03-24,Preah Sihanouk,Household goods,Restaurant,73,1078.55,783.42
+INV-202503-02007,2025-03-24,Kampong Cham,Snacks and food,Retail shop,191,799.75,633.45
+INV-202503-02008,2025-03-24,Kampong Cham,Snacks and food,Restaurant,43,516.13,412.91
+INV-202503-02009,2025-03-24,Kampong Cham,Snacks and food,Wholesaler,55,682.05,519.61
+INV-202503-02010,2025-03-24,Preah Sihanouk,Snacks and food,Retail shop,32,196.79,153.42
+INV-202503-02011,2025-03-24,Preah Sihanouk,Beverages,Market stall,94,477.48,411.59
+INV-202503-02012,2025-03-25,Phnom Penh,Beverages,Wholesaler,82,677.24,595.09
+INV-202503-02013,2025-03-25,Kandal,Beverages,Retail shop,33,373.7,325.22
+INV-202503-02014,2025-03-25,Siem Reap,Household goods,Retail shop,23,223.63,171.17
+INV-202503-02015,2025-03-25,Siem Reap,Beverages,Wholesaler,90,673.62,586.77
+INV-202503-02016,2025-03-25,Takeo,Personal care,Retail shop,49,730.21,523.22
+INV-202503-02017,2025-03-25,Takeo,Beverages,Retail shop,34,253.95,218.13
+INV-202503-02018,2025-03-25,Banteay Meanchey,Household goods,Wholesaler,42,230.45,175.8
+INV-202503-02019,2025-03-25,Kampong Cham,Beverages,Market stall,46,210.22,182.01
+INV-202503-02020,2025-03-25,Phnom Penh,Snacks and food,Retail shop,38,583.71,459.56
+INV-202503-02021,2025-03-25,Banteay Meanchey,Beverages,Restaurant,65,476.08,411.2
+INV-202503-02022,2025-03-25,Battambang,Beverages,Minimart,40,575.19,494.89
+INV-202503-02023,2025-03-25,Phnom Penh,Household goods,Retail shop,36,171.56,127.76
+INV-202503-02024,2025-03-25,Kampong Cham,Beverages,Market stall,85,423.02,359.92
+INV-202503-02025,2025-03-25,Battambang,Beverages,Wholesaler,19,247.15,208.46
+INV-202503-02026,2025-03-25,Banteay Meanchey,Beverages,Retail shop,68,272.06,237.51
+INV-202503-02027,2025-03-25,Takeo,Beverages,Restaurant,154,768.4,675.92
+INV-202503-02028,2025-03-25,Phnom Penh,Snacks and food,Retail shop,30,194.0,159.62
+INV-202503-02029,2025-03-25,Phnom Penh,Personal care,Retail shop,56,367.5,261.24
+INV-202503-02030,2025-03-25,Phnom Penh,Snacks and food,Retail shop,49,589.32,461.98
+INV-202503-02031,2025-03-25,Siem Reap,Personal care,Market stall,45,678.95,498.02
+INV-202503-02032,2025-03-25,Battambang,Beverages,Retail shop,61,434.62,377.12
+INV-202503-02033,2025-03-25,Takeo,Beverages,Restaurant,220,1113.39,991.45
+INV-202503-02034,2025-03-25,Phnom Penh,Baby products,Market stall,18,245.37,178.08
+INV-202503-02035,2025-03-25,Phnom Penh,Household goods,Market stall,47,341.59,257.01
+INV-202503-02036,2025-03-25,Kampong Cham,Snacks and food,Retail shop,49,261.67,202.6
+INV-202503-02037,2025-03-25,Banteay Meanchey,Beverages,Minimart,62,700.19,633.3
+INV-202503-02038,2025-03-25,Battambang,Snacks and food,Market stall,65,381.86,310.25
+INV-202503-02039,2025-03-25,Kandal,Beverages,Retail shop,42,283.53,253.72
+INV-202503-02040,2025-03-25,Phnom Penh,Beverages,Minimart,100,1100.94,985.69
+INV-202503-02041,2025-03-25,Takeo,Beverages,Wholesaler,47,586.9,494.06
+INV-202503-02042,2025-03-25,Phnom Penh,Beverages,Retail shop,18,154.76,135.91
+INV-202503-02043,2025-03-25,Phnom Penh,Snacks and food,Wholesaler,22,326.67,269.86
+INV-202503-02044,2025-03-25,Siem Reap,Snacks and food,Market stall,25,361.71,277.66
+INV-202503-02045,2025-03-25,Siem Reap,Baby products,Retail shop,20,172.08,131.54
+INV-202503-02046,2025-03-25,Phnom Penh,Beverages,Minimart,50,445.81,385.93
+INV-202503-02047,2025-03-25,Siem Reap,Baby products,Restaurant,117,735.78,565.92
+INV-202503-02048,2025-03-25,Siem Reap,Beverages,Wholesaler,55,452.97,398.8
+INV-202503-02049,2025-03-25,Phnom Penh,Beverages,Wholesaler,84,464.27,400.25
+INV-202503-02050,2025-03-25,Siem Reap,Personal care,Retail shop,55,721.78,511.57
+INV-202503-02051,2025-03-25,Phnom Penh,Personal care,Minimart,42,277.95,199.61
+INV-202503-02052,2025-03-25,Siem Reap,Baby products,Retail shop,18,255.47,195.15
+INV-202503-02053,2025-03-25,Phnom Penh,Snacks and food,Retail shop,30,348.22,289.32
+INV-202503-02054,2025-03-25,Phnom Penh,Beverages,Restaurant,100,826.09,720.66
+INV-202503-02055,2025-03-25,Phnom Penh,Beverages,Minimart,34,228.44,198.35
+INV-202503-02056,2025-03-25,Kampong Cham,Beverages,Wholesaler,24,232.21,189.78
+INV-202503-02057,2025-03-25,Phnom Penh,Snacks and food,Market stall,29,369.59,290.89
+INV-202503-02058,2025-03-25,Kampong Cham,Beverages,Retail shop,46,461.68,406.73
+INV-202503-02059,2025-03-25,Battambang,Household goods,Retail shop,229,2997.7,2232.92
+INV-202503-02060,2025-03-25,Battambang,Beverages,Market stall,36,497.51,456.29
+INV-202503-02061,2025-03-25,Kandal,Household goods,Retail shop,110,501.37,383.32
+INV-202503-02062,2025-03-25,Preah Sihanouk,Snacks and food,Market stall,170,773.58,616.45
+INV-202503-02063,2025-03-25,Siem Reap,Beverages,Market stall,48,397.63,352.44
+INV-202503-02064,2025-03-25,Preah Sihanouk,Baby products,Market stall,27,400.38,299.36
+INV-202503-02065,2025-03-25,Siem Reap,Personal care,Wholesaler,31,364.54,262.18
+INV-202503-02066,2025-03-25,Battambang,Snacks and food,Restaurant,123,609.92,467.39
+INV-202503-02067,2025-03-25,Phnom Penh,Beverages,Retail shop,60,872.6,763.83
+INV-202503-02068,2025-03-25,Battambang,Personal care,Market stall,18,230.0,154.67
+INV-202503-02069,2025-03-25,Battambang,Household goods,Retail shop,33,394.97,287.8
+INV-202503-02070,2025-03-25,Preah Sihanouk,Beverages,Minimart,17,241.07,218.62
+INV-202503-02071,2025-03-25,Siem Reap,Beverages,Minimart,44,472.55,392.53
+INV-202503-02072,2025-03-25,Battambang,Personal care,Wholesaler,70,979.45,687.95
+INV-202503-02073,2025-03-25,Takeo,Snacks and food,Wholesaler,56,534.25,408.15
+INV-202503-02074,2025-03-25,Phnom Penh,Beverages,Market stall,73,349.49,306.81
+INV-202503-02075,2025-03-25,Preah Sihanouk,Beverages,Minimart,47,598.07,525.86
+INV-202503-02076,2025-03-25,Phnom Penh,Household goods,Retail shop,27,260.4,187.78
+INV-202503-02077,2025-03-25,Kampong Cham,Household goods,Minimart,235,1418.85,1065.01
+INV-202503-02078,2025-03-25,Siem Reap,Beverages,Restaurant,101,680.71,572.93
+INV-202503-02079,2025-03-25,Battambang,Personal care,Retail shop,49,408.61,282.08
+INV-202503-02080,2025-03-25,Siem Reap,Snacks and food,Minimart,38,250.76,196.36
+INV-202503-02081,2025-03-25,Phnom Penh,Snacks and food,Minimart,16,228.88,176.54
+INV-202503-02082,2025-03-25,Phnom Penh,Beverages,Retail shop,10,121.92,103.58
+INV-202503-02083,2025-03-25,Phnom Penh,Beverages,Minimart,85,557.49,476.15
+INV-202503-02084,2025-03-25,Siem Reap,Beverages,Retail shop,148,813.34,696.9
+INV-202503-02085,2025-03-25,Takeo,Beverages,Retail shop,36,244.34,217.51
+INV-202503-02086,2025-03-25,Battambang,Beverages,Wholesaler,87,1039.78,923.37
+INV-202503-02087,2025-03-25,Phnom Penh,Snacks and food,Restaurant,69,673.81,554.73
+INV-202503-02088,2025-03-25,Takeo,Beverages,Wholesaler,72,916.34,788.16
+INV-202503-02089,2025-03-25,Phnom Penh,Beverages,Minimart,36,345.68,289.38
+INV-202503-02090,2025-03-25,Phnom Penh,Snacks and food,Retail shop,71,469.51,393.46
+INV-202503-02091,2025-03-25,Battambang,Snacks and food,Wholesaler,106,478.97,388.06
+INV-202503-02092,2025-03-25,Preah Sihanouk,Snacks and food,Retail shop,97,517.94,403.67
+INV-202503-02093,2025-03-25,Battambang,Snacks and food,Retail shop,60,292.72,229.57
+INV-202503-02094,2025-03-25,Phnom Penh,Beverages,Retail shop,27,325.57,290.23
+INV-202503-02095,2025-03-25,Preah Sihanouk,Beverages,Minimart,44,458.91,400.04
+INV-202503-02096,2025-03-25,Kampong Cham,Snacks and food,Retail shop,70,293.82,237.73
+INV-202503-02097,2025-03-26,Siem Reap,Beverages,Market stall,62,917.04,814.01
+INV-202503-02098,2025-03-26,Phnom Penh,Beverages,Retail shop,90,1229.09,1109.28
+INV-202503-02099,2025-03-26,Phnom Penh,Snacks and food,Retail shop,23,299.88,238.74
+INV-202503-02100,2025-03-26,Kampong Cham,Beverages,Minimart,27,382.75,341.56
+INV-202503-02101,2025-03-26,Phnom Penh,Household goods,Retail shop,74,522.67,385.29
+INV-202503-02102,2025-03-26,Siem Reap,Household goods,Minimart,29,357.86,264.72
+INV-202503-02103,2025-03-26,Kampong Cham,Beverages,Retail shop,102,1601.46,1384.33
+INV-202503-02104,2025-03-26,Siem Reap,Personal care,Minimart,17,273.55,197.52
+INV-202503-02105,2025-03-26,Preah Sihanouk,Baby products,Restaurant,43,293.59,219.33
+INV-202503-02106,2025-03-26,Preah Sihanouk,Snacks and food,Restaurant,82,1280.25,1041.91
+INV-202503-02107,2025-03-26,Kampong Cham,Beverages,Wholesaler,87,359.05,313.64
+INV-202503-02108,2025-03-26,Phnom Penh,Baby products,Market stall,134,986.05,780.74
+INV-202503-02109,2025-03-26,Battambang,Household goods,Wholesaler,166,843.71,627.39
+INV-202503-02110,2025-03-26,Siem Reap,Beverages,Minimart,14,221.6,189.84
+INV-202503-02111,2025-03-26,Kampong Cham,Household goods,Restaurant,11,169.34,127.14
+INV-202503-02112,2025-03-26,Banteay Meanchey,Snacks and food,Minimart,59,836.96,641.15
+INV-202503-02113,2025-03-26,Battambang,Snacks and food,Retail shop,16,140.36,114.69
+INV-202503-02114,2025-03-26,Kampong Cham,Snacks and food,Minimart,42,294.88,241.06
+INV-202503-02115,2025-03-26,Kandal,Baby products,Restaurant,58,351.73,267.41
+INV-202503-02116,2025-03-26,Siem Reap,Beverages,Wholesaler,64,648.85,577.12
+INV-202503-02117,2025-03-26,Kampong Cham,Beverages,Minimart,22,339.73,292.88
+INV-202503-02118,2025-03-26,Phnom Penh,Snacks and food,Wholesaler,23,217.32,170.38
+INV-202503-02119,2025-03-26,Phnom Penh,Snacks and food,Restaurant,143,1440.41,1144.53
+INV-202503-02120,2025-03-26,Kampong Cham,Snacks and food,Retail shop,33,515.62,398.23
+INV-202503-02121,2025-03-26,Kampong Cham,Snacks and food,Retail shop,141,779.98,624.39
+INV-202503-02122,2025-03-26,Preah Sihanouk,Beverages,Minimart,138,684.93,599.81
+INV-202503-02123,2025-03-26,Phnom Penh,Household goods,Wholesaler,39,450.66,323.04
+INV-202503-02124,2025-03-26,Battambang,Beverages,Retail shop,48,434.77,375.44
+INV-202503-02125,2025-03-26,Siem Reap,Household goods,Market stall,23,363.79,267.65
+INV-202503-02126,2025-03-26,Kampong Cham,Snacks and food,Retail shop,56,334.82,263.28
+INV-202503-02127,2025-03-26,Phnom Penh,Snacks and food,Market stall,60,606.18,493.38
+INV-202503-02128,2025-03-26,Kandal,Beverages,Retail shop,9,140.84,122.76
+INV-202503-02129,2025-03-26,Kandal,Household goods,Restaurant,20,267.31,197.95
+INV-202503-02130,2025-03-26,Siem Reap,Baby products,Retail shop,19,257.96,190.36
+INV-202503-02131,2025-03-26,Phnom Penh,Beverages,Market stall,53,666.95,584.64
+INV-202503-02132,2025-03-26,Battambang,Beverages,Wholesaler,22,130.86,116.95
+INV-202503-02133,2025-03-26,Banteay Meanchey,Beverages,Market stall,17,270.08,241.26
+INV-202503-02134,2025-03-26,Phnom Penh,Beverages,Retail shop,68,739.25,657.3
+INV-202503-02135,2025-03-26,Battambang,Beverages,Wholesaler,25,189.71,170.78
+INV-202503-02136,2025-03-26,Phnom Penh,Beverages,Market stall,54,523.97,464.26
+INV-202503-02137,2025-03-26,Kandal,Snacks and food,Restaurant,9,107.7,84.59
+INV-202503-02138,2025-03-26,Kampong Cham,Snacks and food,Market stall,23,228.96,165.93
+INV-202503-02139,2025-03-26,Phnom Penh,Beverages,Retail shop,32,358.31,317.08
+INV-202503-02140,2025-03-26,Phnom Penh,Household goods,Restaurant,68,279.6,201.34
+INV-202503-02141,2025-03-26,Phnom Penh,Snacks and food,Retail shop,35,150.51,116.8
+INV-202503-02142,2025-03-26,Preah Sihanouk,Beverages,Retail shop,20,152.81,133.22
+INV-202503-02143,2025-03-26,Kampong Cham,Baby products,Retail shop,228,1175.6,928.04
+INV-202503-02144,2025-03-26,Kampong Cham,Beverages,Restaurant,51,751.73,661.79
+INV-202503-02145,2025-03-26,Battambang,Snacks and food,Minimart,99,821.64,636.34
+INV-202503-02146,2025-03-26,Siem Reap,Snacks and food,Retail shop,11,163.1,126.58
+INV-202503-02147,2025-03-26,Preah Sihanouk,Beverages,Market stall,67,321.17,283.21
+INV-202503-02148,2025-03-26,Phnom Penh,Beverages,Market stall,125,520.35,452.11
+INV-202503-02149,2025-03-26,Battambang,Snacks and food,Restaurant,88,507.53,416.53
+INV-202503-02150,2025-03-26,Siem Reap,Household goods,Minimart,29,216.62,159.02
+INV-202503-02151,2025-03-26,Kampong Cham,Beverages,Market stall,19,247.55,214.53
+INV-202503-02152,2025-03-26,Phnom Penh,Snacks and food,Minimart,40,641.37,503.1
+INV-202503-02153,2025-03-26,Battambang,Personal care,Wholesaler,60,266.87,193.76
+INV-202503-02154,2025-03-26,Siem Reap,Beverages,Retail shop,43,388.25,343.79
+INV-202503-02155,2025-03-26,Battambang,Beverages,Retail shop,52,638.91,535.09
+INV-202503-02156,2025-03-26,Banteay Meanchey,Beverages,Restaurant,77,842.87,712.66
+INV-202503-02157,2025-03-26,Siem Reap,Beverages,Restaurant,291,1227.24,1094.44
+INV-202503-02158,2025-03-26,Banteay Meanchey,Baby products,Retail shop,71,379.95,282.59
+INV-202503-02159,2025-03-26,Battambang,Household goods,Minimart,43,360.56,260.37
+INV-202503-02160,2025-03-26,Siem Reap,Beverages,Market stall,42,336.86,295.5
+INV-202503-02161,2025-03-26,Kampong Cham,Snacks and food,Retail shop,18,205.9,160.32
+INV-202503-02162,2025-03-26,Phnom Penh,Personal care,Wholesaler,33,378.52,268.56
+INV-202503-02163,2025-03-26,Phnom Penh,Beverages,Retail shop,45,426.92,375.15
+INV-202503-02164,2025-03-26,Banteay Meanchey,Beverages,Retail shop,92,372.28,315.85
+INV-202503-02165,2025-03-26,Phnom Penh,Snacks and food,Wholesaler,45,299.69,235.75
+INV-202503-02166,2025-03-26,Phnom Penh,Beverages,Retail shop,20,307.15,271.18
+INV-202503-02167,2025-03-26,Phnom Penh,Snacks and food,Wholesaler,68,888.34,707.04
+INV-202503-02168,2025-03-26,Takeo,Snacks and food,Market stall,125,1345.15,1095.16
+INV-202503-02169,2025-03-26,Phnom Penh,Beverages,Retail shop,113,681.03,581.5
+INV-202503-02170,2025-03-26,Kampong Cham,Beverages,Market stall,44,617.8,529.49
+INV-202503-02171,2025-03-26,Kampong Cham,Beverages,Wholesaler,48,595.01,521.49
+INV-202503-02172,2025-03-26,Banteay Meanchey,Snacks and food,Restaurant,65,298.02,242.81
+INV-202503-02173,2025-03-26,Phnom Penh,Beverages,Retail shop,62,453.74,384.83
+INV-202503-02174,2025-03-26,Battambang,Snacks and food,Retail shop,61,972.2,799.69
+INV-202503-02175,2025-03-26,Siem Reap,Snacks and food,Retail shop,96,1053.86,813.14
+INV-202503-02176,2025-03-26,Battambang,Personal care,Restaurant,53,321.4,217.29
+INV-202503-02177,2025-03-26,Siem Reap,Beverages,Wholesaler,36,520.11,456.94
+INV-202503-02178,2025-03-26,Phnom Penh,Snacks and food,Retail shop,53,635.67,478.75
+INV-202503-02179,2025-03-26,Battambang,Household goods,Retail shop,43,268.74,195.82
+INV-202503-02180,2025-03-26,Kandal,Snacks and food,Restaurant,195,961.59,730.25
+INV-202503-02181,2025-03-26,Preah Sihanouk,Household goods,Market stall,75,801.22,569.53
+INV-202503-02182,2025-03-26,Phnom Penh,Household goods,Minimart,48,646.63,469.9
+INV-202503-02183,2025-03-26,Siem Reap,Beverages,Retail shop,91,551.57,492.05
+INV-202503-02184,2025-03-26,Battambang,Baby products,Restaurant,46,476.57,363.4
+INV-202503-02185,2025-03-27,Siem Reap,Beverages,Retail shop,104,600.95,538.85
+INV-202503-02186,2025-03-27,Kandal,Beverages,Market stall,20,296.47,256.79
+INV-202503-02187,2025-03-27,Phnom Penh,Beverages,Market stall,100,1021.6,879.08
+INV-202503-02188,2025-03-27,Banteay Meanchey,Snacks and food,Minimart,94,700.82,568.83
+INV-202503-02189,2025-03-27,Kandal,Beverages,Retail shop,38,208.7,182.62
+INV-202503-02190,2025-03-27,Kandal,Beverages,Minimart,57,410.99,345.34
+INV-202503-02191,2025-03-27,Phnom Penh,Personal care,Restaurant,119,1311.94,933.63
+INV-202503-02192,2025-03-27,Phnom Penh,Beverages,Wholesaler,62,766.35,667.8
+INV-202503-02193,2025-03-27,Phnom Penh,Beverages,Restaurant,105,990.14,823.27
+INV-202503-02194,2025-03-27,Kampong Cham,Snacks and food,Retail shop,16,216.11,177.01
+INV-202503-02195,2025-03-27,Takeo,Personal care,Retail shop,136,2123.76,1517.12
+INV-202503-02196,2025-03-27,Phnom Penh,Snacks and food,Market stall,24,310.06,255.95
+INV-202503-02197,2025-03-27,Phnom Penh,Personal care,Retail shop,17,251.12,179.04
+INV-202503-02198,2025-03-27,Battambang,Beverages,Retail shop,11,178.82,155.14
+INV-202503-02199,2025-03-27,Battambang,Beverages,Restaurant,165,1012.2,866.51
+INV-202503-02200,2025-03-27,Kampong Cham,Beverages,Wholesaler,55,382.03,326.55
+INV-202503-02201,2025-03-27,Phnom Penh,Baby products,Restaurant,60,913.35,689.98
+INV-202503-02202,2025-03-27,Kandal,Snacks and food,Wholesaler,29,444.66,349.06
+INV-202503-02203,2025-03-27,Kandal,Beverages,Restaurant,35,337.17,271.5
+INV-202503-02204,2025-03-27,Phnom Penh,Household goods,Wholesaler,16,180.88,138.44
+INV-202503-02205,2025-03-27,Kampong Cham,Beverages,Restaurant,35,500.94,442.96
+INV-202503-02206,2025-03-27,Battambang,Baby products,Market stall,80,468.91,361.76
+INV-202503-02207,2025-03-27,Phnom Penh,Household goods,Minimart,35,505.47,374.72
+INV-202503-02208,2025-03-27,Siem Reap,Beverages,Retail shop,10,129.44,114.08
+INV-202503-02209,2025-03-27,Phnom Penh,Household goods,Minimart,50,515.52,371.25
+INV-202503-02210,2025-03-27,Banteay Meanchey,Snacks and food,Minimart,23,357.73,283.57
+INV-202503-02211,2025-03-27,Phnom Penh,Beverages,Retail shop,43,199.67,172.87
+INV-202503-02212,2025-03-27,Kandal,Snacks and food,Restaurant,56,473.23,367.89
+INV-202503-02213,2025-03-27,Phnom Penh,Snacks and food,Restaurant,30,216.57,174.23
+INV-202503-02214,2025-03-27,Phnom Penh,Household goods,Retail shop,34,400.93,305.16
+INV-202503-02215,2025-03-27,Kampong Cham,Snacks and food,Retail shop,68,461.23,370.18
+INV-202503-02216,2025-03-27,Kandal,Snacks and food,Retail shop,45,581.91,477.47
+INV-202503-02217,2025-03-27,Banteay Meanchey,Beverages,Retail shop,66,1047.73,893.0
+INV-202503-02218,2025-03-27,Battambang,Beverages,Market stall,142,655.98,581.26
+INV-202503-02219,2025-03-27,Phnom Penh,Beverages,Wholesaler,20,246.96,218.17
+INV-202503-02220,2025-03-27,Kampong Cham,Baby products,Market stall,31,403.33,313.23
+INV-202503-02221,2025-03-27,Battambang,Household goods,Restaurant,42,436.62,316.94
+INV-202503-02222,2025-03-27,Siem Reap,Beverages,Retail shop,17,268.0,230.59
+INV-202503-02223,2025-03-27,Takeo,Household goods,Restaurant,79,530.74,400.59
+INV-202503-02224,2025-03-27,Phnom Penh,Snacks and food,Minimart,24,377.51,292.82
+INV-202503-02225,2025-03-27,Kandal,Personal care,Restaurant,114,579.35,398.85
+INV-202503-02226,2025-03-27,Siem Reap,Baby products,Minimart,48,329.17,260.37
+INV-202503-02227,2025-03-27,Preah Sihanouk,Snacks and food,Minimart,15,138.98,105.55
+INV-202503-02228,2025-03-27,Battambang,Snacks and food,Retail shop,50,377.77,314.13
+INV-202503-02229,2025-03-27,Phnom Penh,Snacks and food,Wholesaler,38,380.44,287.88
+INV-202503-02230,2025-03-27,Kampong Cham,Beverages,Retail shop,28,306.01,258.74
+INV-202503-02231,2025-03-27,Kampong Cham,Beverages,Wholesaler,68,477.5,434.46
+INV-202503-02232,2025-03-27,Phnom Penh,Snacks and food,Minimart,31,413.3,332.44
+INV-202503-02233,2025-03-27,Siem Reap,Snacks and food,Wholesaler,48,506.91,403.24
+INV-202503-02234,2025-03-27,Siem Reap,Beverages,Retail shop,53,785.28,705.86
+INV-202503-02235,2025-03-27,Phnom Penh,Beverages,Wholesaler,22,231.94,205.46
+INV-202503-02236,2025-03-27,Phnom Penh,Household goods,Retail shop,30,412.62,309.27
+INV-202503-02237,2025-03-27,Battambang,Beverages,Retail shop,161,950.03,819.53
+INV-202503-02238,2025-03-27,Siem Reap,Personal care,Retail shop,43,380.12,277.58
+INV-202503-02239,2025-03-27,Siem Reap,Personal care,Wholesaler,16,191.95,142.15
+INV-202503-02240,2025-03-27,Siem Reap,Snacks and food,Retail shop,12,184.98,148.54
+INV-202503-02241,2025-03-27,Siem Reap,Snacks and food,Minimart,16,128.87,102.84
+INV-202503-02242,2025-03-27,Preah Sihanouk,Snacks and food,Wholesaler,10,88.34,70.86
+INV-202503-02243,2025-03-27,Preah Sihanouk,Beverages,Minimart,26,421.82,375.89
+INV-202503-02244,2025-03-27,Preah Sihanouk,Beverages,Restaurant,61,595.59,519.19
+INV-202503-02245,2025-03-27,Siem Reap,Personal care,Market stall,24,383.04,272.13
+INV-202503-02246,2025-03-27,Takeo,Baby products,Minimart,62,669.59,506.2
+INV-202503-02247,2025-03-27,Preah Sihanouk,Beverages,Restaurant,75,812.58,709.34
+INV-202503-02248,2025-03-27,Banteay Meanchey,Beverages,Minimart,15,121.26,104.82
+INV-202503-02249,2025-03-27,Siem Reap,Snacks and food,Minimart,41,461.66,360.42
+INV-202503-02250,2025-03-27,Battambang,Snacks and food,Wholesaler,34,462.46,371.69
+INV-202503-02251,2025-03-27,Kampong Cham,Personal care,Retail shop,13,190.76,139.41
+INV-202503-02252,2025-03-27,Kandal,Personal care,Retail shop,97,645.61,460.61
+INV-202503-02253,2025-03-27,Kandal,Snacks and food,Restaurant,83,852.68,680.3
+INV-202503-02254,2025-03-27,Kampong Cham,Baby products,Minimart,14,197.73,155.5
+INV-202503-02255,2025-03-27,Kampong Cham,Beverages,Restaurant,22,242.48,216.88
+INV-202503-02256,2025-03-27,Banteay Meanchey,Personal care,Market stall,57,805.29,574.51
+INV-202503-02257,2025-03-27,Phnom Penh,Beverages,Minimart,107,1465.75,1263.3
+INV-202503-02258,2025-03-27,Preah Sihanouk,Snacks and food,Minimart,32,450.81,361.43
+INV-202503-02259,2025-03-27,Kandal,Snacks and food,Wholesaler,86,630.52,465.3
+INV-202503-02260,2025-03-27,Phnom Penh,Beverages,Retail shop,26,130.3,116.18
+INV-202503-02261,2025-03-27,Battambang,Personal care,Market stall,29,268.2,194.72
+INV-202503-02262,2025-03-27,Siem Reap,Beverages,Retail shop,98,877.59,752.02
+INV-202503-02263,2025-03-27,Phnom Penh,Personal care,Market stall,28,376.58,262.12
+INV-202503-02264,2025-03-27,Takeo,Snacks and food,Retail shop,62,608.37,486.38
+INV-202503-02265,2025-03-27,Kandal,Personal care,Minimart,17,170.36,123.1
+INV-202503-02266,2025-03-27,Kandal,Beverages,Retail shop,69,871.97,773.15
+INV-202503-02267,2025-03-27,Phnom Penh,Snacks and food,Market stall,27,157.79,128.21
+INV-202503-02268,2025-03-27,Siem Reap,Snacks and food,Wholesaler,27,342.15,275.03
+INV-202503-02269,2025-03-27,Phnom Penh,Snacks and food,Retail shop,23,262.96,209.31
+INV-202503-02270,2025-03-27,Preah Sihanouk,Beverages,Market stall,18,275.07,234.49
+INV-202503-02271,2025-03-27,Takeo,Personal care,Minimart,102,485.24,351.72
+INV-202503-02272,2025-03-27,Siem Reap,Baby products,Retail shop,42,484.28,365.99
+INV-202503-02273,2025-03-27,Siem Reap,Baby products,Retail shop,57,591.48,438.54
+INV-202503-02274,2025-03-27,Siem Reap,Household goods,Retail shop,48,649.65,485.69
+INV-202503-02275,2025-03-27,Siem Reap,Beverages,Restaurant,64,500.56,464.28
+INV-202503-02276,2025-03-27,Preah Sihanouk,Snacks and food,Minimart,104,790.22,627.08
+INV-202503-02277,2025-03-28,Preah Sihanouk,Beverages,Restaurant,142,969.59,871.21
+INV-202503-02278,2025-03-28,Siem Reap,Beverages,Market stall,10,86.08,76.84
+INV-202503-02279,2025-03-28,Phnom Penh,Snacks and food,Minimart,53,399.96,302.08
+INV-202503-02280,2025-03-28,Phnom Penh,Beverages,Market stall,55,786.62,686.6
+INV-202503-02281,2025-03-28,Phnom Penh,Snacks and food,Restaurant,38,508.09,414.61
+INV-202503-02282,2025-03-28,Phnom Penh,Beverages,Retail shop,81,680.06,562.29
+INV-202503-02283,2025-03-28,Preah Sihanouk,Beverages,Retail shop,91,569.7,488.9
+INV-202503-02284,2025-03-28,Preah Sihanouk,Personal care,Minimart,34,429.43,310.98
+INV-202503-02285,2025-03-28,Phnom Penh,Beverages,Retail shop,48,354.24,302.62
+INV-202503-02286,2025-03-28,Kandal,Beverages,Retail shop,21,323.41,291.21
+INV-202503-02287,2025-03-28,Phnom Penh,Beverages,Restaurant,91,1241.12,1116.74
+INV-202503-02288,2025-03-28,Takeo,Snacks and food,Market stall,49,460.71,376.91
+INV-202503-02289,2025-03-28,Kandal,Beverages,Retail shop,94,1205.94,1039.11
+INV-202503-02290,2025-03-28,Kampong Cham,Snacks and food,Wholesaler,27,298.67,245.42
+INV-202503-02291,2025-03-28,Banteay Meanchey,Beverages,Wholesaler,184,1147.89,989.53
+INV-202503-02292,2025-03-28,Battambang,Household goods,Minimart,29,387.5,278.78
+INV-202503-02293,2025-03-28,Battambang,Beverages,Retail shop,8,62.12,57.31
+INV-202503-02294,2025-03-28,Battambang,Beverages,Retail shop,49,476.94,424.48
+INV-202503-02295,2025-03-28,Preah Sihanouk,Beverages,Retail shop,89,728.11,621.33
+INV-202503-02296,2025-03-28,Phnom Penh,Snacks and food,Market stall,41,255.19,196.92
+INV-202503-02297,2025-03-28,Preah Sihanouk,Snacks and food,Retail shop,45,290.34,229.97
+INV-202503-02298,2025-03-28,Battambang,Snacks and food,Market stall,26,154.45,123.96
+INV-202503-02299,2025-03-28,Kampong Cham,Snacks and food,Wholesaler,12,179.12,139.87
+INV-202503-02300,2025-03-28,Kandal,Beverages,Retail shop,28,423.53,388.84
+INV-202503-02301,2025-03-28,Battambang,Household goods,Wholesaler,22,306.37,233.09
+INV-202503-02302,2025-03-28,Kandal,Household goods,Restaurant,42,238.26,181.46
+INV-202503-02303,2025-03-28,Banteay Meanchey,Snacks and food,Market stall,15,222.75,173.79
+INV-202503-02304,2025-03-28,Kampong Cham,Beverages,Market stall,16,207.53,179.01
+INV-202503-02305,2025-03-28,Kampong Cham,Personal care,Retail shop,14,161.48,119.4
+INV-202503-02306,2025-03-28,Battambang,Beverages,Minimart,15,221.25,195.56
+INV-202503-02307,2025-03-28,Preah Sihanouk,Household goods,Wholesaler,35,537.02,382.31
+INV-202503-02308,2025-03-28,Siem Reap,Snacks and food,Minimart,29,419.16,333.88
+INV-202503-02309,2025-03-28,Kandal,Snacks and food,Retail shop,29,353.74,272.75
+INV-202503-02310,2025-03-28,Siem Reap,Baby products,Wholesaler,15,87.27,67.69
+INV-202503-02311,2025-03-28,Banteay Meanchey,Snacks and food,Retail shop,19,195.42,154.41
+INV-202503-02312,2025-03-28,Kampong Cham,Snacks and food,Market stall,24,236.84,181.76
+INV-202503-02313,2025-03-28,Siem Reap,Snacks and food,Market stall,167,2337.06,1876.07
+INV-202503-02314,2025-03-28,Siem Reap,Beverages,Minimart,202,1987.18,1724.61
+INV-202503-02315,2025-03-28,Kandal,Beverages,Retail shop,25,339.03,292.44
+INV-202503-02316,2025-03-28,Phnom Penh,Beverages,Market stall,31,487.81,413.83
+INV-202503-02317,2025-03-28,Phnom Penh,Beverages,Wholesaler,18,255.75,219.52
+INV-202503-02318,2025-03-28,Kandal,Baby products,Wholesaler,73,374.1,282.47
+INV-202503-02319,2025-03-28,Phnom Penh,Personal care,Wholesaler,51,452.19,305.63
+INV-202503-02320,2025-03-28,Phnom Penh,Beverages,Market stall,22,284.36,244.19
+INV-202503-02321,2025-03-28,Phnom Penh,Household goods,Retail shop,37,398.18,285.02
+INV-202503-02322,2025-03-28,Kandal,Snacks and food,Retail shop,47,559.53,422.03
+INV-202503-02323,2025-03-28,Siem Reap,Beverages,Wholesaler,56,498.98,427.75
+INV-202503-02324,2025-03-28,Preah Sihanouk,Baby products,Restaurant,26,396.7,302.8
+INV-202503-02325,2025-03-28,Kandal,Snacks and food,Retail shop,24,282.08,225.74
+INV-202503-02326,2025-03-28,Takeo,Snacks and food,Minimart,25,397.3,317.98
+INV-202503-02327,2025-03-28,Kampong Cham,Snacks and food,Retail shop,22,329.38,264.36
+INV-202503-02328,2025-03-28,Phnom Penh,Personal care,Minimart,56,705.17,479.11
+INV-202503-02329,2025-03-28,Kampong Cham,Personal care,Retail shop,82,638.62,456.48
+INV-202503-02330,2025-03-28,Siem Reap,Household goods,Retail shop,39,411.57,314.46
+INV-202503-02331,2025-03-28,Preah Sihanouk,Snacks and food,Wholesaler,19,253.38,199.94
+INV-202503-02332,2025-03-28,Phnom Penh,Household goods,Market stall,51,647.69,487.41
+INV-202503-02333,2025-03-28,Phnom Penh,Snacks and food,Retail shop,20,276.08,222.66
+INV-202503-02334,2025-03-28,Kandal,Snacks and food,Retail shop,100,1049.78,832.69
+INV-202503-02335,2025-03-28,Phnom Penh,Beverages,Retail shop,69,394.25,329.41
+INV-202503-02336,2025-03-28,Battambang,Beverages,Market stall,78,828.71,721.92
+INV-202503-02337,2025-03-28,Kandal,Personal care,Restaurant,29,302.05,206.45
+INV-202503-02338,2025-03-28,Battambang,Personal care,Wholesaler,70,1024.1,750.7
+INV-202503-02339,2025-03-28,Kandal,Personal care,Minimart,50,205.26,141.45
+INV-202503-02340,2025-03-28,Phnom Penh,Snacks and food,Retail shop,67,742.16,582.1
+INV-202503-02341,2025-03-28,Siem Reap,Snacks and food,Retail shop,115,534.94,436.97
+INV-202503-02342,2025-03-28,Phnom Penh,Personal care,Market stall,35,368.71,259.96
+INV-202503-02343,2025-03-28,Phnom Penh,Beverages,Minimart,34,326.67,281.47
+INV-202503-02344,2025-03-28,Battambang,Beverages,Wholesaler,51,259.42,228.63
+INV-202503-02345,2025-03-28,Kandal,Personal care,Market stall,86,538.0,373.84
+INV-202503-02346,2025-03-28,Siem Reap,Beverages,Market stall,23,371.05,332.76
+INV-202503-02347,2025-03-28,Siem Reap,Beverages,Retail shop,16,234.44,201.57
+INV-202503-02348,2025-03-28,Takeo,Beverages,Market stall,37,587.89,508.03
+INV-202503-02349,2025-03-28,Phnom Penh,Snacks and food,Minimart,43,640.4,498.45
+INV-202503-02350,2025-03-28,Battambang,Personal care,Restaurant,29,394.89,276.57
+INV-202503-02351,2025-03-28,Kandal,Household goods,Minimart,39,529.56,376.53
+INV-202503-02352,2025-03-28,Kandal,Beverages,Retail shop,74,675.29,595.65
+INV-202503-02353,2025-03-28,Battambang,Snacks and food,Minimart,18,169.18,132.76
+INV-202503-02354,2025-03-28,Phnom Penh,Snacks and food,Wholesaler,56,387.23,311.2
+INV-202503-02355,2025-03-28,Takeo,Snacks and food,Restaurant,148,1842.96,1460.13
+INV-202503-02356,2025-03-28,Phnom Penh,Personal care,Restaurant,50,403.4,291.35
+INV-202503-02357,2025-03-28,Preah Sihanouk,Household goods,Minimart,24,153.05,115.48
+INV-202503-02358,2025-03-28,Preah Sihanouk,Beverages,Wholesaler,61,744.53,644.73
+INV-202503-02359,2025-03-28,Kampong Cham,Beverages,Retail shop,62,305.82,262.26
+INV-202503-02360,2025-03-28,Kandal,Household goods,Retail shop,55,324.56,241.02
+INV-202503-02361,2025-03-28,Siem Reap,Beverages,Market stall,82,1104.57,986.34
+INV-202503-02362,2025-03-28,Takeo,Household goods,Retail shop,241,2589.51,1907.28
+INV-202503-02363,2025-03-28,Phnom Penh,Baby products,Minimart,84,653.09,512.65
+INV-202503-02364,2025-03-28,Kampong Cham,Household goods,Wholesaler,36,392.49,294.97
+INV-202503-02365,2025-03-28,Phnom Penh,Beverages,Retail shop,38,401.82,360.29
+INV-202503-02366,2025-03-28,Kandal,Personal care,Retail shop,30,434.25,301.89
+INV-202503-02367,2025-03-28,Kandal,Snacks and food,Wholesaler,31,283.47,218.47
+INV-202503-02368,2025-03-28,Kandal,Snacks and food,Retail shop,23,170.6,134.52
+INV-202503-02369,2025-03-28,Phnom Penh,Snacks and food,Market stall,77,704.71,548.74
+INV-202503-02370,2025-03-28,Siem Reap,Baby products,Retail shop,269,1154.21,852.12
+INV-202503-02371,2025-03-28,Kandal,Beverages,Retail shop,45,607.01,533.31
+INV-202503-02372,2025-03-28,Phnom Penh,Beverages,Retail shop,27,266.53,236.54
+INV-202503-02373,2025-03-28,Siem Reap,Snacks and food,Market stall,22,234.37,185.23
+INV-202503-02374,2025-03-28,Kampong Cham,Beverages,Retail shop,66,819.19,709.25
+INV-202503-02375,2025-03-28,Phnom Penh,Beverages,Wholesaler,102,421.31,354.48
+INV-202503-02376,2025-03-28,Phnom Penh,Snacks and food,Restaurant,51,704.77,569.29
+INV-202503-02377,2025-03-28,Takeo,Baby products,Minimart,27,290.9,222.97
+INV-202503-02378,2025-03-28,Phnom Penh,Snacks and food,Minimart,74,852.29,678.13
+INV-202503-02379,2025-03-28,Kandal,Beverages,Restaurant,116,678.68,569.9
+INV-202503-02380,2025-03-28,Kandal,Personal care,Minimart,44,329.49,241.22
+INV-202503-02381,2025-03-28,Kandal,Snacks and food,Wholesaler,47,319.21,256.22
+INV-202503-02382,2025-03-29,Kandal,Snacks and food,Minimart,125,1332.12,1036.74
+INV-202503-02383,2025-03-29,Phnom Penh,Baby products,Restaurant,51,741.38,570.11
+INV-202503-02384,2025-03-29,Phnom Penh,Snacks and food,Minimart,69,617.47,461.55
+INV-202503-02385,2025-03-29,Phnom Penh,Snacks and food,Restaurant,26,353.93,277.99
+INV-202503-02386,2025-03-29,Kampong Cham,Beverages,Retail shop,39,509.38,451.58
+INV-202503-02387,2025-03-29,Preah Sihanouk,Beverages,Wholesaler,11,120.4,104.28
+INV-202503-02388,2025-03-29,Battambang,Beverages,Restaurant,10,145.8,127.64
+INV-202503-02389,2025-03-29,Phnom Penh,Snacks and food,Wholesaler,28,357.3,276.63
+INV-202503-02390,2025-03-29,Banteay Meanchey,Snacks and food,Minimart,24,300.84,238.39
+INV-202503-02391,2025-03-29,Takeo,Personal care,Minimart,27,436.94,309.2
+INV-202503-02392,2025-03-29,Siem Reap,Snacks and food,Restaurant,75,613.88,476.96
+INV-202503-02393,2025-03-29,Phnom Penh,Baby products,Retail shop,29,352.57,272.12
+INV-202503-02394,2025-03-29,Siem Reap,Snacks and food,Minimart,91,608.25,493.86
+INV-202503-02395,2025-03-29,Preah Sihanouk,Personal care,Retail shop,36,295.55,206.18
+INV-202503-02396,2025-03-29,Banteay Meanchey,Snacks and food,Minimart,31,389.26,310.38
+INV-202503-02397,2025-03-29,Takeo,Baby products,Retail shop,44,258.96,198.16
+INV-202503-02398,2025-03-29,Kandal,Household goods,Wholesaler,52,509.19,375.97
+INV-202503-02399,2025-03-29,Kandal,Snacks and food,Retail shop,25,399.7,313.72
+INV-202503-02400,2025-03-29,Kampong Cham,Personal care,Retail shop,42,538.45,381.2
+INV-202503-02401,2025-03-29,Battambang,Snacks and food,Wholesaler,60,548.79,422.2
+INV-202503-02402,2025-03-29,Phnom Penh,Household goods,Retail shop,11,129.14,92.9
+INV-202503-02403,2025-03-29,Siem Reap,Snacks and food,Retail shop,47,230.04,183.93
+INV-202503-02404,2025-03-29,Kandal,Snacks and food,Market stall,14,152.42,121.89
+INV-202503-02405,2025-03-29,Phnom Penh,Beverages,Retail shop,79,548.47,485.86
+INV-202503-02406,2025-03-29,Takeo,Beverages,Minimart,45,503.08,431.96
+INV-202503-02407,2025-03-29,Phnom Penh,Beverages,Restaurant,48,453.7,411.66
+INV-202503-02408,2025-03-29,Battambang,Household goods,Minimart,124,649.74,475.43
+INV-202503-02409,2025-03-29,Phnom Penh,Beverages,Retail shop,138,1114.53,988.6
+INV-202503-02410,2025-03-29,Kampong Cham,Personal care,Retail shop,47,602.74,430.99
+INV-202503-02411,2025-03-29,Takeo,Snacks and food,Retail shop,80,507.27,417.3
+INV-202503-02412,2025-03-29,Kampong Cham,Beverages,Minimart,61,497.56,419.67
+INV-202503-02413,2025-03-29,Banteay Meanchey,Household goods,Retail shop,61,338.99,253.84
+INV-202503-02414,2025-03-29,Phnom Penh,Beverages,Restaurant,95,779.65,652.92
+INV-202503-02415,2025-03-29,Banteay Meanchey,Household goods,Retail shop,95,491.55,345.18
+INV-202503-02416,2025-03-29,Siem Reap,Household goods,Retail shop,61,648.18,474.12
+INV-202503-02417,2025-03-29,Takeo,Household goods,Market stall,30,447.03,330.56
+INV-202503-02418,2025-03-29,Phnom Penh,Personal care,Retail shop,17,267.83,187.16
+INV-202503-02419,2025-03-29,Takeo,Baby products,Minimart,34,334.7,265.62
+INV-202503-02420,2025-03-29,Siem Reap,Snacks and food,Minimart,26,238.77,188.04
+INV-202503-02421,2025-03-29,Preah Sihanouk,Snacks and food,Wholesaler,29,450.96,348.54
+INV-202503-02422,2025-03-29,Preah Sihanouk,Snacks and food,Restaurant,59,781.42,625.27
+INV-202503-02423,2025-03-29,Kampong Cham,Household goods,Minimart,30,456.41,319.46
+INV-202503-02424,2025-03-29,Battambang,Snacks and food,Minimart,103,793.13,619.1
+INV-202503-02425,2025-03-29,Phnom Penh,Baby products,Wholesaler,24,340.42,261.47
+INV-202503-02426,2025-03-29,Siem Reap,Personal care,Minimart,113,898.04,648.34
+INV-202503-02427,2025-03-29,Preah Sihanouk,Household goods,Minimart,63,863.4,671.69
+INV-202503-02428,2025-03-29,Kampong Cham,Snacks and food,Minimart,127,1005.57,821.66
+INV-202503-02429,2025-03-29,Kandal,Beverages,Retail shop,56,752.39,648.68
+INV-202503-02430,2025-03-29,Phnom Penh,Personal care,Retail shop,84,625.18,429.48
+INV-202503-02431,2025-03-29,Kandal,Beverages,Wholesaler,30,448.71,388.67
+INV-202503-02432,2025-03-29,Siem Reap,Beverages,Market stall,55,451.19,408.19
+INV-202503-02433,2025-03-29,Takeo,Snacks and food,Retail shop,63,671.11,507.92
+INV-202503-02434,2025-03-29,Phnom Penh,Beverages,Minimart,25,326.2,278.38
+INV-202503-02435,2025-03-29,Phnom Penh,Snacks and food,Retail shop,103,699.62,566.25
+INV-202503-02436,2025-03-29,Battambang,Snacks and food,Retail shop,29,398.36,311.19
+INV-202503-02437,2025-03-29,Kandal,Beverages,Restaurant,38,469.44,412.6
+INV-202503-02438,2025-03-29,Preah Sihanouk,Snacks and food,Market stall,76,399.87,296.64
+INV-202503-02439,2025-03-29,Battambang,Household goods,Wholesaler,47,568.77,412.36
+INV-202503-02440,2025-03-29,Kampong Cham,Beverages,Minimart,28,291.63,240.09
+INV-202503-02441,2025-03-29,Preah Sihanouk,Beverages,Restaurant,110,978.28,864.74
+INV-202503-02442,2025-03-29,Kampong Cham,Snacks and food,Restaurant,44,630.42,491.78
+INV-202503-02443,2025-03-29,Phnom Penh,Beverages,Minimart,20,227.17,193.42
+INV-202503-02444,2025-03-29,Siem Reap,Beverages,Market stall,32,357.77,310.69
+INV-202503-02445,2025-03-29,Kandal,Snacks and food,Wholesaler,58,260.62,205.43
+INV-202503-02446,2025-03-29,Kandal,Beverages,Minimart,237,1004.55,895.65
+INV-202503-02447,2025-03-29,Phnom Penh,Snacks and food,Market stall,47,505.51,419.86
+INV-202503-02448,2025-03-29,Phnom Penh,Personal care,Restaurant,449,1978.38,1421.58
+INV-202503-02449,2025-03-29,Battambang,Beverages,Market stall,17,208.4,181.38
+INV-202503-02450,2025-03-29,Phnom Penh,Household goods,Restaurant,9,149.35,113.8
+INV-202503-02451,2025-03-29,Siem Reap,Personal care,Restaurant,59,506.87,369.44
+INV-202503-02452,2025-03-29,Kandal,Baby products,Retail shop,39,561.28,415.45
+INV-202503-02453,2025-03-29,Takeo,Personal care,Market stall,66,486.78,347.52
+INV-202503-02454,2025-03-29,Kandal,Snacks and food,Minimart,85,872.83,685.33
+INV-202503-02455,2025-03-29,Kampong Cham,Personal care,Market stall,24,253.41,173.38
+INV-202503-02456,2025-03-29,Siem Reap,Personal care,Minimart,93,973.55,687.46
+INV-202503-02457,2025-03-29,Battambang,Household goods,Restaurant,17,133.62,98.56
+INV-202503-02458,2025-03-29,Siem Reap,Baby products,Restaurant,31,457.59,338.79
+INV-202503-02459,2025-03-29,Kandal,Personal care,Retail shop,11,127.79,90.52
+INV-202503-02460,2025-03-29,Kandal,Beverages,Retail shop,98,545.44,473.02
+INV-202503-02461,2025-03-29,Siem Reap,Beverages,Restaurant,114,591.28,516.17
+INV-202503-02462,2025-03-29,Kampong Cham,Baby products,Retail shop,26,170.71,131.8
+INV-202503-02463,2025-03-29,Kandal,Baby products,Retail shop,110,886.64,684.26
+INV-202503-02464,2025-03-29,Phnom Penh,Personal care,Wholesaler,27,382.44,274.08
+INV-202503-02465,2025-03-29,Preah Sihanouk,Beverages,Retail shop,69,879.07,769.76
+INV-202503-02466,2025-03-29,Siem Reap,Household goods,Wholesaler,66,688.18,531.93
+INV-202503-02467,2025-03-29,Phnom Penh,Beverages,Retail shop,26,307.62,276.33
+INV-202503-02468,2025-03-29,Kandal,Beverages,Retail shop,38,203.8,174.99
+INV-202503-02469,2025-03-29,Preah Sihanouk,Beverages,Retail shop,115,1446.58,1282.95
+INV-202503-02470,2025-03-29,Battambang,Personal care,Wholesaler,11,156.86,111.9
+INV-202503-02471,2025-03-29,Battambang,Beverages,Minimart,55,278.94,244.98
+INV-202503-02472,2025-03-29,Phnom Penh,Beverages,Retail shop,56,751.88,683.68
+INV-202503-02473,2025-03-29,Battambang,Baby products,Market stall,128,752.88,580.61
+INV-202503-02474,2025-03-29,Battambang,Beverages,Wholesaler,87,368.01,318.83
+INV-202503-02475,2025-03-29,Kampong Cham,Snacks and food,Minimart,76,374.55,294.59
+INV-202503-02476,2025-03-29,Battambang,Beverages,Retail shop,12,139.16,122.49
+INV-202503-02477,2025-03-29,Phnom Penh,Baby products,Wholesaler,132,684.77,517.06
+INV-202503-02478,2025-03-29,Battambang,Personal care,Retail shop,28,255.05,189.67
+INV-202503-02479,2025-03-29,Phnom Penh,Beverages,Wholesaler,45,565.77,503.67
+INV-202503-02480,2025-03-29,Phnom Penh,Baby products,Retail shop,90,1125.0,867.04
+INV-202503-02481,2025-03-29,Takeo,Personal care,Wholesaler,22,283.46,200.02
+INV-202503-02482,2025-03-29,Phnom Penh,Beverages,Wholesaler,36,240.43,213.8
+INV-202503-02483,2025-03-29,Battambang,Beverages,Retail shop,14,155.49,137.54
+INV-202503-02484,2025-03-29,Phnom Penh,Beverages,Restaurant,31,260.78,222.96
+INV-202503-02485,2025-03-29,Phnom Penh,Snacks and food,Retail shop,25,353.45,279.67
+INV-202503-02486,2025-03-31,Preah Sihanouk,Beverages,Minimart,37,472.46,419.02
+INV-202503-02487,2025-03-31,Siem Reap,Baby products,Wholesaler,52,317.24,235.84
+INV-202503-02488,2025-03-31,Takeo,Personal care,Restaurant,34,276.67,196.86
+INV-202503-02489,2025-03-31,Kandal,Snacks and food,Restaurant,151,701.22,567.89
+INV-202503-02490,2025-03-31,Kandal,Snacks and food,Retail shop,82,887.44,715.32
+INV-202503-02491,2025-03-31,Phnom Penh,Household goods,Market stall,26,155.21,113.23
+INV-202503-02492,2025-03-31,Phnom Penh,Personal care,Minimart,20,286.85,210.6
+INV-202503-02493,2025-03-31,Battambang,Beverages,Restaurant,71,702.62,591.72
+INV-202503-02494,2025-03-31,Siem Reap,Snacks and food,Retail shop,16,157.9,125.85
+INV-202503-02495,2025-03-31,Siem Reap,Snacks and food,Minimart,60,790.0,624.01
+INV-202503-02496,2025-03-31,Kandal,Snacks and food,Restaurant,68,569.38,449.22
+INV-202503-02497,2025-03-31,Kandal,Beverages,Retail shop,117,1064.37,906.39
+INV-202503-02498,2025-03-31,Preah Sihanouk,Snacks and food,Retail shop,19,171.03,135.31
+INV-202503-02499,2025-03-31,Siem Reap,Snacks and food,Minimart,47,333.6,259.77
+INV-202503-02500,2025-03-31,Banteay Meanchey,Household goods,Minimart,93,1328.94,983.29
+INV-202503-02501,2025-03-31,Phnom Penh,Beverages,Minimart,153,936.35,811.28
+INV-202503-02502,2025-03-31,Phnom Penh,Snacks and food,Retail shop,13,146.83,115.38
+INV-202503-02503,2025-03-31,Kampong Cham,Beverages,Minimart,62,673.23,594.56
+INV-202503-02504,2025-03-31,Siem Reap,Snacks and food,Wholesaler,47,394.84,317.1
+INV-202503-02505,2025-03-31,Siem Reap,Beverages,Wholesaler,103,480.77,409.2
+INV-202503-02506,2025-03-31,Phnom Penh,Baby products,Minimart,113,560.45,424.56
+INV-202503-02507,2025-03-31,Preah Sihanouk,Snacks and food,Wholesaler,86,388.39,315.4
+INV-202503-02508,2025-03-31,Kampong Cham,Beverages,Retail shop,21,299.79,271.9
+INV-202503-02509,2025-03-31,Phnom Penh,Snacks and food,Restaurant,46,416.97,331.19
+INV-202503-02510,2025-03-31,Battambang,Personal care,Retail shop,15,89.22,61.77
+INV-202503-02511,2025-03-31,Takeo,Snacks and food,Restaurant,25,369.0,293.68
+INV-202503-02512,2025-03-31,Kandal,Beverages,Wholesaler,20,282.24,246.54
+INV-202503-02513,2025-03-31,Phnom Penh,Beverages,Wholesaler,136,590.11,512.29
+INV-202503-02514,2025-03-31,Kampong Cham,Snacks and food,Market stall,26,344.33,273.17
+INV-202503-02515,2025-03-31,Preah Sihanouk,Household goods,Wholesaler,75,517.83,389.68
+INV-202503-02516,2025-03-31,Phnom Penh,Snacks and food,Retail shop,32,353.95,275.24
+INV-202503-02517,2025-03-31,Phnom Penh,Snacks and food,Restaurant,83,606.22,486.26
+INV-202503-02518,2025-03-31,Phnom Penh,Personal care,Retail shop,38,352.04,248.36
+INV-202503-02519,2025-03-31,Battambang,Snacks and food,Minimart,250,1296.47,1042.79
+INV-202503-02520,2025-03-31,Phnom Penh,Snacks and food,Retail shop,41,417.43,327.61
+INV-202503-02521,2025-03-31,Battambang,Baby products,Minimart,12,172.5,132.77
+INV-202503-02522,2025-03-31,Siem Reap,Personal care,Retail shop,20,100.17,68.54
+INV-202503-02523,2025-03-31,Kampong Cham,Personal care,Minimart,94,621.65,437.83
+INV-202503-02524,2025-03-31,Takeo,Beverages,Retail shop,25,377.8,327.9
+INV-202503-02525,2025-03-31,Battambang,Personal care,Minimart,33,385.17,275.76
+INV-202503-02526,2025-03-31,Preah Sihanouk,Snacks and food,Market stall,37,486.12,377.46
+INV-202503-02527,2025-03-31,Kandal,Household goods,Minimart,23,220.7,161.51
+INV-202503-02528,2025-03-31,Kandal,Snacks and food,Market stall,88,871.53,690.03
+INV-202503-02529,2025-03-31,Kampong Cham,Beverages,Retail shop,17,172.0,144.01
+INV-202503-02530,2025-03-31,Takeo,Beverages,Minimart,123,1179.1,1048.01
+INV-202503-02531,2025-03-31,Preah Sihanouk,Beverages,Wholesaler,23,323.44,292.43
+INV-202503-02532,2025-03-31,Takeo,Snacks and food,Retail shop,10,116.3,92.49
+INV-202503-02533,2025-03-31,Kandal,Beverages,Market stall,17,270.33,224.46
+INV-202503-02534,2025-03-31,Phnom Penh,Snacks and food,Retail shop,35,371.15,292.24
+INV-202503-02535,2025-03-31,Phnom Penh,Beverages,Minimart,130,1062.28,919.61
+INV-202503-02536,2025-03-31,Preah Sihanouk,Beverages,Retail shop,56,621.93,537.35
+INV-202503-02537,2025-03-31,Kandal,Beverages,Wholesaler,37,516.78,449.14
+INV-202503-02538,2025-03-31,Phnom Penh,Beverages,Restaurant,134,643.17,558.56
+INV-202503-02539,2025-03-31,Kampong Cham,Beverages,Retail shop,36,465.81,401.98
+INV-202503-02540,2025-03-31,Banteay Meanchey,Beverages,Restaurant,21,312.42,282.58
+INV-202503-02541,2025-03-31,Siem Reap,Personal care,Retail shop,32,295.58,200.86
+INV-202503-02542,2025-03-31,Phnom Penh,Snacks and food,Wholesaler,29,240.23,188.58
+INV-202503-02543,2025-03-31,Kampong Cham,Personal care,Wholesaler,22,317.82,231.92
+INV-202503-02544,2025-03-31,Kampong Cham,Beverages,Retail shop,245,1249.46,1092.4
+INV-202503-02545,2025-03-31,Phnom Penh,Personal care,Retail shop,41,422.81,304.3
+INV-202503-02546,2025-03-31,Phnom Penh,Household goods,Wholesaler,72,500.56,368.33
+INV-202503-02547,2025-03-31,Phnom Penh,Beverages,Wholesaler,27,237.82,202.36
+INV-202503-02548,2025-03-31,Phnom Penh,Snacks and food,Wholesaler,38,226.35,180.36
+INV-202503-02549,2025-03-31,Banteay Meanchey,Snacks and food,Retail shop,34,267.59,215.13
+INV-202503-02550,2025-03-31,Phnom Penh,Household goods,Minimart,61,792.08,581.92
+INV-202503-02551,2025-03-31,Siem Reap,Beverages,Minimart,31,350.09,296.13
+INV-202503-02552,2025-03-31,Kandal,Snacks and food,Retail shop,17,261.3,215.21
+INV-202503-02553,2025-03-31,Kandal,Snacks and food,Restaurant,31,439.46,340.62
+INV-202503-02554,2025-03-31,Kandal,Baby products,Minimart,30,391.63,301.56
+INV-202503-02555,2025-03-31,Banteay Meanchey,Beverages,Restaurant,48,515.9,461.68
+INV-202503-02556,2025-03-31,Battambang,Beverages,Retail shop,46,498.0,439.62
+INV-202503-02557,2025-03-31,Preah Sihanouk,Snacks and food,Retail shop,69,471.41,380.19
+INV-202503-02558,2025-03-31,Phnom Penh,Beverages,Restaurant,63,461.04,388.68
+INV-202503-02559,2025-03-31,Phnom Penh,Snacks and food,Retail shop,55,817.46,636.46
+INV-202503-02560,2025-03-31,Kampong Cham,Beverages,Retail shop,81,377.04,336.55
+INV-202503-02561,2025-03-31,Phnom Penh,Beverages,Market stall,88,684.93,586.55
+INV-202503-02562,2025-03-31,Takeo,Snacks and food,Restaurant,14,146.92,108.63
+INV-202503-02563,2025-03-31,Banteay Meanchey,Beverages,Minimart,68,503.98,433.63
+INV-202503-02564,2025-03-31,Kampong Cham,Personal care,Market stall,19,277.55,197.43
+INV-202503-02565,2025-03-31,Phnom Penh,Beverages,Wholesaler,261,2385.56,2118.09
+INV-202503-02566,2025-03-31,Phnom Penh,Household goods,Wholesaler,50,534.57,397.59
+INV-202503-02567,2025-03-31,Phnom Penh,Beverages,Market stall,20,135.7,113.17
+INV-202503-02568,2025-03-31,Kandal,Beverages,Wholesaler,65,899.11,806.29
+INV-202503-02569,2025-03-31,Siem Reap,Beverages,Wholesaler,25,292.54,261.38
+INV-202503-02570,2025-03-31,Takeo,Beverages,Minimart,41,454.9,393.03
+INV-202503-02571,2025-03-31,Siem Reap,Beverages,Retail shop,105,1033.45,877.69
+INV-202503-02572,2025-03-31,Siem Reap,Household goods,Restaurant,160,1017.98,753.66
+INV-202503-02573,2025-03-31,Siem Reap,Beverages,Retail shop,236,1372.15,1185.95
+INV-202503-02574,2025-03-31,Battambang,Beverages,Wholesaler,96,520.37,453.38
+INV-202503-02575,2025-03-31,Kandal,Personal care,Minimart,39,608.93,454.11
+INV-202503-02576,2025-03-31,Battambang,Personal care,Retail shop,117,719.92,534.42

@@ -1,0 +1,105 @@
+expense_date,branch,expense_type,amount,currency
+2024-05-01,Battambang,Marketing,592.07,USD
+2024-05-01,Phnom Penh,Transport,2338.2,USD
+2024-05-01,Kandal,Marketing,863.3,USD
+2024-05-02,Kandal,Utilities,2627600.0,KHR
+2024-05-02,Kandal,Transport,956.82,USD
+2024-05-03,Siem Reap,Rent,2951.58,USD
+2024-05-03,Kampong Cham,Marketing,435.73,USD
+2024-05-03,Banteay Meanchey,Transport,1249100.0,KHR
+2024-05-03,Battambang,Marketing,550.42,USD
+2024-05-04,Banteay Meanchey,Marketing,271.64,USD
+2024-05-04,Phnom Penh,Transport,1778.02,USD
+2024-05-04,Siem Reap,Utilities,769.44,USD
+2024-05-04,Sihanoukville,Transport,2348400.0,KHR
+2024-05-04,Kampong Cham,Marketing,556.32,USD
+2024-05-05,Battambang,Transport,2556300.0,KHR
+2024-05-05,Sihanoukville,Marketing,393.75,USD
+2024-05-05,Takeo,Transport,2112800.0,KHR
+2024-05-05,Siem Reap,Transport,1288.96,USD
+2024-05-05,Phnom Penh,Transport,8477400.0,KHR
+2024-05-05,Kampong Cham,Rent,1818.35,USD
+2024-05-06,Banteay Meanchey,Transport,1580500.0,KHR
+2024-05-06,Kandal,Transport,2338800.0,KHR
+2024-05-06,Sihanoukville,Transport,1719500.0,KHR
+2024-05-06,Sihanoukville,Transport,2174200.0,KHR
+2024-05-07,Sihanoukville,Transport,689.19,USD
+2024-05-07,Sihanoukville,Marketing,369.35,USD
+2024-05-07,Kandal,Transport,3340900.0,KHR
+2024-05-07,Phnom Penh,Transport,7681100.0,KHR
+2024-05-08,Kandal,Transport,5878700.0,KHR
+2024-05-08,Banteay Meanchey,Marketing,210.32,USD
+2024-05-09,Battambang,Utilities,686.8,USD
+2024-05-09,Kampong Cham,Transport,949.73,USD
+2024-05-09,Phnom Penh,Rent,6418.62,USD
+2024-05-09,Battambang,Marketing,639.23,USD
+2024-05-10,Battambang,Transport,611.97,USD
+2024-05-10,Banteay Meanchey,Marketing,414.8,USD
+2024-05-10,Battambang,Transport,1389.73,USD
+2024-05-10,Banteay Meanchey,Transport,1540100.0,KHR
+2024-05-10,Banteay Meanchey,Transport,348.66,USD
+2024-05-10,Battambang,Transport,5318800.0,KHR
+2024-05-10,Kampong Cham,Marketing,386.67,USD
+2024-05-10,Battambang,Transport,3980100.0,KHR
+2024-05-11,Battambang,Transport,522.99,USD
+2024-05-11,Kampong Cham,Transport,4767700.0,KHR
+2024-05-12,Sihanoukville,Rent,1559.43,USD
+2024-05-12,Takeo,Transport,592.84,USD
+2024-05-12,Kandal,Transport,978.1,USD
+2024-05-12,Kandal,Transport,4903200.0,KHR
+2024-05-12,Kampong Cham,Transport,348.88,USD
+2024-05-13,Sihanoukville,Transport,3568500.0,KHR
+2024-05-13,Battambang,Rent,2455.55,USD
+2024-05-13,Sihanoukville,Marketing,442.61,USD
+2024-05-13,Takeo,Transport,312.95,USD
+2024-05-13,Takeo,Marketing,294.83,USD
+2024-05-13,Siem Reap,Marketing,962.94,USD
+2024-05-13,Banteay Meanchey,Utilities,342.17,USD
+2024-05-14,Takeo,Transport,415.42,USD
+2024-05-14,Takeo,Utilities,857700.0,KHR
+2024-05-14,Battambang,Utilities,1232000.0,KHR
+2024-05-14,Siem Reap,Marketing,532.34,USD
+2024-05-15,Phnom Penh,Transport,11012600.0,KHR
+2024-05-15,Kampong Cham,Transport,1388600.0,KHR
+2024-05-15,Siem Reap,Transport,867.31,USD
+2024-05-15,Banteay Meanchey,Rent,1155.55,USD
+2024-05-16,Takeo,Transport,2288600.0,KHR
+2024-05-16,Kampong Cham,Transport,2148100.0,KHR
+2024-05-16,Sihanoukville,Utilities,1457500.0,KHR
+2024-05-17,Phnom Penh,Marketing,1202.19,USD
+2024-05-17,Takeo,Utilities,1168600.0,KHR
+2024-05-17,Kampong Cham,Utilities,1394700.0,KHR
+2024-05-17,Phnom Penh,Marketing,993.8,USD
+2024-05-19,Sihanoukville,Utilities,1149100.0,KHR
+2024-05-19,Kampong Cham,Utilities,406.31,USD
+2024-05-19,Takeo,Marketing,418.34,USD
+2024-05-19,Siem Reap,Marketing,724.39,USD
+2024-05-19,Phnom Penh,Transport,2456.0,USD
+2024-05-20,Phnom Penh,Utilities,8463800.0,KHR
+2024-05-21,Sihanoukville,Transport,579.56,USD
+2024-05-21,Takeo,Rent,1159.21,USD
+2024-05-21,Phnom Penh,Utilities,527.76,USD
+2024-05-22,Kandal,Marketing,859.66,USD
+2024-05-22,Kandal,Rent,2753.43,USD
+2024-05-23,Siem Reap,Transport,1101.49,USD
+2024-05-23,Siem Reap,Utilities,2072900.0,KHR
+2024-05-23,Takeo,Marketing,202.54,USD
+2024-05-23,Siem Reap,Transport,1145.39,USD
+2024-05-24,Kandal,Utilities,1931000.0,KHR
+2024-05-24,Banteay Meanchey,Utilities,660900.0,KHR
+2024-05-24,Takeo,Transport,1492600.0,KHR
+2024-05-25,Banteay Meanchey,Salaries,3626.94,USD
+2024-05-25,Phnom Penh,Salaries,18268.46,USD
+2024-05-25,Siem Reap,Salaries,9218.97,USD
+2024-05-25,Takeo,Salaries,3615.89,USD
+2024-05-25,Siem Reap,Transport,3628400.0,KHR
+2024-05-25,Battambang,Salaries,7324.58,USD
+2024-05-25,Sihanoukville,Salaries,4855.14,USD
+2024-05-25,Kampong Cham,Salaries,5670.11,USD
+2024-05-25,Kandal,Salaries,8148.62,USD
+2024-05-26,Kandal,Marketing,384.54,USD
+2024-05-26,Banteay Meanchey,Transport,587.33,USD
+2024-05-26,Siem Reap,Transport,1280.29,USD
+2024-05-26,Kampong Cham,Transport,2669400.0,KHR
+2024-05-27,Banteay Meanchey,Transport,559.18,USD
+2024-05-27,Phnom Penh,Marketing,2039.39,USD
